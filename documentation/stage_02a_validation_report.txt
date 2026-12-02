@@ -1,0 +1,80 @@
+STAGE 2A GREYBOX VALIDATION — READY FOR REVIEW, NOT YET APPROVED
+
+Delivered through the live Blender MCP connection in Blender 4.5.17 LTS.
+Latest review scene: scenes/work/s02a_flyover_greybox_v005.blend.
+The requested v001 file and subsequent incremental revisions are preserved.
+The scene remains open in the centred validation camera, with solid material
+colours for responsive inspection. No Stage 2B work has been performed.
+
+GEOMETRY AND SCOPE
+One shared, editable environment; metric units, Z up, hero direction +Y on the
+negative-X carriageway. Deck: 1,500 m long, 23.7 m wide, road level Z=8 m.
+Exactly three 3.5 m lanes per direction. Median 0.8 m. Non-driving edge margins
+are 0.25 m, not extra lanes or full shoulders. Hero lane centre: X=-9.4 m.
+These are model dimensions based on provisional estimates, not site surveys.
+
+Four dashed separator rows total, solid edge markings, tapered striped barriers,
+piers and caps, ground service roads/pavements, and central double-arm fixtures.
+Streetlight fixtures contain no light sources; only the daylight sun is active.
+Landmark masses include the construction tower/crane, apartments, commercial
+frontage, WESTGATE, pavilion, water tank, pylons/cables and skyline. Tree crowns
+are linked low-poly zone placeholders; repeated road elements use arrays.
+No vehicles, pedestrians, rain, nighttime setup or animation were added.
+
+REFERENCE CAMERAS AND VISUAL DIFFERENCES
+All six cameras use the same geometry. Background images are camera overlays
+only and do not appear in rendered previews. Comparisons show reference LEFT,
+greybox RIGHT, each tile at 960x540; individual renders are also 960x540.
+
+0.png: Oblique alignment and landmark handedness established. Foreground deck
+coverage, pavilion position and construction-tower scale remain approximate.
+1.png: Lower axial layout established. Tower projects too far left and too large;
+the nearest pole/framing and apartment masses do not precisely match the image.
+2.png: Higher/wider view established. Horizon is lower in the greybox, tower is
+larger, and the skyline is much sparser than the reference.
+3.png: Centred road perspective established. Crane top is cropped, tower base
+projects too low, and apartment heights/spacing remain simplified estimates.
+4.png: Exact vertical orthographic camera. Six-lane cross-section and alternating
+barriers align broadly. Pole/dash phase, tree cover and roof footprints differ;
+the photographic image also shows building-side perspective absent in ortho.
+5.png: Correct reverse-facing layout: pylons/apartments left, WESTGATE right,
+water tank distant. Nearest pylon is cropped; building coverage and distant road
+crest/profile do not yet match. The greybox deck is straight and level.
+
+No definite geometric contradiction between the supplied images has been
+proven. Uncalibrated lenses, unknown camera poses and no surveyed distances
+leave the reconstruction under-constrained. Remaining fit errors are recorded
+as unresolved reconstruction/camera errors, not proof that the images disagree.
+Detailed windows, signage, foliage, roof equipment and ornaments are deferred.
+
+MEASURED HARDWARE AND PERFORMANCE
+macOS reports Radeon Pro 5500M with 8 GB VRAM and Intel UHD Graphics 630 with
+1,536 MB shared memory. Blender confirms AMD rendering through Metal. Free
+graphics memory was not exposed by the inspected interfaces.
+Scene: 1,463 objects; 1,414 mesh objects; 955 unique source mesh datablocks.
+Source: 8,444 unique vertices / 6,136 polygons. Evaluated meshes plus curves:
+54,496 vertices / 38,974 polygons / 91,404 triangles.
+
+Final EEVEE pass, 32 samples, 960x540, wall seconds including PNG write:
+0: 1.883; 1: 1.865; 2: 1.893; 3: 2.161; 4: 2.077; 5: 2.735.
+Solid whole-window redraw wall times: 0.765 s cold, then 0.076 and 0.056 s.
+These are measured redraws, not a claim of playback FPS. Earlier warm renders
+were faster; the results are not a forecast for rain, vehicles or final rendering.
+Raw data: documentation/stage_02a_metrics.json and hardware_stage_02a.json.
+
+REBUILD AND NEXT DECISION
+Build: scripts/02a_build_flyover_greybox.py, reading scripts/scene_config.json.
+Validation: scripts/02a_validate_greybox.py; functions collect_metrics(),
+render_one(index), make_comparison(index), viewport_benchmark(), finish().
+Scripts execute through MCP; build replaces its owned collections and uses a
+fixed seed. Repeated builds retained exactly six cameras/four separator rows,
+without accumulating scene objects. All work saves choose unused revisions.
+Original references and Stage 1 audit files were preserved.
+
+At the approved speed ranges, uninterrupted 40-second travel would be about
+778-833 m for the truck and 833-889 m for the Jeep. Actual travel will be shorter
+once braking and the stop are authored. Candidate detailed region Y=-350..650
+is 1,000 m; its final location requires later animation/camera coverage checks.
+
+Review the six comparisons and approve Stage 2A, or request corrections to its
+layout/cameras. Stage 2B and all vehicle/weather/animation work remain pending.

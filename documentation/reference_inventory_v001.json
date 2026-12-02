@@ -1,0 +1,117 @@
+{
+  "references": [
+    {
+      "file": "references/0.png",
+      "width_px": 1672,
+      "height_px": 941,
+      "sha256": "c67836d0ab9a93651cf93defa5102e2743d482049fa5199b247db05db3299d9c",
+      "visual_observation": "Oblique flyover view; striped barriers, piers, construction tower and crane left, pylons and apartments right.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/1.png",
+      "width_px": 1672,
+      "height_px": 941,
+      "sha256": "c783ea27b54481b929f14f3e4b16643042335b41997b6167c19fcc2917f46521",
+      "visual_observation": "Lower axial view; three lanes each way, central twin-arm poles, commercial frontage left, apartments right.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/2.png",
+      "width_px": 1672,
+      "height_px": 941,
+      "sha256": "c07be9fd68a637e3313b240465de30967f77e8cfb564a069cd2e90c1eab7de6e",
+      "visual_observation": "Higher wide axial view; skyline and tree coverage, white ornamental pavilion left, pylon corridor right.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/3.png",
+      "width_px": 1671,
+      "height_px": 941,
+      "sha256": "2e6a1a0237534afa4e81867b7a1489dc6210109a8119fed784542c9a08b815f6",
+      "visual_observation": "Near-centred axial view; barrier profiles, median poles, construction tower and parallel service roads.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/4.png",
+      "width_px": 1672,
+      "height_px": 941,
+      "sha256": "a8809edd8145aaaca445de651bfbcb8485205d45214cc0e47807f951f8e6c942",
+      "visual_observation": "Top-down view; two internal dashed dividers per carriageway, narrow median, pole spacing, trees, roofs and service roads.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/5.png",
+      "width_px": 1672,
+      "height_px": 941,
+      "sha256": "06334d4c9d118b87063548f1c07dde5adf57803c93d95f1b38501d587df36554",
+      "visual_observation": "Opposite direction; pylons and apartments left, WESTGATE commercial building right, distant elevated water tank.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/jeep-back.png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "sha256": "72c1a93cc16d235f09ad22dba8e9517b37dd93e72174a0057fd487a9560ed872",
+      "visual_observation": "Hardtop SUV; rear spare alloy wheel, rectangular red perimeter lamps, hinges and rear wiper area; blank plate.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/jeep-front.png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "sha256": "70236e484c8d7436ee967989a5d073e0dd359bffbfaaf6d7a3d1eb16fe7f5d5c",
+      "visual_observation": "Black short-wheelbase SUV; round lamps, five visible vertical grille openings, broad fenders, wipers, right-hand steering; blank plate.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/jeep-left.png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "sha256": "94dfad724734fe86c1c2b38e79dd20add5fd40d71b7105ec5e10cd4eb8d34e3b",
+      "visual_observation": "One side door, exposed hinges, side step, hardtop seams, alloy wheels and rear spare; fuel flap visible aft.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/jeep-right.png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "sha256": "e663ed3718dbade34dd36207e278eab55712b904a57010f4f24023cc62af7c1c",
+      "visual_observation": "Opposite profile; steering visible, one side door, hinges, fender trim, side step and spare projection.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/truck-back.png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "sha256": "fe564d039d682181f23ccfd610ac2873588915c837baf8e79fbbf26b46039e8e",
+      "visual_observation": "Open bed visible above shut tailgate; hinges/latches, hazard stripes, rectangular lamps, underride bar, dual rear tyres; matching plate.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/truck-front.png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "sha256": "8760f703b5de8f63363b617bef3e0b02d7f206f928bb8256f1dc9ef934a9bac5",
+      "visual_observation": "Yellow cab-over tipper; black grille/bumper, rectangular lamps, paired mirrors, wipers, right-hand steering; GJ 01 XX 4582.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/truck-left.png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "sha256": "8cf01c6eeff5550bc41d71226847cf049c196a5379ae4c936a0857c5eca21d71",
+      "visual_observation": "Two axles; ribbed bed, cab steps, tank and chassis plumbing; empty open top, no cover visible.",
+      "physical_scale_measured": false
+    },
+    {
+      "file": "references/truck-right.png",
+      "width_px": 1254,
+      "height_px": 1254,
+      "sha256": "93fe803d321aecd4a889cbf85c9510e9af66402eabcaac8cdf2fcfead7e5ba6d",
+      "visual_observation": "Opposite profile; steering visible, bed ribs, tank and equipment box, rear mudguards; details require reconciliation across views.",
+      "physical_scale_measured": false
+    }
+  ],
+  "scene": null
+}

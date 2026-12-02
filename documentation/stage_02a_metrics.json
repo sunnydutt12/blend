@@ -1,0 +1,122 @@
+{
+  "scene": {
+    "blender": "4.5.17 LTS",
+    "gpu": {
+      "renderer_get": "Metal API",
+      "vendor_get": "AMD Radeon Pro 5500M",
+      "version_get": "1.2",
+      "backend_type_get": "METAL",
+      "device_type_get": "AMD"
+    },
+    "object_count": 1463,
+    "mesh_object_count": 1414,
+    "unique_mesh_datablocks": 955,
+    "unique_source_vertices": 8444,
+    "unique_source_polygons": 6136,
+    "evaluated_scene_geometry": {
+      "vertices": 54496,
+      "polygons": 38974,
+      "triangles": 91404
+    },
+    "checks": {
+      "exactly_six_validation_cameras": true,
+      "four_dashed_separator_rows": true,
+      "two_three_lane_carriageways": true,
+      "no_animation": true,
+      "only_daylight_sun": true,
+      "frame_range_1_960": true,
+      "preview_960_540": true,
+      "topdown_exact_vertical": true,
+      "road_deck_1500m": true
+    },
+    "render_settings": {
+      "engine": "BLENDER_EEVEE_NEXT",
+      "samples": 32,
+      "resolution": [
+        960,
+        540
+      ]
+    }
+  },
+  "renders": {
+    "4.png": {
+      "camera": "REF_04_Top_Down_90deg",
+      "seconds_wall_including_write": 2.0769294330093544,
+      "file": "/Users/sunnydutt/Documents/E/Projects/Blender-Studio/previews/stage_02a/ref_04_greybox.png",
+      "resolution": [
+        960,
+        540
+      ]
+    },
+    "3.png": {
+      "camera": "REF_03_Centred_Axial",
+      "seconds_wall_including_write": 2.160695474012755,
+      "file": "/Users/sunnydutt/Documents/E/Projects/Blender-Studio/previews/stage_02a/ref_03_greybox.png",
+      "resolution": [
+        960,
+        540
+      ]
+    },
+    "5.png": {
+      "camera": "REF_05_Opposite_Direction",
+      "seconds_wall_including_write": 2.734641824004939,
+      "file": "/Users/sunnydutt/Documents/E/Projects/Blender-Studio/previews/stage_02a/ref_05_greybox.png",
+      "resolution": [
+        960,
+        540
+      ]
+    },
+    "0.png": {
+      "camera": "REF_00_Oblique_Aerial",
+      "seconds_wall_including_write": 1.882507094007451,
+      "file": "/Users/sunnydutt/Documents/E/Projects/Blender-Studio/previews/stage_02a/ref_00_greybox.png",
+      "resolution": [
+        960,
+        540
+      ]
+    },
+    "1.png": {
+      "camera": "REF_01_Lower_Axial",
+      "seconds_wall_including_write": 1.8654620140150655,
+      "file": "/Users/sunnydutt/Documents/E/Projects/Blender-Studio/previews/stage_02a/ref_01_greybox.png",
+      "resolution": [
+        960,
+        540
+      ]
+    },
+    "2.png": {
+      "camera": "REF_02_Higher_Wide",
+      "seconds_wall_including_write": 1.8925972090219148,
+      "file": "/Users/sunnydutt/Documents/E/Projects/Blender-Studio/previews/stage_02a/ref_02_greybox.png",
+      "resolution": [
+        960,
+        540
+      ]
+    }
+  },
+  "viewport_redraw": {
+    "mode": "SOLID",
+    "trials": [
+      {
+        "seconds": 0.7650554850115441,
+        "operator_result": [
+          "FINISHED"
+        ]
+      },
+      {
+        "seconds": 0.07552817699615844,
+        "operator_result": [
+          "FINISHED"
+        ]
+      },
+      {
+        "seconds": 0.05638575501507148,
+        "operator_result": [
+          "FINISHED"
+        ]
+      }
+    ],
+    "meaning": "Whole-window redraw wall time, not playback FPS or material-preview benchmark"
+  },
+  "final_open_blend": "/Users/sunnydutt/Documents/E/Projects/Blender-Studio/scenes/work/s02a_flyover_greybox_v005.blend"
+}

@@ -1,0 +1,657 @@
+{
+  "coordinate_system": "metres; Z up; hero +Y on negative X; all physical sizes estimated",
+  "landmarks": [
+    {
+      "name": "Construction_Tower",
+      "base_xyz_m": [
+        -86,
+        350,
+        0
+      ],
+      "dimensions_xyz_m": [
+        29,
+        32,
+        105
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_00",
+      "base_xyz_m": [
+        45,
+        -120,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        35
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_01",
+      "base_xyz_m": [
+        47,
+        -54,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        38
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_02",
+      "base_xyz_m": [
+        49,
+        12,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        41
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_03",
+      "base_xyz_m": [
+        45,
+        78,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        44
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_04",
+      "base_xyz_m": [
+        47,
+        144,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        35
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_05",
+      "base_xyz_m": [
+        49,
+        210,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        38
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_06",
+      "base_xyz_m": [
+        45,
+        276,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        41
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_07",
+      "base_xyz_m": [
+        47,
+        342,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        44
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_08",
+      "base_xyz_m": [
+        49,
+        408,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        35
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_09",
+      "base_xyz_m": [
+        45,
+        474,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        38
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_10",
+      "base_xyz_m": [
+        47,
+        540,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        41
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "East_Apartment_11",
+      "base_xyz_m": [
+        49,
+        606,
+        0
+      ],
+      "dimensions_xyz_m": [
+        30,
+        39,
+        44
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "West_Apartment_00",
+      "base_xyz_m": [
+        -72,
+        -350,
+        0
+      ],
+      "dimensions_xyz_m": [
+        28,
+        35,
+        51
+      ],
+      "references": [
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "West_Apartment_01",
+      "base_xyz_m": [
+        -72,
+        -265,
+        0
+      ],
+      "dimensions_xyz_m": [
+        28,
+        35,
+        47
+      ],
+      "references": [
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "West_Apartment_02",
+      "base_xyz_m": [
+        -72,
+        -205,
+        0
+      ],
+      "dimensions_xyz_m": [
+        28,
+        35,
+        43
+      ],
+      "references": [
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "West_Commercial_Frontage",
+      "base_xyz_m": [
+        -48,
+        -165,
+        0
+      ],
+      "dimensions_xyz_m": [
+        25,
+        36,
+        19
+      ],
+      "references": [
+        "1.png",
+        "2.png",
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "WESTGATE",
+      "base_xyz_m": [
+        -70,
+        -150,
+        0
+      ],
+      "dimensions_xyz_m": [
+        36,
+        30,
+        36
+      ],
+      "references": [
+        "5.png"
+      ],
+      "category": "building",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "White_Ornamental_Pavilion",
+      "base_xyz_m": [
+        -35,
+        -30,
+        0
+      ],
+      "dimensions_xyz_m": [
+        19,
+        14,
+        8
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png"
+      ],
+      "category": "pavilion",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "Distant_Water_Tank",
+      "base_xyz_m": [
+        -25,
+        -640,
+        0
+      ],
+      "dimensions_xyz_m": [
+        4,
+        4,
+        25
+      ],
+      "references": [
+        "5.png"
+      ],
+      "category": "water tank",
+      "status": "provisional estimate",
+      "extent_scope": "named primary mass; secondary wings/roof/bowl may extend beyond this box"
+    },
+    {
+      "name": "Distant_Skyline_Zone",
+      "base_xyz_m": [
+        0,
+        300,
+        0
+      ],
+      "dimensions_xyz_m": [
+        850,
+        2150,
+        65
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "5.png"
+      ],
+      "category": "instanced/simple masses",
+      "status": "provisional estimate"
+    },
+    {
+      "name": "Roadside_Tree_Zones",
+      "base_xyz_m": [
+        0,
+        300,
+        0
+      ],
+      "dimensions_xyz_m": [
+        74,
+        1500,
+        14
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "linked low-poly crown placeholders",
+      "status": "provisional estimate"
+    },
+    {
+      "name": "Transmission_Corridor",
+      "base_xyz_m": [
+        30,
+        300,
+        0
+      ],
+      "dimensions_xyz_m": [
+        16,
+        1450,
+        55
+      ],
+      "tower_y_coordinates_m": [
+        -350,
+        -170,
+        10,
+        190,
+        370,
+        550,
+        730,
+        910
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "category": "electrical infrastructure",
+      "status": "provisional estimate"
+    },
+    {
+      "name": "Construction_Crane",
+      "base_xyz_m": [
+        -86,
+        350,
+        100
+      ],
+      "dimensions_xyz_m": [
+        68,
+        0.8,
+        30
+      ],
+      "references": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "category": "crane assembly",
+      "status": "provisional estimate"
+    }
+  ],
+  "validation_cameras": [
+    {
+      "name": "REF_00_Oblique_Aerial",
+      "position_xyz_m": [
+        -24.0,
+        -220.0,
+        30.0
+      ],
+      "rotation_xyz_degrees": [
+        84.83339469928123,
+        4.1713427558380663e-07,
+        -9.46232209498764
+      ],
+      "lens_mm": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0,
+      "reference": "0.png"
+    },
+    {
+      "name": "REF_01_Lower_Axial",
+      "position_xyz_m": [
+        -3.0,
+        -190.0,
+        20.0
+      ],
+      "rotation_xyz_degrees": [
+        84.04488351054911,
+        -9.860843520561331e-08,
+        -1.4943338662162482
+      ],
+      "lens_mm": 32.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0,
+      "reference": "1.png"
+    },
+    {
+      "name": "REF_02_Higher_Wide",
+      "position_xyz_m": [
+        -2.0,
+        -220.0,
+        30.0
+      ],
+      "rotation_xyz_degrees": [
+        83.7230245062906,
+        -8.737925154165994e-08,
+        -0.5729387858605894
+      ],
+      "lens_mm": 30.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0,
+      "reference": "2.png"
+    },
+    {
+      "name": "REF_03_Centred_Axial",
+      "position_xyz_m": [
+        0.0,
+        -160.0,
+        22.0
+      ],
+      "rotation_xyz_degrees": [
+        84.9993546357342,
+        -0.0,
+        0.0
+      ],
+      "lens_mm": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0,
+      "reference": "3.png"
+    },
+    {
+      "name": "REF_04_Top_Down_90deg",
+      "position_xyz_m": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "rotation_xyz_degrees": [
+        0.0,
+        0.0,
+        -90.00000250447816
+      ],
+      "lens_mm": 50.0,
+      "type": "ORTHO",
+      "ortho_scale": 140.0,
+      "reference": "4.png"
+    },
+    {
+      "name": "REF_05_Opposite_Direction",
+      "position_xyz_m": [
+        0.0,
+        65.0,
+        23.0
+      ],
+      "rotation_xyz_degrees": [
+        84.47246018278108,
+        -8.611194756994519e-06,
+        -179.999991348578
+      ],
+      "lens_mm": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0,
+      "reference": "5.png"
+    }
+  ]
+}
