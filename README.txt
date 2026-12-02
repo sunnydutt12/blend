@@ -1,59 +1,47 @@
 Ahmedabad Iskcon Flyover — Blender cinematic project
 
-Blender 4.5.17 LTS / EEVEE / metric units / Z up.
+CURRENT REVIEW
+Stage 02A-R foundation approved at fbdd2f9. Stage 02B-1 infrastructure delivered
+for visual review. Stage 02B-2 and later stages have not started.
+Open scenes/work/s02b1_infrastructure_v005.blend in Blender 4.5.17 LTS.
+Read documentation/stage_02b_1_report.md and previews/stage_02b_1/.
 
-CURRENT STATUS
-Stage 02A-R refinement delivered for review; Stage 02A is NOT approved. Stage 2B, vehicles, weather, animation,
-collision and final production rendering remain pending approval.
-
-OPEN THE PROJECT
-Open scenes/work/s02ar_flyover_refined_v009.blend in Blender 4.5 LTS.
-Original Stage 02A v001-v005 and all refinement working revisions are preserved.
-Seven reference cameras (including orthographic and perspective top-down views)
-and six technical cameras share one editable 1,500 m flyover environment.
-
-REVIEW
-documentation/stage_02a_revision_report.md describes visual differences,
-unresolved camera/layout issues, hardware and measured performance.
-previews/stage_02a_revision/ contains 13 scene renders, annotated diagnostics,
-control overlays and three-panel comparisons: reference LEFT, v005 MIDDLE,
-refinement RIGHT. Original Stage 02A previews remain in previews/stage_02a/.
-Camera matches and physical sizes are estimates; significant residuals remain.
+CONTINUITY
+One shared editable environment; metric Z-up, +Y hero travel on negative X.
+Primary deck 1500 x 23.7 m; 3 x 3.5 m lanes each way; driving surface Z=8.03 m.
+Both original and approved-copy v009 checkpoints are unchanged. No vehicles,
+animation, rain, wetness, physics or night setup. All streetlights off.
 
 REBUILD
-scripts/scene_config.json is the shared configuration.
-scripts/02a_refine_flyover_greybox.py rebuilds the owned S02A_* collections,
-uses a deterministic seed and saves a new incremental .blend revision.
-In Blender's Python Console, with PROJECT_ROOT replaced by your clone path:
+Use Blender MCP and runpy.run_path('PROJECT_ROOT/scripts/FILENAME', run_name='__main__').
+Open scenes/milestones/s02ar_APPROVED_v009.blend, then execute in order:
+  02b1_material_test.py — inspect aerial/medium/close material tests first
+  02b1_camera_audit.py
+  02b1_refine_infrastructure.py
+  02b1_validate.py
+Scripts derive their root from __file__; no greybox rebuild is needed.
+Frozen foundation configuration: scripts/scene_config_stage_02ar_approved.json.
+Stage configuration: scripts/scene_config_stage_02b_1.json.
+Do not run historical 02a_revision_prepare.py: it resets solved configuration.
 
-  import runpy
-  runpy.run_path('PROJECT_ROOT/scripts/02a_refine_flyover_greybox.py', run_name='__main__')
+ASSETS AND PORTABILITY
+Keep the repository structure. Required Poly Haven CC0 maps are committed under
+textures/polyhaven/asphalt_03/, with relative paths and a tested relocated scene.
+Asset register: documentation/stage_02b_1_asset_register.json.
+Reusable library: assets/environment/stage_02b_1/infrastructure_library.blend.
+Optional packing: File > External Data > Pack Resources, Save As a NEW file.
+Unused optional downloads and the redundant packed 02B-1 v001 bootstrap remain
+local/ignored. Compact v002 and later work revisions are retained.
 
-Render the review package using scripts/02a_revision_validate.py, then save a fresh
-revision to retain the technical cameras. Read the report for calibration/rebuild
-details. Do not run 02a_revision_prepare.py for a normal rebuild: it resets the
-solved configuration. The old baseline config and scripts remain preserved.
-The reference audit script also runs with system Python without modifying Blender.
-Production operations in the original session were executed through Blender MCP.
+REVIEW CONTENTS
+Seven three-panel source / approved foundation / new infrastructure comparisons,
+eleven infrastructure details and six material-test views. All original 14
+reference images and historic reviews remain unchanged. Top-down width mismatch
+and other unresolved reference discrepancies are documented candidly.
 
 STRUCTURE
-references/       Original 14 supplied PNG reference images
-scripts/          Reusable build/audit/validation scripts and shared configuration
-assets/           Future reusable vehicle and environment assets
-textures/         Future texture maps
-scenes/work/      Incremental working Blender scenes
-scenes/milestones/ Future approved production milestones
-previews/         Greybox review renders and reference comparisons
-renders/          Future final image sequences
-documentation/   Plans, reference inventory, landmark coordinates and validation
+references/ scripts/ assets/ textures/ scenes/work/ scenes/milestones/
+previews/ renders/ documentation/
 
-PORTABILITY
-Scripts derive the project root from their own location; keep the folder structure.
-Camera overlays use relative reference paths. Existing audit/performance records
-retain original-machine absolute paths as historical records, not runtime settings.
-Use the latest refinement scene for review; original Stage 02A v005 is the baseline.
-Stage 02B remains gated on explicit approval of Stage 02A.
+User-supplied reference imagery is included; no third-party reuse licence is asserted.
 No paid generation providers or purchased assets were used.
-
-This repository includes user-supplied reference imagery. No licence granting
-third-party reuse of that imagery is asserted by this repository.

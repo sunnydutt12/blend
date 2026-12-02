@@ -1,0 +1,55 @@
+{
+  "test": "Opened a copy under /tmp/blender-stage02b-portability with only copied reference images and required texture maps; no original-project absolute image dependencies",
+  "images": [
+    {
+      "name": "0.png",
+      "path": "//../../scenes/work/../../references/0.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "1.png",
+      "path": "//../../scenes/work/../../references/1.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "2.png",
+      "path": "//../../scenes/work/../../references/2.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "3.png",
+      "path": "//../../scenes/work/../../references/3.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "4.png",
+      "path": "//../../scenes/work/../../references/4.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "5.png",
+      "path": "//../../scenes/work/../../references/5.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "asphalt_03_Diffuse",
+      "path": "//../../scenes/work/../../textures/polyhaven/asphalt_03/asphalt_03_Diffuse_2k.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "asphalt_03_Rough",
+      "path": "//../../scenes/work/../../textures/polyhaven/asphalt_03/asphalt_03_Rough_2k.png",
+      "exists": true,
+      "packed": false
+    }
+  ],
+  "missing": [],
+  "passed": true
+}

@@ -15,3 +15,10 @@ __pycache__/
 *.key
 *.p12
 credentials*.json
+
+# Local Stage 02B-1 bootstrap contains redundant packed downloads. The approved
+# foundation + scripts rebuild it; compact external-map review scenes are tracked.
+scenes/work/s02b1_infrastructure_v001.blend
+# Optional downloaded maps are unused by all delivered shaders.
+textures/polyhaven/asphalt_03/*_Displacement_*.png
+textures/polyhaven/asphalt_03/*_nor_gl_*.png

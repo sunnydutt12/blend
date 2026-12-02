@@ -1,0 +1,3699 @@
+{
+  "road_model_dimensions_m": [
+    23.7,
+    1500
+  ],
+  "lane_model_width_m": 3.5,
+  "real_world_dimensions": "estimated, no survey",
+  "observed_barrier_span_px": 167.4,
+  "original_projected_deck_span_px": 126.4,
+  "explanation": "ORTHO height has no effect; ortho scale controls framing. REF04P focal length / road-plane distance was selected to match REF04 scale. Barrier profile changes cannot account for ~33% width discrepancy. Focal/height are underdetermined; shared ground layout also has residual errors.",
+  "trials": [
+    {
+      "camera": "REF_04_Top_Down_90deg",
+      "before": {
+        "name": "REF_04_Top_Down_90deg",
+        "position": [
+          0.7484610080718994,
+          -41.21723937988281,
+          150.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          -1.570796251296997
+        ],
+        "type": "ORTHO",
+        "lens_mm": 50.0,
+        "ortho_scale": 180.0,
+        "shift_x": 0.0,
+        "shift_y": 0.0
+      },
+      "after": {
+        "name": "REF_04_Top_Down_90deg",
+        "position": [
+          0.7484610080718994,
+          -41.21723937988281,
+          150.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          -1.570796251296997
+        ],
+        "type": "ORTHO",
+        "lens_mm": 50.0,
+        "ortho_scale": 171.0,
+        "shift_x": 0.0,
+        "shift_y": 0.0
+      },
+      "tests": [
+        {
+          "scale_factor": 1,
+          "camera": {
+            "name": "REF_04_Top_Down_90deg",
+            "position": [
+              0.7484610080718994,
+              -41.21723937988281,
+              150.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              -1.570796251296997
+            ],
+            "type": "ORTHO",
+            "lens_mm": 50.0,
+            "ortho_scale": 180.0,
+            "shift_x": 0.0,
+            "shift_y": 0.0
+          },
+          "groups_rms_px": {
+            "landmark": 42.159449036158044,
+            "top_road_line": 14.613912029766654
+          },
+          "controls": [
+            {
+              "id": "barrier_pos_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.35
+              ],
+              "projected": [
+                0.2,
+                0.39257735230805846
+              ],
+              "error_px": 22.991770246351578
+            },
+            {
+              "id": "barrier_pos_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.35
+              ],
+              "projected": [
+                0.8,
+                0.3925774347055197
+              ],
+              "error_px": 22.99181474098065
+            },
+            {
+              "id": "lane_pos_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.403
+              ],
+              "projected": [
+                0.2,
+                0.43183663138708517
+              ],
+              "error_px": 15.571780949025978
+            },
+            {
+              "id": "lane_pos_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.403
+              ],
+              "projected": [
+                0.8,
+                0.43183671120962575
+              ],
+              "error_px": 15.57182405319789
+            },
+            {
+              "id": "lane_pos_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.447
+              ],
+              "projected": [
+                0.2,
+                0.4664045239385073
+              ],
+              "error_px": 10.47844292679393
+            },
+            {
+              "id": "lane_pos_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.447
+              ],
+              "projected": [
+                0.8,
+                0.46640460376104786
+              ],
+              "error_px": 10.478486030965842
+            },
+            {
+              "id": "median_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.505
+              ],
+              "projected": [
+                0.2,
+                0.5073921645577852
+              ],
+              "error_px": 1.291768861204028
+            },
+            {
+              "id": "median_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.505
+              ],
+              "projected": [
+                0.8,
+                0.5073922443803258
+              ],
+              "error_px": 1.2918119653759397
+            },
+            {
+              "id": "lane_neg_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.562
+              ],
+              "projected": [
+                0.2,
+                0.548379822906074
+              ],
+              "error_px": 7.354895630720064
+            },
+            {
+              "id": "lane_neg_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.562
+              ],
+              "projected": [
+                0.8,
+                0.548379904016075
+              ],
+              "error_px": 7.354851831319557
+            },
+            {
+              "id": "lane_neg_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.605
+              ],
+              "projected": [
+                0.2,
+                0.5829477275308077
+              ],
+              "error_px": 11.90822713336383
+            },
+            {
+              "id": "lane_neg_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.605
+              ],
+              "projected": [
+                0.8,
+                0.5829478073533483
+              ],
+              "error_px": 11.908184029191919
+            },
+            {
+              "id": "barrier_neg_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.66
+              ],
+              "projected": [
+                0.2,
+                0.6222069824632113
+              ],
+              "error_px": 20.408229469865933
+            },
+            {
+              "id": "barrier_neg_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.66
+              ],
+              "projected": [
+                0.8,
+                0.6222070622857518
+              ],
+              "error_px": 20.40818636569402
+            },
+            {
+              "id": "light_15_center",
+              "group": "landmark",
+              "observed": [
+                0.103,
+                0.505
+              ],
+              "projected": [
+                0.1568249613046646,
+                0.507392168045044
+              ],
+              "error_px": 51.68810711066676
+            },
+            {
+              "id": "light_14_center",
+              "group": "landmark",
+              "observed": [
+                0.352,
+                0.505
+              ],
+              "projected": [
+                0.35791653394699097,
+                0.5073921978473663
+              ],
+              "error_px": 5.824917669999959
+            },
+            {
+              "id": "light_13_center",
+              "group": "landmark",
+              "observed": [
+                0.57,
+                0.505
+              ],
+              "projected": [
+                0.5590081214904785,
+                0.5073922276496887
+              ],
+              "error_px": 10.630980705269279
+            },
+            {
+              "id": "light_12_center",
+              "group": "landmark",
+              "observed": [
+                0.839,
+                0.505
+              ],
+              "projected": [
+                0.7600996494293213,
+                0.5073922574520111
+              ],
+              "error_px": 75.75535172821249
+            },
+            {
+              "id": "pavilion_roof_topdown",
+              "group": "landmark",
+              "observed": [
+                0.59,
+                0.915
+              ],
+              "projected": [
+                0.5886147618293762,
+                0.8925774097442627
+              ],
+              "error_px": 12.181006563628053
+            },
+            {
+              "id": "pylon_topdown_base",
+              "group": "landmark",
+              "observed": [
+                0.383,
+                0.25
+              ],
+              "projected": [
+                0.3886021673679352,
+                0.2110958695411682
+              ],
+              "error_px": 21.685698012151093
+            },
+            {
+              "id": "pylon_topdown_top",
+              "group": "landmark",
+              "observed": [
+                0.371,
+                0.11
+              ],
+              "projected": [
+                0.3886021673679352,
+                0.2110958695411682
+              ],
+              "error_px": 57.147234694974124
+            }
+          ],
+          "context_rms_px": 12.989398082803572,
+          "context": [
+            {
+              "label": "east_service_centre",
+              "observed_v": 0.278,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.31973791122436523,
+              "error_px": 22.538472061157215
+            },
+            {
+              "label": "west_service_centre",
+              "observed_v": 0.718,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.6950465142726898,
+              "error_px": 12.394882292747482
+            },
+            {
+              "label": "east_building_frontage",
+              "observed_v": 0.155,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.16171318292617798,
+              "error_px": 3.625118780136109
+            },
+            {
+              "label": "west_canopy_inner",
+              "observed_v": 0.755,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.7543057799339294,
+              "error_px": 0.374878835678103
+            }
+          ],
+          "building_projections": [
+            {
+              "name": "S02A_East_Apartment_00",
+              "bounds_uv": [
+                0.7616989612579346,
+                -0.07498455047607422,
+                0.9505878686904907,
+                0.16205257177352905
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_01",
+              "bounds_uv": [
+                0.46725451946258545,
+                -0.12436723709106445,
+                0.6228100657463074,
+                0.13242286443710327
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_02",
+              "bounds_uv": [
+                0.16169893741607666,
+                -0.04535496234893799,
+                0.32836562395095825,
+                0.1916821002960205
+              ]
+            }
+          ]
+        },
+        {
+          "scale_factor": 0.95,
+          "camera": {
+            "name": "REF_04_Top_Down_90deg",
+            "position": [
+              0.7484610080718994,
+              -41.21723937988281,
+              150.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              -1.570796251296997
+            ],
+            "type": "ORTHO",
+            "lens_mm": 50.0,
+            "ortho_scale": 171.0,
+            "shift_x": 0.0,
+            "shift_y": 0.0
+          },
+          "groups_rms_px": {
+            "landmark": 34.45327726590284,
+            "top_road_line": 12.479562301550718
+          },
+          "controls": [
+            {
+              "id": "barrier_pos_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.35
+              ],
+              "projected": [
+                0.2,
+                0.3869235317055691
+              ],
+              "error_px": 19.938707121007322
+            },
+            {
+              "id": "barrier_pos_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.35
+              ],
+              "projected": [
+                0.8,
+                0.3869236124293315
+              ],
+              "error_px": 19.938750711839013
+            },
+            {
+              "id": "lane_pos_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.403
+              ],
+              "projected": [
+                0.2,
+                0.4282490653360067
+              ],
+              "error_px": 13.63449528144361
+            },
+            {
+              "id": "lane_pos_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.403
+              ],
+              "projected": [
+                0.8,
+                0.42824914361359445
+              ],
+              "error_px": 13.63453755134099
+            },
+            {
+              "id": "lane_pos_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.447
+              ],
+              "projected": [
+                0.2,
+                0.4646363059823025
+              ],
+              "error_px": 9.523605230443339
+            },
+            {
+              "id": "lane_pos_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.447
+              ],
+              "projected": [
+                0.8,
+                0.4646363867060649
+              ],
+              "error_px": 9.523648821275033
+            },
+            {
+              "id": "median_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.505
+              ],
+              "projected": [
+                0.2,
+                0.5077812295510613
+              ],
+              "error_px": 1.501863957573104
+            },
+            {
+              "id": "median_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.505
+              ],
+              "projected": [
+                0.8,
+                0.5077813090517365
+              ],
+              "error_px": 1.5019068879376873
+            },
+            {
+              "id": "lane_neg_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.562
+              ],
+              "projected": [
+                0.2,
+                0.5509261290375699
+              ],
+              "error_px": 5.979890319712295
+            },
+            {
+              "id": "lane_neg_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.562
+              ],
+              "projected": [
+                0.8,
+                0.5509262097613322
+              ],
+              "error_px": 5.979846728880631
+            },
+            {
+              "id": "lane_neg_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.605
+              ],
+              "projected": [
+                0.2,
+                0.587313393766116
+              ],
+              "error_px": 9.55076736629734
+            },
+            {
+              "id": "lane_neg_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.605
+              ],
+              "projected": [
+                0.8,
+                0.5873134744898784
+              ],
+              "error_px": 9.550723775465675
+            },
+            {
+              "id": "barrier_neg_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.66
+              ],
+              "projected": [
+                0.2,
+                0.6286389331166257
+              ],
+              "error_px": 16.93497611702216
+            },
+            {
+              "id": "barrier_neg_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.66
+              ],
+              "projected": [
+                0.8,
+                0.628639013840388
+              ],
+              "error_px": 16.934932526190494
+            },
+            {
+              "id": "light_15_center",
+              "group": "landmark",
+              "observed": [
+                0.103,
+                0.505
+              ],
+              "projected": [
+                0.13876311480998993,
+                0.5077812373638153
+              ],
+              "error_px": 34.365423888967875
+            },
+            {
+              "id": "light_14_center",
+              "group": "landmark",
+              "observed": [
+                0.352,
+                0.505
+              ],
+              "projected": [
+                0.3504384458065033,
+                0.5077812373638153
+              ],
+              "error_px": 2.1220002170479986
+            },
+            {
+              "id": "light_13_center",
+              "group": "landmark",
+              "observed": [
+                0.57,
+                0.505
+              ],
+              "projected": [
+                0.5621138215065002,
+                0.5077812671661377
+              ],
+              "error_px": 7.718265970437653
+            },
+            {
+              "id": "light_12_center",
+              "group": "landmark",
+              "observed": [
+                0.839,
+                0.505
+              ],
+              "projected": [
+                0.77378910779953,
+                0.5077812969684601
+              ],
+              "error_px": 62.62047002453448
+            },
+            {
+              "id": "pavilion_roof_topdown",
+              "group": "landmark",
+              "observed": [
+                0.59,
+                0.915
+              ],
+              "projected": [
+                0.593278706073761,
+                0.913239374756813
+              ],
+              "error_px": 3.288011913285412
+            },
+            {
+              "id": "pylon_topdown_base",
+              "group": "landmark",
+              "observed": [
+                0.383,
+                0.25
+              ],
+              "projected": [
+                0.3827391266822815,
+                0.1958904266357422
+              ],
+              "error_px": 29.22024285446863
+            },
+            {
+              "id": "pylon_topdown_top",
+              "group": "landmark",
+              "observed": [
+                0.371,
+                0.11
+              ],
+              "projected": [
+                0.3827391266822815,
+                0.1958904266357422
+              ],
+              "error_px": 47.7303304622813
+            }
+          ],
+          "context_rms_px": 10.405103682269047,
+          "context": [
+            {
+              "label": "east_service_centre",
+              "observed_v": 0.278,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.3102504014968872,
+              "error_px": 17.41521680831908
+            },
+            {
+              "label": "west_service_centre",
+              "observed_v": 0.718,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.7053121328353882,
+              "error_px": 6.8514482688903655
+            },
+            {
+              "label": "east_building_frontage",
+              "observed_v": 0.155,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.14390861988067627,
+              "error_px": 5.989345264434814
+            },
+            {
+              "label": "west_canopy_inner",
+              "observed_v": 0.755,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.7676903009414673,
+              "error_px": 6.852762508392331
+            }
+          ],
+          "building_projections": [
+            {
+              "name": "S02A_East_Apartment_00",
+              "bounds_uv": [
+                0.7754725813865662,
+                -0.105246901512146,
+                0.9743030071258545,
+                0.14426583051681519
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_01",
+              "bounds_uv": [
+                0.46553105115890503,
+                -0.15722870826721191,
+                0.6292737722396851,
+                0.11307674646377563
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_02",
+              "bounds_uv": [
+                0.14389361441135406,
+                -0.07405781745910645,
+                0.31933221220970154,
+                0.17545485496520996
+              ]
+            }
+          ]
+        },
+        {
+          "scale_factor": 0.9,
+          "camera": {
+            "name": "REF_04_Top_Down_90deg",
+            "position": [
+              0.7484610080718994,
+              -41.21723937988281,
+              150.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              -1.570796251296997
+            ],
+            "type": "ORTHO",
+            "lens_mm": 50.0,
+            "ortho_scale": 162.0,
+            "shift_x": 0.0,
+            "shift_y": 0.0
+          },
+          "groups_rms_px": {
+            "landmark": 28.71965565189647,
+            "top_road_line": 10.135443383752568
+          },
+          "controls": [
+            {
+              "id": "barrier_pos_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.35
+              ],
+              "projected": [
+                0.2,
+                0.3806415138627075
+              ],
+              "error_px": 16.546417485862065
+            },
+            {
+              "id": "barrier_pos_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.35
+              ],
+              "projected": [
+                0.8,
+                0.3806415949727051
+              ],
+              "error_px": 16.546461285260772
+            },
+            {
+              "id": "lane_pos_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.403
+              ],
+              "projected": [
+                0.2,
+                0.4242628991362294
+              ],
+              "error_px": 11.481965533563855
+            },
+            {
+              "id": "lane_pos_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.403
+              ],
+              "projected": [
+                0.8,
+                0.42426297792879847
+              ],
+              "error_px": 11.48200808155116
+            },
+            {
+              "id": "lane_pos_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.447
+              ],
+              "projected": [
+                0.2,
+                0.46267169097910155
+              ],
+              "error_px": 8.46271312871483
+            },
+            {
+              "id": "lane_pos_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.447
+              ],
+              "projected": [
+                0.8,
+                0.46267177208909915
+              ],
+              "error_px": 8.462756928113539
+            },
+            {
+              "id": "median_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.505
+              ],
+              "projected": [
+                0.2,
+                0.5082135258983485
+              ],
+              "error_px": 1.7353039851081609
+            },
+            {
+              "id": "median_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.505
+              ],
+              "projected": [
+                0.8,
+                0.5082136058496318
+              ],
+              "error_px": 1.7353471588011815
+            },
+            {
+              "id": "lane_neg_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.562
+              ],
+              "projected": [
+                0.2,
+                0.5537553666020416
+              ],
+              "error_px": 4.45210203489756
+            },
+            {
+              "id": "lane_neg_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.562
+              ],
+              "projected": [
+                0.8,
+                0.5537554477120392
+              ],
+              "error_px": 4.4520582354988525
+            },
+            {
+              "id": "lane_neg_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.605
+              ],
+              "projected": [
+                0.2,
+                0.5921641526604675
+              ],
+              "error_px": 6.931357563347533
+            },
+            {
+              "id": "lane_neg_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.605
+              ],
+              "projected": [
+                0.8,
+                0.5921642337704651
+              ],
+              "error_px": 6.931313763948825
+            },
+            {
+              "id": "barrier_neg_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.66
+              ],
+              "projected": [
+                0.2,
+                0.6357855437184357
+              ],
+              "error_px": 13.075806392044765
+            },
+            {
+              "id": "barrier_neg_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.66
+              ],
+              "projected": [
+                0.8,
+                0.6357856248284333
+              ],
+              "error_px": 13.075762592646056
+            },
+            {
+              "id": "light_15_center",
+              "group": "landmark",
+              "observed": [
+                0.103,
+                0.505
+              ],
+              "projected": [
+                0.11869440227746964,
+                0.5082135200500488
+              ],
+              "error_px": 15.16622872042072
+            },
+            {
+              "id": "light_14_center",
+              "group": "landmark",
+              "observed": [
+                0.352,
+                0.505
+              ],
+              "projected": [
+                0.3421294689178467,
+                0.5082135498523712
+              ],
+              "error_px": 9.633296515950066
+            },
+            {
+              "id": "light_13_center",
+              "group": "landmark",
+              "observed": [
+                0.57,
+                0.505
+              ],
+              "projected": [
+                0.5655645728111267,
+                0.5082135796546936
+              ],
+              "error_px": 4.598046399373506
+            },
+            {
+              "id": "light_12_center",
+              "group": "landmark",
+              "observed": [
+                0.839,
+                0.505
+              ],
+              "projected": [
+                0.788999617099762,
+                0.508213609457016
+              ],
+              "error_px": 48.031726231143146
+            },
+            {
+              "id": "pavilion_roof_topdown",
+              "group": "landmark",
+              "observed": [
+                0.59,
+                0.915
+              ],
+              "projected": [
+                0.598460853099823,
+                0.9361971244215965
+              ],
+              "error_px": 14.035485144406756
+            },
+            {
+              "id": "pylon_topdown_base",
+              "group": "landmark",
+              "observed": [
+                0.383,
+                0.25
+              ],
+              "projected": [
+                0.3762246370315552,
+                0.17899543046951294
+              ],
+              "error_px": 38.89024770179248
+            },
+            {
+              "id": "pylon_topdown_top",
+              "group": "landmark",
+              "observed": [
+                0.371,
+                0.11
+              ],
+              "projected": [
+                0.3762246370315552,
+                0.17899543046951294
+              ],
+              "error_px": 37.59362292996404
+            }
+          ],
+          "context_rms_px": 12.623170080164908,
+          "context": [
+            {
+              "label": "east_service_centre",
+              "observed_v": 0.278,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.2997087836265564,
+              "error_px": 11.72274315834044
+            },
+            {
+              "label": "west_service_centre",
+              "observed_v": 0.718,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.7167183756828308,
+              "error_px": 0.692077131271347
+            },
+            {
+              "label": "east_building_frontage",
+              "observed_v": 0.155,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.12412577867507935,
+              "error_px": 16.672079515457153
+            },
+            {
+              "label": "west_canopy_inner",
+              "observed_v": 0.755,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.7825619876384735,
+              "error_px": 14.883473324775693
+            }
+          ],
+          "building_projections": [
+            {
+              "name": "S02A_East_Apartment_00",
+              "bounds_uv": [
+                0.7907766103744507,
+                -0.1388716697692871,
+                1.0006531476974487,
+                0.12450283765792847
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_01",
+              "bounds_uv": [
+                0.46361613273620605,
+                -0.19374144077301025,
+                0.6364556550979614,
+                0.09158098697662354
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_02",
+              "bounds_uv": [
+                0.12410992383956909,
+                -0.1059499979019165,
+                0.309295117855072,
+                0.15742456912994385
+              ]
+            }
+          ]
+        },
+        {
+          "scale_factor": 0.8,
+          "camera": {
+            "name": "REF_04_Top_Down_90deg",
+            "position": [
+              0.7484610080718994,
+              -41.21723937988281,
+              150.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              -1.570796251296997
+            ],
+            "type": "ORTHO",
+            "lens_mm": 50.0,
+            "ortho_scale": 144.0,
+            "shift_x": 0.0,
+            "shift_y": 0.0
+          },
+          "groups_rms_px": {
+            "landmark": 34.69806068570856,
+            "top_road_line": 4.923487488327055
+          },
+          "controls": [
+            {
+              "id": "barrier_pos_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.35
+              ],
+              "projected": [
+                0.2,
+                0.36572170068480486
+              ],
+              "error_px": 8.489718369794637
+            },
+            {
+              "id": "barrier_pos_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.35
+              ],
+              "projected": [
+                0.8,
+                0.3657217830822633
+              ],
+              "error_px": 8.48976286442218
+            },
+            {
+              "id": "lane_pos_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.403
+              ],
+              "projected": [
+                0.2,
+                0.414795778338278
+              ],
+              "error_px": 6.3697203026701175
+            },
+            {
+              "id": "lane_pos_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.403
+              ],
+              "projected": [
+                0.8,
+                0.4147958586758
+              ],
+              "error_px": 6.36976368493198
+            },
+            {
+              "id": "lane_pos_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.447
+              ],
+              "projected": [
+                0.2,
+                0.4580056291263945
+              ],
+              "error_px": 5.943039728253012
+            },
+            {
+              "id": "lane_pos_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.447
+              ],
+              "projected": [
+                0.8,
+                0.45800570946391644
+              ],
+              "error_px": 5.943083110514875
+            },
+            {
+              "id": "median_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.505
+              ],
+              "projected": [
+                0.2,
+                0.5092402201099911
+              ],
+              "error_px": 2.289718859395218
+            },
+            {
+              "id": "median_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.505
+              ],
+              "projected": [
+                0.8,
+                0.5092403014774813
+              ],
+              "error_px": 2.2897627978399204
+            },
+            {
+              "id": "lane_neg_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.562
+              ],
+              "projected": [
+                0.2,
+                0.5604747753780729
+              ],
+              "error_px": 0.8236212958406708
+            },
+            {
+              "id": "lane_neg_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.562
+              ],
+              "projected": [
+                0.8,
+                0.5604748557155949
+              ],
+              "error_px": 0.8235779135788079
+            },
+            {
+              "id": "lane_neg_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.605
+              ],
+              "projected": [
+                0.2,
+                0.6036846738262692
+              ],
+              "error_px": 0.7102761338146091
+            },
+            {
+              "id": "lane_neg_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.605
+              ],
+              "projected": [
+                0.8,
+                0.6036847551937594
+              ],
+              "error_px": 0.7102321953699064
+            },
+            {
+              "id": "barrier_neg_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.66
+              ],
+              "projected": [
+                0.2,
+                0.6527587395351774
+              ],
+              "error_px": 3.910280651004232
+            },
+            {
+              "id": "barrier_neg_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.66
+              ],
+              "projected": [
+                0.8,
+                0.6527588198726993
+              ],
+              "error_px": 3.910237268742369
+            },
+            {
+              "id": "light_15_center",
+              "group": "landmark",
+              "observed": [
+                0.103,
+                0.505
+              ],
+              "projected": [
+                0.07103119790554047,
+                0.5092402100563049
+              ],
+              "error_px": 30.775346582150547
+            },
+            {
+              "id": "light_14_center",
+              "group": "landmark",
+              "observed": [
+                0.352,
+                0.505
+              ],
+              "projected": [
+                0.3223956823348999,
+                0.5092402398586273
+              ],
+              "error_px": 28.512234229422365
+            },
+            {
+              "id": "light_13_center",
+              "group": "landmark",
+              "observed": [
+                0.57,
+                0.505
+              ],
+              "projected": [
+                0.5737601518630981,
+                0.5092402696609497
+              ],
+              "error_px": 4.2747163237226875
+            },
+            {
+              "id": "light_12_center",
+              "group": "landmark",
+              "observed": [
+                0.839,
+                0.505
+              ],
+              "projected": [
+                0.8251245617866516,
+                0.5092402994632721
+              ],
+              "error_px": 13.515791353442037
+            },
+            {
+              "id": "pavilion_roof_topdown",
+              "group": "landmark",
+              "observed": [
+                0.59,
+                0.915
+              ],
+              "projected": [
+                0.6107684373855591,
+                0.9907217612490058
+              ],
+              "error_px": 45.49157746045652
+            },
+            {
+              "id": "pylon_topdown_base",
+              "group": "landmark",
+              "observed": [
+                0.383,
+                0.25
+              ],
+              "projected": [
+                0.3607527017593384,
+                0.13886988162994385
+              ],
+              "error_px": 63.697492729795364
+            },
+            {
+              "id": "pylon_topdown_top",
+              "group": "landmark",
+              "observed": [
+                0.371,
+                0.11
+              ],
+              "projected": [
+                0.3607527017593384,
+                0.13886988162994385
+              ],
+              "error_px": 18.434056362551853
+            }
+          ],
+          "context_rms_px": 27.920207186242983,
+          "context": [
+            {
+              "label": "east_service_centre",
+              "observed_v": 0.278,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.27467232942581177,
+              "error_px": 1.796942110061659
+            },
+            {
+              "label": "west_service_centre",
+              "observed_v": 0.718,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.7438081502914429,
+              "error_px": 13.936401157379166
+            },
+            {
+              "label": "east_building_frontage",
+              "observed_v": 0.155,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.07714152336120605,
+              "error_px": 42.04357738494873
+            },
+            {
+              "label": "west_canopy_inner",
+              "observed_v": 0.755,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.8178822249174118,
+              "error_px": 33.95640145540237
+            }
+          ],
+          "building_projections": [
+            {
+              "name": "S02A_East_Apartment_00",
+              "bounds_uv": [
+                0.8271236419677734,
+                -0.21873068809509277,
+                1.063234806060791,
+                0.07756567001342773
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_01",
+              "bounds_uv": [
+                0.4590681195259094,
+                -0.28045904636383057,
+                0.6535125970840454,
+                0.04052859544754028
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_02",
+              "bounds_uv": [
+                0.07712367177009583,
+                -0.1816936731338501,
+                0.2854570150375366,
+                0.11460262537002563
+              ]
+            }
+          ]
+        },
+        {
+          "scale_factor": 0.75,
+          "camera": {
+            "name": "REF_04_Top_Down_90deg",
+            "position": [
+              0.7484610080718994,
+              -41.21723937988281,
+              150.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              -1.570796251296997
+            ],
+            "type": "ORTHO",
+            "lens_mm": 50.0,
+            "ortho_scale": 135.0,
+            "shift_x": 0.0,
+            "shift_y": 0.0
+          },
+          "groups_rms_px": {
+            "landmark": 47.63098983741246,
+            "top_road_line": 3.03021120514399
+          },
+          "controls": [
+            {
+              "id": "barrier_pos_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.35
+              ],
+              "projected": [
+                0.2,
+                0.3567698128253301
+              ],
+              "error_px": 3.6556989256782666
+            },
+            {
+              "id": "barrier_pos_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.35
+              ],
+              "projected": [
+                0.8,
+                0.3567698939353269
+              ],
+              "error_px": 3.655742725076525
+            },
+            {
+              "id": "lane_pos_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.403
+              ],
+              "projected": [
+                0.2,
+                0.4091155059367498
+              ],
+              "error_px": 3.3023732058448676
+            },
+            {
+              "id": "lane_pos_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.403
+              ],
+              "projected": [
+                0.8,
+                0.40911558704674655
+              ],
+              "error_px": 3.3024170052431256
+            },
+            {
+              "id": "lane_pos_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.447
+              ],
+              "projected": [
+                0.2,
+                0.45520604920686086
+              ],
+              "error_px": 4.431266571704862
+            },
+            {
+              "id": "lane_pos_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.447
+              ],
+              "projected": [
+                0.8,
+                0.45520613031685764
+              ],
+              "error_px": 4.43131037110312
+            },
+            {
+              "id": "median_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.505
+              ],
+              "projected": [
+                0.2,
+                0.5098562366992315
+              ],
+              "error_px": 2.6223678175850207
+            },
+            {
+              "id": "median_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.505
+              ],
+              "projected": [
+                0.8,
+                0.5098563178092282
+              ],
+              "error_px": 2.622411616983249
+            },
+            {
+              "id": "lane_neg_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.562
+              ],
+              "projected": [
+                0.2,
+                0.5645064361039805
+              ],
+              "error_px": 1.3534754961494655
+            },
+            {
+              "id": "lane_neg_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.562
+              ],
+              "projected": [
+                0.8,
+                0.5645065162483821
+              ],
+              "error_px": 1.3535187741263077
+            },
+            {
+              "id": "lane_neg_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.605
+              ],
+              "projected": [
+                0.2,
+                0.6105969793740916
+              ],
+              "error_px": 3.02236886200949
+            },
+            {
+              "id": "lane_neg_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.605
+              ],
+              "projected": [
+                0.8,
+                0.6105970595184932
+              ],
+              "error_px": 3.0224121399863324
+            },
+            {
+              "id": "barrier_neg_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.66
+              ],
+              "projected": [
+                0.2,
+                0.6629426605731329
+              ],
+              "error_px": 1.5890367094917446
+            },
+            {
+              "id": "barrier_neg_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.66
+              ],
+              "projected": [
+                0.8,
+                0.6629427416831296
+              ],
+              "error_px": 1.5890805088899729
+            },
+            {
+              "id": "light_15_center",
+              "group": "landmark",
+              "observed": [
+                0.103,
+                0.505
+              ],
+              "projected": [
+                0.04243328049778938,
+                0.5098562240600586
+              ],
+              "error_px": 58.203156371036656
+            },
+            {
+              "id": "light_14_center",
+              "group": "landmark",
+              "observed": [
+                0.352,
+                0.505
+              ],
+              "projected": [
+                0.3105553686618805,
+                0.509856253862381
+              ],
+              "error_px": 39.873173725435485
+            },
+            {
+              "id": "light_13_center",
+              "group": "landmark",
+              "observed": [
+                0.57,
+                0.505
+              ],
+              "projected": [
+                0.5786774754524231,
+                0.5098562836647034
+              ],
+              "error_px": 8.733390952117492
+            },
+            {
+              "id": "light_12_center",
+              "group": "landmark",
+              "observed": [
+                0.839,
+                0.505
+              ],
+              "projected": [
+                0.8467995524406433,
+                0.5098563134670258
+              ],
+              "error_px": 7.9335200278643905
+            },
+            {
+              "id": "pavilion_roof_topdown",
+              "group": "landmark",
+              "observed": [
+                0.59,
+                0.915
+              ],
+              "projected": [
+                0.6181529760360718,
+                1.0234365463256836
+              ],
+              "error_px": 64.49205456687517
+            },
+            {
+              "id": "pylon_topdown_base",
+              "group": "landmark",
+              "observed": [
+                0.383,
+                0.25
+              ],
+              "projected": [
+                0.35146957635879517,
+                0.11479449272155762
+              ],
+              "error_px": 79.03687233334753
+            },
+            {
+              "id": "pylon_topdown_top",
+              "group": "landmark",
+              "observed": [
+                0.371,
+                0.11
+              ],
+              "projected": [
+                0.35146957635879517,
+                0.11479449272155762
+              ],
+              "error_px": 18.9271183147881
+            }
+          ],
+          "context_rms_px": 38.58338278499219,
+          "context": [
+            {
+              "label": "east_service_centre",
+              "observed_v": 0.278,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.2596505284309387,
+              "error_px": 9.908714647293104
+            },
+            {
+              "label": "west_service_centre",
+              "observed_v": 0.718,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.760062038898468,
+              "error_px": 22.713501005172745
+            },
+            {
+              "label": "east_building_frontage",
+              "observed_v": 0.155,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.04895097017288208,
+              "error_px": 57.26647610664368
+            },
+            {
+              "label": "west_canopy_inner",
+              "observed_v": 0.755,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.8390743732452393,
+              "error_px": 45.400161552429196
+            }
+          ],
+          "building_projections": [
+            {
+              "name": "S02A_East_Apartment_00",
+              "bounds_uv": [
+                0.8489319086074829,
+                -0.26664602756500244,
+                1.1007838249206543,
+                0.04940342903137207
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_01",
+              "bounds_uv": [
+                0.4563393294811249,
+                -0.3324897289276123,
+                0.6637467741966248,
+                0.009897172451019287
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_02",
+              "bounds_uv": [
+                0.04893191158771515,
+                -0.22713994979858398,
+                0.27115413546562195,
+                0.08890950679779053
+              ]
+            }
+          ]
+        }
+      ],
+      "decision": "Adopt modest factor 0.95 framing: road, existing landmark and broad context RMS all improve. Reject width-only 0.75 zoom, which worsens context and cropping. Height, transform, shift and road dimensions unchanged. Footprint-specific residuals remain."
+    },
+    {
+      "camera": "REF_04P_Top_Down_Perspective",
+      "before": {
+        "name": "REF_04P_Top_Down_Perspective",
+        "position": [
+          0.7484610080718994,
+          -41.21723937988281,
+          240.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          -1.5707963705062866
+        ],
+        "type": "PERSP",
+        "lens_mm": 46.400001525878906,
+        "ortho_scale": 6.0,
+        "shift_x": 0.0,
+        "shift_y": 0.0
+      },
+      "after": {
+        "name": "REF_04P_Top_Down_Perspective",
+        "position": [
+          0.7484610080718994,
+          -41.21723937988281,
+          240.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          -1.5707963705062866
+        ],
+        "type": "PERSP",
+        "lens_mm": 48.842105865478516,
+        "ortho_scale": 6.0,
+        "shift_x": 0.0,
+        "shift_y": 0.0
+      },
+      "tests": [
+        {
+          "scale_factor": 1,
+          "camera": {
+            "name": "REF_04P_Top_Down_Perspective",
+            "position": [
+              0.7484610080718994,
+              -41.21723937988281,
+              240.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              -1.5707963705062866
+            ],
+            "type": "PERSP",
+            "lens_mm": 46.400001525878906,
+            "ortho_scale": 6.0,
+            "shift_x": 0.0,
+            "shift_y": 0.0
+          },
+          "groups_rms_px": {
+            "landmark": 30.054982879452698,
+            "top_road_line": 14.498408913801587
+          },
+          "controls": [
+            {
+              "id": "barrier_pos_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.35
+              ],
+              "projected": [
+                0.2,
+                0.3921123916125415
+              ],
+              "error_px": 22.740691470772433
+            },
+            {
+              "id": "barrier_pos_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.35
+              ],
+              "projected": [
+                0.8,
+                0.39211234546374885
+              ],
+              "error_px": 22.74066655042439
+            },
+            {
+              "id": "lane_pos_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.403
+              ],
+              "projected": [
+                0.2,
+                0.4318249399643243
+              ],
+              "error_px": 15.565467580735111
+            },
+            {
+              "id": "lane_pos_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.403
+              ],
+              "projected": [
+                0.8,
+                0.43182489362374543
+              ],
+              "error_px": 15.56544255682252
+            },
+            {
+              "id": "lane_pos_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.447
+              ],
+              "projected": [
+                0.2,
+                0.46639879298022396
+              ],
+              "error_px": 10.475348209320936
+            },
+            {
+              "id": "lane_pos_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.447
+              ],
+              "projected": [
+                0.8,
+                0.4663987466396451
+              ],
+              "error_px": 10.475323185408344
+            },
+            {
+              "id": "median_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.505
+              ],
+              "projected": [
+                0.2,
+                0.5074194246894698
+              ],
+              "error_px": 1.3064893323136717
+            },
+            {
+              "id": "median_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.505
+              ],
+              "projected": [
+                0.8,
+                0.5074193785107155
+              ],
+              "error_px": 1.3064643957863686
+            },
+            {
+              "id": "lane_neg_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.562
+              ],
+              "projected": [
+                0.2,
+                0.5483882303219141
+              ],
+              "error_px": 7.350355626166425
+            },
+            {
+              "id": "lane_neg_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.562
+              ],
+              "projected": [
+                0.8,
+                0.5483881839813352
+              ],
+              "error_px": 7.350380650079047
+            },
+            {
+              "id": "lane_neg_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.605
+              ],
+              "projected": [
+                0.2,
+                0.5829620833378137
+              ],
+              "error_px": 11.90047499758057
+            },
+            {
+              "id": "lane_neg_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.605
+              ],
+              "projected": [
+                0.8,
+                0.5829620369972348
+              ],
+              "error_px": 11.900500021493192
+            },
+            {
+              "id": "barrier_neg_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.66
+              ],
+              "projected": [
+                0.2,
+                0.6227360838866352
+              ],
+              "error_px": 20.122514701217035
+            },
+            {
+              "id": "barrier_neg_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.66
+              ],
+              "projected": [
+                0.8,
+                0.6227360377378425
+              ],
+              "error_px": 20.122539621565082
+            },
+            {
+              "id": "light_15_center",
+              "group": "landmark",
+              "observed": [
+                0.103,
+                0.505
+              ],
+              "projected": [
+                0.1415569931268692,
+                0.5077211260795593
+              ],
+              "error_px": 37.04386816102302
+            },
+            {
+              "id": "light_14_center",
+              "group": "landmark",
+              "observed": [
+                0.352,
+                0.505
+              ],
+              "projected": [
+                0.3515951931476593,
+                0.5077210962772369
+              ],
+              "error_px": 1.5199125336163277
+            },
+            {
+              "id": "light_13_center",
+              "group": "landmark",
+              "observed": [
+                0.57,
+                0.505
+              ],
+              "projected": [
+                0.5616334080696106,
+                0.5077210962772369
+              ],
+              "error_px": 8.165230203953168
+            },
+            {
+              "id": "light_12_center",
+              "group": "landmark",
+              "observed": [
+                0.839,
+                0.505
+              ],
+              "projected": [
+                0.7716715931892395,
+                0.5077210664749146
+              ],
+              "error_px": 64.65197029548439
+            },
+            {
+              "id": "pavilion_roof_topdown",
+              "group": "landmark",
+              "observed": [
+                0.59,
+                0.915
+              ],
+              "projected": [
+                0.5899720788002014,
+                0.8985906019806862
+              ],
+              "error_px": 8.861115471314069
+            },
+            {
+              "id": "pylon_topdown_base",
+              "group": "landmark",
+              "observed": [
+                0.383,
+                0.25
+              ],
+              "projected": [
+                0.39231541752815247,
+                0.22072607278823853
+              ],
+              "error_px": 18.162159654368203
+            },
+            {
+              "id": "pylon_topdown_top",
+              "group": "landmark",
+              "observed": [
+                0.371,
+                0.11
+              ],
+              "projected": [
+                0.3580189645290375,
+                0.13178014755249023
+              ],
+              "error_px": 17.135460620298428
+            }
+          ],
+          "context_rms_px": 15.908102533649489,
+          "context": [
+            {
+              "label": "east_service_centre",
+              "observed_v": 0.278,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.3257465958595276,
+              "error_px": 25.783161764144886
+            },
+            {
+              "label": "west_service_centre",
+              "observed_v": 0.718,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.6885449886322021,
+              "error_px": 15.905706138610824
+            },
+            {
+              "label": "east_building_frontage",
+              "observed_v": 0.155,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.17298942804336548,
+              "error_px": 9.714291143417359
+            },
+            {
+              "label": "west_canopy_inner",
+              "observed_v": 0.755,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.7543057799339294,
+              "error_px": 0.374878835678103
+            }
+          ],
+          "building_projections": [
+            {
+              "name": "S02A_East_Apartment_00",
+              "bounds_uv": [
+                0.752975583076477,
+                -0.12805688381195068,
+                0.9921780228614807,
+                0.17331737279891968
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_01",
+              "bounds_uv": [
+                0.46371954679489136,
+                -0.19176876544952393,
+                0.6360675692558289,
+                0.14467543363571167
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_02",
+              "bounds_uv": [
+                0.13220460712909698,
+                -0.09290087223052979,
+                0.33408671617507935,
+                0.20195943117141724
+              ]
+            }
+          ]
+        },
+        {
+          "scale_factor": 0.95,
+          "camera": {
+            "name": "REF_04P_Top_Down_Perspective",
+            "position": [
+              0.7484610080718994,
+              -41.21723937988281,
+              240.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              -1.5707963705062866
+            ],
+            "type": "PERSP",
+            "lens_mm": 48.842105865478516,
+            "ortho_scale": 6.0,
+            "shift_x": 0.0,
+            "shift_y": 0.0
+          },
+          "groups_rms_px": {
+            "landmark": 24.013973242149703,
+            "top_road_line": 12.358919237315147
+          },
+          "controls": [
+            {
+              "id": "barrier_pos_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.35
+              ],
+              "projected": [
+                0.2,
+                0.3864340829189497
+              ],
+              "error_px": 19.674404776232855
+            },
+            {
+              "id": "barrier_pos_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.35
+              ],
+              "projected": [
+                0.8,
+                0.38643403420633643
+              ],
+              "error_px": 19.674378471421683
+            },
+            {
+              "id": "lane_pos_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.403
+              ],
+              "projected": [
+                0.2,
+                0.42823676327237226
+              ],
+              "error_px": 13.627852167081006
+            },
+            {
+              "id": "lane_pos_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.403
+              ],
+              "projected": [
+                0.8,
+                0.4282367168030721
+              ],
+              "error_px": 13.627827073658935
+            },
+            {
+              "id": "lane_pos_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.447
+              ],
+              "projected": [
+                0.2,
+                0.4646302864886198
+              ],
+              "error_px": 9.520354703854695
+            },
+            {
+              "id": "lane_pos_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.447
+              ],
+              "projected": [
+                0.8,
+                0.4646302400193197
+              ],
+              "error_px": 9.520329610432626
+            },
+            {
+              "id": "median_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.505
+              ],
+              "projected": [
+                0.2,
+                0.507809917640695
+              ],
+              "error_px": 1.5173555259753257
+            },
+            {
+              "id": "median_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.505
+              ],
+              "projected": [
+                0.8,
+                0.507809871333663
+              ],
+              "error_px": 1.517330520177993
+            },
+            {
+              "id": "lane_neg_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.562
+              ],
+              "projected": [
+                0.2,
+                0.5509349809027586
+              ],
+              "error_px": 5.975110312510381
+            },
+            {
+              "id": "lane_neg_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.562
+              ],
+              "projected": [
+                0.8,
+                0.5509349344334585
+              ],
+              "error_px": 5.975135405932422
+            },
+            {
+              "id": "lane_neg_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.605
+              ],
+              "projected": [
+                0.2,
+                0.5873285339213286
+              ],
+              "error_px": 9.54259168248257
+            },
+            {
+              "id": "lane_neg_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.605
+              ],
+              "projected": [
+                0.8,
+                0.5873284874520285
+              ],
+              "error_px": 9.54261677590461
+            },
+            {
+              "id": "barrier_neg_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.66
+              ],
+              "projected": [
+                0.2,
+                0.6291958793967052
+              ],
+              "error_px": 16.634225125779217
+            },
+            {
+              "id": "barrier_neg_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.66
+              ],
+              "projected": [
+                0.8,
+                0.6291958331197226
+              ],
+              "error_px": 16.63425011534981
+            },
+            {
+              "id": "light_15_center",
+              "group": "landmark",
+              "observed": [
+                0.103,
+                0.505
+              ],
+              "projected": [
+                0.12269154191017151,
+                0.5081274807453156
+              ],
+              "error_px": 18.979169294133776
+            },
+            {
+              "id": "light_14_center",
+              "group": "landmark",
+              "observed": [
+                0.352,
+                0.505
+              ],
+              "projected": [
+                0.3437843918800354,
+                0.5081274807453156
+              ],
+              "error_px": 8.065772907048858
+            },
+            {
+              "id": "light_13_center",
+              "group": "landmark",
+              "observed": [
+                0.57,
+                0.505
+              ],
+              "projected": [
+                0.5648772716522217,
+                0.5081274509429932
+              ],
+              "error_px": 5.199718325598273
+            },
+            {
+              "id": "light_12_center",
+              "group": "landmark",
+              "observed": [
+                0.839,
+                0.505
+              ],
+              "projected": [
+                0.7859700918197632,
+                0.5081274509429932
+              ],
+              "error_px": 50.93671629954021
+            },
+            {
+              "id": "pavilion_roof_topdown",
+              "group": "landmark",
+              "observed": [
+                0.59,
+                0.915
+              ],
+              "projected": [
+                0.5947074890136719,
+                0.9195690751075745
+              ],
+              "error_px": 5.148848935168779
+            },
+            {
+              "id": "pylon_topdown_base",
+              "group": "landmark",
+              "observed": [
+                0.383,
+                0.25
+              ],
+              "projected": [
+                0.3866477906703949,
+                0.20602738857269287
+              ],
+              "error_px": 24.00204497305908
+            },
+            {
+              "id": "pylon_topdown_top",
+              "group": "landmark",
+              "observed": [
+                0.371,
+                0.11
+              ],
+              "projected": [
+                0.350546270608902,
+                0.11240017414093018
+              ],
+              "error_px": 19.678309636448766
+            }
+          ],
+          "context_rms_px": 12.168556376156372,
+          "context": [
+            {
+              "label": "east_service_centre",
+              "observed_v": 0.278,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.3165753483772278,
+              "error_px": 20.83068812370299
+            },
+            {
+              "label": "west_service_centre",
+              "observed_v": 0.718,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.698468416929245,
+              "error_px": 10.547054858207687
+            },
+            {
+              "label": "east_building_frontage",
+              "observed_v": 0.155,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.15577834844589233,
+              "error_px": 0.42030816078186095
+            },
+            {
+              "label": "west_canopy_inner",
+              "observed_v": 0.755,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.7676903158426285,
+              "error_px": 6.852770555019376
+            }
+          ],
+          "building_projections": [
+            {
+              "name": "S02A_East_Apartment_00",
+              "bounds_uv": [
+                0.7662901282310486,
+                -0.16111254692077637,
+                1.0180821418762207,
+                0.1561235785484314
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_01",
+              "bounds_uv": [
+                0.46181005239486694,
+                -0.22817766666412354,
+                0.6432290077209473,
+                0.1259741187095642
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_02",
+              "bounds_uv": [
+                0.11284695565700531,
+                -0.12410616874694824,
+                0.3253544569015503,
+                0.18627303838729858
+              ]
+            }
+          ]
+        },
+        {
+          "scale_factor": 0.9,
+          "camera": {
+            "name": "REF_04P_Top_Down_Perspective",
+            "position": [
+              0.7484610080718994,
+              -41.21723937988281,
+              240.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              -1.5707963705062866
+            ],
+            "type": "PERSP",
+            "lens_mm": 51.55555725097656,
+            "ortho_scale": 6.0,
+            "shift_x": 0.0,
+            "shift_y": 0.0
+          },
+          "groups_rms_px": {
+            "landmark": 23.320761294344308,
+            "top_road_line": 10.01004585378477
+          },
+          "controls": [
+            {
+              "id": "barrier_pos_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.35
+              ],
+              "projected": [
+                0.2,
+                0.3801248703829171
+              ],
+              "error_px": 16.267430006775243
+            },
+            {
+              "id": "barrier_pos_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.35
+              ],
+              "projected": [
+                0.8,
+                0.38012482423412886
+              ],
+              "error_px": 16.267405086429594
+            },
+            {
+              "id": "lane_pos_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.403
+              ],
+              "projected": [
+                0.2,
+                0.42424989098279275
+              ],
+              "error_px": 11.474941130708075
+            },
+            {
+              "id": "lane_pos_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.403
+              ],
+              "projected": [
+                0.8,
+                0.4242498446422169
+              ],
+              "error_px": 11.474916106797101
+            },
+            {
+              "id": "lane_pos_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.447
+              ],
+              "projected": [
+                0.2,
+                0.4626653229591111
+              ],
+              "error_px": 8.459274397919996
+            },
+            {
+              "id": "lane_pos_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.447
+              ],
+              "projected": [
+                0.8,
+                0.46266527661853524
+              ],
+              "error_px": 8.459249374009023
+            },
+            {
+              "id": "median_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.505
+              ],
+              "projected": [
+                0.2,
+                0.5082437848495422
+              ],
+              "error_px": 1.7516438187528105
+            },
+            {
+              "id": "median_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.505
+              ],
+              "projected": [
+                0.8,
+                0.5082437375163206
+              ],
+              "error_px": 1.7516182588131057
+            },
+            {
+              "id": "lane_neg_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.562
+              ],
+              "projected": [
+                0.2,
+                0.5537647044059495
+              ],
+              "error_px": 4.447059620787304
+            },
+            {
+              "id": "lane_neg_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.562
+              ],
+              "projected": [
+                0.8,
+                0.5537646580653736
+              ],
+              "error_px": 4.447084644698307
+            },
+            {
+              "id": "lane_neg_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.605
+              ],
+              "projected": [
+                0.2,
+                0.5921801065799455
+              ],
+              "error_px": 6.92274244682944
+            },
+            {
+              "id": "lane_neg_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.605
+              ],
+              "projected": [
+                0.8,
+                0.5921800602393695
+              ],
+              "error_px": 6.9227674707404425
+            },
+            {
+              "id": "barrier_neg_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.66
+              ],
+              "projected": [
+                0.2,
+                0.6363734161150967
+              ],
+              "error_px": 12.75835529784781
+            },
+            {
+              "id": "barrier_neg_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.66
+              ],
+              "projected": [
+                0.8,
+                0.6363733688125888
+              ],
+              "error_px": 12.758380841202081
+            },
+            {
+              "id": "light_15_center",
+              "group": "landmark",
+              "observed": [
+                0.103,
+                0.505
+              ],
+              "projected": [
+                0.10172997415065765,
+                0.5085790157318115
+              ],
+              "error_px": 2.285107582295669
+            },
+            {
+              "id": "light_14_center",
+              "group": "landmark",
+              "observed": [
+                0.352,
+                0.505
+              ],
+              "projected": [
+                0.3351057767868042,
+                0.5085790157318115
+              ],
+              "error_px": 16.33320136703514
+            },
+            {
+              "id": "light_13_center",
+              "group": "landmark",
+              "observed": [
+                0.57,
+                0.505
+              ],
+              "projected": [
+                0.5684815645217896,
+                0.5085789859294891
+              ],
+              "error_px": 2.4207496644871185
+            },
+            {
+              "id": "light_12_center",
+              "group": "landmark",
+              "observed": [
+                0.839,
+                0.505
+              ],
+              "projected": [
+                0.8018573522567749,
+                0.5085789561271667
+              ],
+              "error_px": 35.709278682422465
+            },
+            {
+              "id": "pavilion_roof_topdown",
+              "group": "landmark",
+              "observed": [
+                0.59,
+                0.915
+              ],
+              "projected": [
+                0.5999690294265747,
+                0.9428784847259521
+              ],
+              "error_px": 17.838846495863713
+            },
+            {
+              "id": "pylon_topdown_base",
+              "group": "landmark",
+              "observed": [
+                0.383,
+                0.25
+              ],
+              "projected": [
+                0.3803504407405853,
+                0.1896955966949463
+              ],
+              "error_px": 32.66356508247378
+            },
+            {
+              "id": "pylon_topdown_top",
+              "group": "landmark",
+              "observed": [
+                0.371,
+                0.11
+              ],
+              "projected": [
+                0.3422432839870453,
+                0.0908668041229248
+              ],
+              "error_px": 29.47650974451882
+            }
+          ],
+          "context_rms_px": 11.99682831018274,
+          "context": [
+            {
+              "label": "east_service_centre",
+              "observed_v": 0.278,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.3063850998878479,
+              "error_px": 15.327953939437853
+            },
+            {
+              "label": "west_service_centre",
+              "observed_v": 0.718,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.7094944417476654,
+              "error_px": 4.593001456260666
+            },
+            {
+              "label": "east_building_frontage",
+              "observed_v": 0.155,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.13665491342544556,
+              "error_px": 9.906346750259399
+            },
+            {
+              "label": "west_canopy_inner",
+              "observed_v": 0.755,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.7825620025396347,
+              "error_px": 14.883481371402738
+            }
+          ],
+          "building_projections": [
+            {
+              "name": "S02A_East_Apartment_00",
+              "bounds_uv": [
+                0.7810840010643005,
+                -0.19784104824066162,
+                1.0468645095825195,
+                0.1370193362236023
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_01",
+              "bounds_uv": [
+                0.45968836545944214,
+                -0.2686319351196289,
+                0.6511862277984619,
+                0.10519492626190186
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_02",
+              "bounds_uv": [
+                0.09133844077587128,
+                -0.15877878665924072,
+                0.31565192341804504,
+                0.1688438057899475
+              ]
+            }
+          ]
+        },
+        {
+          "scale_factor": 0.8,
+          "camera": {
+            "name": "REF_04P_Top_Down_Perspective",
+            "position": [
+              0.7484610080718994,
+              -41.21723937988281,
+              240.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              -1.5707963705062866
+            ],
+            "type": "PERSP",
+            "lens_mm": 58.0,
+            "ortho_scale": 6.0,
+            "shift_x": 0.0,
+            "shift_y": 0.0
+          },
+          "groups_rms_px": {
+            "landmark": 43.111265688955356,
+            "top_road_line": 4.806285177866796
+          },
+          "controls": [
+            {
+              "id": "barrier_pos_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.35
+              ],
+              "projected": [
+                0.2,
+                0.3651404509859157
+              ],
+              "error_px": 8.175843532394483
+            },
+            {
+              "id": "barrier_pos_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.35
+              ],
+              "projected": [
+                0.8,
+                0.3651404038115972
+              ],
+              "error_px": 8.17581805826249
+            },
+            {
+              "id": "lane_pos_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.403
+              ],
+              "projected": [
+                0.2,
+                0.4147811662061685
+              ],
+              "error_px": 6.36182975133098
+            },
+            {
+              "id": "lane_pos_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.403
+              ],
+              "projected": [
+                0.8,
+                0.41478111883579805
+              ],
+              "error_px": 6.361804171330931
+            },
+            {
+              "id": "lane_pos_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.447
+              ],
+              "projected": [
+                0.2,
+                0.4579984675748819
+              ],
+              "error_px": 5.9391724904362135
+            },
+            {
+              "id": "lane_pos_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.447
+              ],
+              "projected": [
+                0.8,
+                0.4579984202045114
+              ],
+              "error_px": 5.939146910436165
+            },
+            {
+              "id": "median_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.505
+              ],
+              "projected": [
+                0.2,
+                0.5092742572298765
+              ],
+              "error_px": 2.3080989041333155
+            },
+            {
+              "id": "median_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.505
+              ],
+              "projected": [
+                0.8,
+                0.5092742100249229
+              ],
+              "error_px": 2.3080734134583647
+            },
+            {
+              "id": "lane_neg_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.562
+              ],
+              "projected": [
+                0.2,
+                0.5604852746592599
+              ],
+              "error_px": 0.8179516839996825
+            },
+            {
+              "id": "lane_neg_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.562
+              ],
+              "projected": [
+                0.8,
+                0.5604852283186801
+              ],
+              "error_px": 0.8179767079127842
+            },
+            {
+              "id": "lane_neg_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.605
+              ],
+              "projected": [
+                0.2,
+                0.6037026058302957
+              ],
+              "error_px": 0.7005928516403293
+            },
+            {
+              "id": "lane_neg_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.605
+              ],
+              "projected": [
+                0.8,
+                0.6037025594897159
+              ],
+              "error_px": 0.7006178755534309
+            },
+            {
+              "id": "barrier_neg_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.66
+              ],
+              "projected": [
+                0.2,
+                0.6534201035814357
+              ],
+              "error_px": 3.553144066024765
+            },
+            {
+              "id": "barrier_neg_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.66
+              ],
+              "projected": [
+                0.8,
+                0.6534200564071172
+              ],
+              "error_px": 3.5531695401567287
+            },
+            {
+              "id": "light_15_center",
+              "group": "landmark",
+              "observed": [
+                0.103,
+                0.505
+              ],
+              "projected": [
+                0.0519462488591671,
+                0.509651392698288
+              ],
+              "error_px": 49.07592016774817
+            },
+            {
+              "id": "light_14_center",
+              "group": "landmark",
+              "observed": [
+                0.352,
+                0.505
+              ],
+              "projected": [
+                0.31449398398399353,
+                0.5096513628959656
+              ],
+              "error_px": 36.09327746178338
+            },
+            {
+              "id": "light_13_center",
+              "group": "landmark",
+              "observed": [
+                0.57,
+                0.505
+              ],
+              "projected": [
+                0.577041745185852,
+                0.5096513628959656
+              ],
+              "error_px": 7.211618173048774
+            },
+            {
+              "id": "light_12_center",
+              "group": "landmark",
+              "observed": [
+                0.839,
+                0.505
+              ],
+              "projected": [
+                0.8395894765853882,
+                0.5096513330936432
+              ],
+              "error_px": 2.5746799244911083
+            },
+            {
+              "id": "pavilion_roof_topdown",
+              "group": "landmark",
+              "observed": [
+                0.59,
+                0.915
+              ],
+              "projected": [
+                0.6124651432037354,
+                0.9982382049784064
+              ],
+              "error_px": 49.85473838505809
+            },
+            {
+              "id": "pylon_topdown_base",
+              "group": "landmark",
+              "observed": [
+                0.383,
+                0.25
+              ],
+              "projected": [
+                0.36539426445961,
+                0.15090757608413696
+              ],
+              "error_px": 56.11569531894017
+            },
+            {
+              "id": "pylon_topdown_top",
+              "group": "landmark",
+              "observed": [
+                0.371,
+                0.11
+              ],
+              "projected": [
+                0.32252371311187744,
+                0.03972518444061279
+              ],
+              "error_px": 60.048275353446165
+            }
+          ],
+          "context_rms_px": 24.672210932155544,
+          "context": [
+            {
+              "label": "east_service_centre",
+              "observed_v": 0.278,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.28218328952789307,
+              "error_px": 2.2589763450622424
+            },
+            {
+              "label": "west_service_centre",
+              "observed_v": 0.718,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.7356812059879303,
+              "error_px": 9.547851233482376
+            },
+            {
+              "label": "east_building_frontage",
+              "observed_v": 0.155,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.09123682975769043,
+              "error_px": 34.43211193084717
+            },
+            {
+              "label": "west_canopy_inner",
+              "observed_v": 0.755,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.8178822249174118,
+              "error_px": 33.95640145540237
+            }
+          ],
+          "building_projections": [
+            {
+              "name": "S02A_East_Apartment_00",
+              "bounds_uv": [
+                0.8162195086479187,
+                -0.28507113456726074,
+                1.1152225732803345,
+                0.09164679050445557
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_01",
+              "bounds_uv": [
+                0.454649418592453,
+                -0.3647109270095825,
+                0.6700844764709473,
+                0.05584436655044556
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_02",
+              "bounds_uv": [
+                0.04025576636195183,
+                -0.24112606048583984,
+                0.2926084101200104,
+                0.12744927406311035
+              ]
+            }
+          ]
+        },
+        {
+          "scale_factor": 0.75,
+          "camera": {
+            "name": "REF_04P_Top_Down_Perspective",
+            "position": [
+              0.7484610080718994,
+              -41.21723937988281,
+              240.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              -1.5707963705062866
+            ],
+            "type": "PERSP",
+            "lens_mm": 61.866668701171875,
+            "ortho_scale": 6.0,
+            "shift_x": 0.0,
+            "shift_y": 0.0
+          },
+          "groups_rms_px": {
+            "landmark": 59.9018646993616,
+            "top_road_line": 3.0091247684258295
+          },
+          "controls": [
+            {
+              "id": "barrier_pos_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.35
+              ],
+              "projected": [
+                0.2,
+                0.35614982792368394
+              ],
+              "error_px": 3.3209070787893378
+            },
+            {
+              "id": "barrier_pos_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.35
+              ],
+              "projected": [
+                0.8,
+                0.3561497817748952
+              ],
+              "error_px": 3.320882158443421
+            },
+            {
+              "id": "lane_pos_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.403
+              ],
+              "projected": [
+                0.2,
+                0.4090998764489504
+              ],
+              "error_px": 3.2939332824332057
+            },
+            {
+              "id": "lane_pos_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.403
+              ],
+              "projected": [
+                0.8,
+                0.409099828177517
+              ],
+              "error_px": 3.2939072158591665
+            },
+            {
+              "id": "lane_pos_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.447
+              ],
+              "projected": [
+                0.2,
+                0.4551983829168713
+              ],
+              "error_px": 4.427126775110505
+            },
+            {
+              "id": "lane_pos_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.447
+              ],
+              "projected": [
+                0.8,
+                0.4551983365762952
+              ],
+              "error_px": 4.4271017511994115
+            },
+            {
+              "id": "median_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.505
+              ],
+              "projected": [
+                0.2,
+                0.5098925406644741
+              ],
+              "error_px": 2.6419719588160073
+            },
+            {
+              "id": "median_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.505
+              ],
+              "projected": [
+                0.8,
+                0.5098924935236648
+              ],
+              "error_px": 2.641946502779009
+            },
+            {
+              "id": "lane_neg_1_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.562
+              ],
+              "projected": [
+                0.2,
+                0.564517634683979
+              ],
+              "error_px": 1.3595227293486167
+            },
+            {
+              "id": "lane_neg_1_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.562
+              ],
+              "projected": [
+                0.8,
+                0.5645175873779742
+              ],
+              "error_px": 1.3594971841060355
+            },
+            {
+              "id": "lane_neg_2_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.605
+              ],
+              "projected": [
+                0.2,
+                0.6106161232618725
+              ],
+              "error_px": 3.032706561411178
+            },
+            {
+              "id": "lane_neg_2_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.605
+              ],
+              "projected": [
+                0.8,
+                0.6106160769212964
+              ],
+              "error_px": 3.032681537500055
+            },
+            {
+              "id": "barrier_neg_0.2",
+              "group": "top_road_line",
+              "observed": [
+                0.2,
+                0.66
+              ],
+              "projected": [
+                0.2,
+                0.6636481160676546
+              ],
+              "error_px": 1.969982676533475
+            },
+            {
+              "id": "barrier_neg_0.8",
+              "group": "top_road_line",
+              "observed": [
+                0.8,
+                0.66
+              ],
+              "projected": [
+                0.8,
+                0.6636480689574328
+              ],
+              "error_px": 1.9699572370136842
+            },
+            {
+              "id": "light_15_center",
+              "group": "landmark",
+              "observed": [
+                0.103,
+                0.505
+              ],
+              "projected": [
+                0.02207595854997635,
+                0.5102948248386383
+              ],
+              "error_px": 77.73967727103745
+            },
+            {
+              "id": "light_14_center",
+              "group": "landmark",
+              "observed": [
+                0.352,
+                0.505
+              ],
+              "projected": [
+                0.3021269142627716,
+                0.5102947950363159
+              ],
+              "error_px": 47.96345889874497
+            },
+            {
+              "id": "light_13_center",
+              "group": "landmark",
+              "observed": [
+                0.57,
+                0.505
+              ],
+              "projected": [
+                0.5821778774261475,
+                0.5102947652339935
+              ],
+              "error_px": 12.035314510799257
+            },
+            {
+              "id": "light_12_center",
+              "group": "landmark",
+              "observed": [
+                0.839,
+                0.505
+              ],
+              "projected": [
+                0.8622288107872009,
+                0.5102947652339935
+              ],
+              "error_px": 22.48220706069204
+            },
+            {
+              "id": "pavilion_roof_topdown",
+              "group": "landmark",
+              "observed": [
+                0.59,
+                0.915
+              ],
+              "projected": [
+                0.6199628114700317,
+                1.0314541645348072
+              ],
+              "error_px": 69.1515684593087
+            },
+            {
+              "id": "pylon_topdown_base",
+              "group": "landmark",
+              "observed": [
+                0.383,
+                0.25
+              ],
+              "projected": [
+                0.3564205467700958,
+                0.1276347041130066
+              ],
+              "error_px": 70.83279293458186
+            },
+            {
+              "id": "pylon_topdown_top",
+              "group": "landmark",
+              "observed": [
+                0.371,
+                0.11
+              ],
+              "projected": [
+                0.3106919527053833,
+                0.00904017686843872
+              ],
+              "error_px": 79.52459081628913
+            }
+          ],
+          "context_rms_px": 34.75986962017841,
+          "context": [
+            {
+              "label": "east_service_centre",
+              "observed_v": 0.278,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.2676621675491333,
+              "error_px": 5.582429523468031
+            },
+            {
+              "label": "west_service_centre",
+              "observed_v": 0.718,
+              "estimated_uncertainty_px": 12,
+              "projected_v": 0.7513933181762695,
+              "error_px": 18.032391815185562
+            },
+            {
+              "label": "east_building_frontage",
+              "observed_v": 0.155,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.06398588418960571,
+              "error_px": 49.14762253761292
+            },
+            {
+              "label": "west_canopy_inner",
+              "observed_v": 0.755,
+              "estimated_uncertainty_px": 15,
+              "projected_v": 0.8390743732452393,
+              "error_px": 45.400161552429196
+            }
+          ],
+          "building_projections": [
+            {
+              "name": "S02A_East_Apartment_00",
+              "bounds_uv": [
+                0.8373008370399475,
+                -0.3374091386795044,
+                1.1562373638153076,
+                0.06442320346832275
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_01",
+              "bounds_uv": [
+                0.4516260623931885,
+                -0.42235827445983887,
+                0.6814234256744385,
+                0.026233911514282227
+              ]
+            },
+            {
+              "name": "S02A_East_Apartment_02",
+              "bounds_uv": [
+                0.009606166742742062,
+                -0.29053449630737305,
+                0.27878230810165405,
+                0.10261255502700806
+              ]
+            }
+          ]
+        }
+      ],
+      "decision": "Adopt modest factor 0.95 framing: road, existing landmark and broad context RMS all improve. Reject width-only 0.75 zoom, which worsens context and cropping. Height, transform, shift and road dimensions unchanged. Footprint-specific residuals remain."
+    }
+  ],
+  "other_cameras": "REF00/01/02/03/05 unchanged; complete historic controls re-evaluated after refinement",
+  "limitation": "Road width mismatch remains visible; eliminating it without worsening environment requires a separately justified future shared layout/camera reconciliation."
+}

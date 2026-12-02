@@ -1,0 +1,74 @@
+{
+  "scene": "S02B1_Material_Test",
+  "section_m": 48,
+  "rendered_before_global_application": true,
+  "renders": [
+    {
+      "camera": "TEST_Aerial",
+      "path": "previews/stage_02b_1/material_test_aerial.png",
+      "seconds": 0.8628274709917605,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "TEST_Medium",
+      "path": "previews/stage_02b_1/material_test_medium.png",
+      "seconds": 0.5811849879974034,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "TEST_Bumper",
+      "path": "previews/stage_02b_1/material_test_bumper.png",
+      "seconds": 0.665627554000821,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "TEST_Paint",
+      "path": "previews/stage_02b_1/material_test_paint.png",
+      "seconds": 0.6759198229992762,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "TEST_Barrier",
+      "path": "previews/stage_02b_1/material_test_barrier.png",
+      "seconds": 0.613985979987774,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "TEST_Lamp.001",
+      "path": "previews/stage_02b_1/material_test_lamp.png",
+      "seconds": 0.4499420159845613,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    }
+  ],
+  "review": "Inspect through MCP before calling global refinement. Dryness=0 wetness; normal geometry unchanged."
+}

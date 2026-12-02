@@ -1,0 +1,23 @@
+{
+  "method": "Same window REF03 CAMERA/SOLID material colours, 2 warmup redraws then 12 DRAW_WIN_SWAP iterations. Operator wall time includes overhead, not navigation FPS.",
+  "measurements": [
+    {
+      "stage": "approved",
+      "seconds_wall": 0.32250146998558193,
+      "seconds_wall_per_iteration": 0.026875122498798493,
+      "window": [
+        1568,
+        975
+      ]
+    },
+    {
+      "stage": "stage02b1",
+      "seconds_wall": 0.3810853219765704,
+      "seconds_wall_per_iteration": 0.0317571101647142,
+      "window": [
+        1568,
+        975
+      ]
+    }
+  ]
+}

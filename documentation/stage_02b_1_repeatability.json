@@ -1,0 +1,8 @@
+{
+  "first_objects": 4957,
+  "second_objects": 4957,
+  "first_fingerprint": "e1c84ceb6825db2a47529cffaac015b9faee1ad400fcf5d9566cec07f4e5b66b",
+  "second_fingerprint": "e1c84ceb6825db2a47529cffaac015b9faee1ad400fcf5d9566cec07f4e5b66b",
+  "identical": true,
+  "scope": "Names, types, transforms, mesh vertex/face counts and camera lens/scale; does not hash full shader trees or every vertex position"
+}

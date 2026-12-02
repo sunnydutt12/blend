@@ -1,0 +1,47 @@
+[
+  {
+    "name": "ASSET_S02B1_Transmission_Near",
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "array_modifiers": 0
+  },
+  {
+    "name": "ASSET_S02B1_Transmission_Far",
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "array_modifiers": 0
+  },
+  {
+    "name": "ASSET_S02B1_Streetlight",
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "array_modifiers": 0
+  },
+  {
+    "name": "ASSET_S02B1_Outer_Barrier_2m",
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "array_modifiers": 0
+  },
+  {
+    "name": "ASSET_S02B1_Central_Divider_2m",
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "array_modifiers": 0
+  }
+]
