@@ -1,0 +1,269 @@
+{
+  "status": "Stage 02A technical foundation accepted; approval withheld; Stage 02A-R delivered for review; Stage 02B not authorised",
+  "reference_count": 14,
+  "physical_measurements_available": false,
+  "scene_inspection": {
+    "blender": "4.5.17 LTS",
+    "connection": "Blender MCP responding; protocol 17; addon 2.1 up to date",
+    "engine": "BLENDER_EEVEE_NEXT",
+    "objects": [
+      "Cube",
+      "Light",
+      "Camera"
+    ],
+    "filepath": "",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 24
+  },
+  "constraints": {
+    "lanes_per_direction": 3,
+    "traffic": "Only the two hero vehicles; no pedestrians or other vehicles anywhere",
+    "vehicle_lane": "Outermost left lane relative to travel direction",
+    "truck": "Yellow two-axle tipper; empty uncovered bed; closed tailgate; right-hand drive",
+    "jeep": "Black short-wheelbase hardtop Thar-style SUV; right-hand drive",
+    "truck_plate": "GJ 01 XX 4582",
+    "jeep_plate": "GJ 10 JK 1234",
+    "time_weather": "Midnight, heavy rainfall, wet asphalt",
+    "streetlights": "All off, including fixture emission",
+    "paid_generation": "Requires explicit user approval; none planned"
+  },
+  "estimated_dimensions_metres": {
+    "note": "All entries are provisional modelling estimates, not surveyed or manufacturer measurements",
+    "lane_width": [
+      3.25,
+      3.5
+    ],
+    "three_lane_running_width": [
+      9.75,
+      10.5
+    ],
+    "overall_deck_width": [
+      23,
+      26
+    ],
+    "median_width": [
+      0.6,
+      1.0
+    ],
+    "barrier_height": [
+      0.85,
+      1.1
+    ],
+    "deck_road_height_above_ground": [
+      7,
+      10
+    ],
+    "pier_spacing": [
+      25,
+      35
+    ],
+    "streetlight_height": [
+      9,
+      12
+    ],
+    "streetlight_spacing": [
+      30,
+      38
+    ],
+    "truck_length_width_height": [
+      [
+        5.0,
+        5.8
+      ],
+      [
+        2.2,
+        2.5
+      ],
+      [
+        2.8,
+        3.2
+      ]
+    ],
+    "truck_wheelbase": [
+      3.1,
+      3.6
+    ],
+    "jeep_length_including_spare_width_excluding_mirrors_height": [
+      [
+        4.0,
+        4.2
+      ],
+      [
+        1.8,
+        1.9
+      ],
+      [
+        1.8,
+        1.95
+      ]
+    ],
+    "jeep_wheelbase": [
+      2.4,
+      2.5
+    ],
+    "detailed_road_length": [
+      0,
+      1000
+    ],
+    "continuous_road_length": 1500
+  },
+  "coordinate_plan": "Metres; Z up; hero travel +Y on negative-X carriageway; outer left lane nearest negative-X barrier. Reverse carriageway travel -Y. Vehicle local +Y forward, +X right.",
+  "environment": "Fit top-down reference first; reconcile perspective views and opposite direction using shared landmark map. Model deck, piers, striped barriers, median, twin-arm poles, asphalt, markings, service roads, trees, pylons/cables, construction tower/crane, apartments, pavilion, commercial blocks and distant water tank as editable geometry. Simplify distant geometry without replacing it with reference photographs.",
+  "vehicles": "Reference-led editable panels with Mirror, Bevel and restrained Subdivision modifiers; separate body, chassis, tyres, wheels, glass, lamps, interiors, steering and wipers. Truck bed has real inner walls/floor and no cargo or cover. Freeze one consistent multi-view design before rigging. Editable plate text at front and rear.",
+  "sourcing": "Custom hero vehicles and location landmarks. Poly Haven only for optional CC0 surface maps and suitable vegetation. Record exact source/license when acquired. No assets downloaded at planning stage.",
+  "hardware": "EEVEE first; benchmark actual GPU later. Linked instances, distance-based detail, 1K/2K background and up to 4K selective hero textures, local rain volumes, seeded geometry-node rain/splashes, restrained volumetrics and reflections. Avoid city-wide fluid simulation. Start at 960x540 previews, then target 1920x1080 at 24 fps subject to approval and performance. No render-time guarantee before benchmark.",
+  "animation_proposal": "Approved: 40 seconds, 24 fps, frames 1-960. Truck approximately 70-75 km/h, Jeep 75-80 km/h. Jeep strikes truck rear; front crushed and partly wedged underneath; both stop. No fire or explosion. Sound handled separately later.",
+  "milestones": [
+    {
+      "stage": 1,
+      "script": "01_reference_audit.py",
+      "review": "Inventory, estimates, reconstruction and production plan",
+      "status": "approved"
+    },
+    {
+      "stage": "2A",
+      "script": "02a_build_flyover_greybox.py",
+      "review": "Editable greybox, scale, six reference cameras, landmark map and hardware validation",
+      "status": "technical foundation accepted; final approval withheld pending refinement review"
+    },
+    {
+      "stage": "2A-R",
+      "script": "02a_refine_flyover_greybox.py",
+      "status": "delivered for review; not approved",
+      "review": "Measured image controls, shared geometry refinement, coverage, diagnostics, repeatability and repository upload"
+    },
+    {
+      "stage": "2B",
+      "script": "02b_detail_flyover.py",
+      "review": "Detailed environment, materials, vegetation and architecture",
+      "status": "not authorised; awaits explicit Stage 02A approval"
+    },
+    {
+      "stage": 3,
+      "script": "03_build_vehicles.py",
+      "review": "Four-view vehicle turnarounds, empty bed, RHD, plates"
+    },
+    {
+      "stage": 4,
+      "script": "04_lighting_weather.py",
+      "review": "Midnight exposure, all streetlights off, rain and wet reflections"
+    },
+    {
+      "stage": 5,
+      "script": "05_vehicle_animation.py",
+      "review": "Travel direction, outer-left lane, wheel/suspension/wiper animation"
+    },
+    {
+      "stage": 6,
+      "script": "06_cinematic_cameras.py",
+      "review": "Establishing, tracking, low rear, overhead and impact views with continuity"
+    },
+    {
+      "stage": 7,
+      "script": "07_collision_fx.py",
+      "review": "Contact frame, clearance, deformation, debris and spray continuity"
+    },
+    {
+      "stage": 8,
+      "script": "08_preview_render.py",
+      "review": "Performance test, preview approval, final image sequence and delivery"
+    }
+  ],
+  "rebuild_contract": "Later stage scripts use shared configuration and helpers, named collections and deterministic random seeds; validate dependencies and modify only their owned collections. Store reusable vehicle assets in separate blend files and link into a master shot scene.",
+  "save_policy": "Incremental work versions; never overwrite existing blend files or approved milestones. Stage 1 audit files preserved.",
+  "limitations": [
+    "No survey, scale bar, calibrated camera data or verified compass direction; all physical dimensions remain estimates",
+    "Perspective views may disagree in fine detail; use shared world geometry and document residual differences",
+    "No complete vehicle roof, underbody, bed floor, detailed cabin or damage references",
+    "Rainy-night exposure and surrounding lighting remain artistic estimates",
+    "Final delivery format and precise collision timing/deceleration curves remain to be resolved in later stages"
+  ],
+  "version": 3,
+  "location": {
+    "name": "Ahmedabad Iskcon flyover, India",
+    "authority": "User identification; supplied reference images are primary visual authority"
+  },
+  "approved_production_decisions": {
+    "duration_seconds": 40,
+    "fps": 24,
+    "frame_range": [
+      1,
+      960
+    ],
+    "preview_resolution": [
+      960,
+      540
+    ],
+    "final_resolution": [
+      1920,
+      1080
+    ],
+    "aspect_ratio": "16:9",
+    "engine": "BLENDER_EEVEE_NEXT",
+    "truck_speed_kmh": [
+      70,
+      75
+    ],
+    "jeep_speed_kmh": [
+      75,
+      80
+    ],
+    "truck_plate": "GJ 01 XX 4582",
+    "jeep_plate": "GJ 10 JK 1234",
+    "hero_direction": "+Y",
+    "hero_carriageway": "negative X",
+    "hero_lane": "outermost left",
+    "right_hand_drive": true,
+    "truck_bed": "completely empty and uncovered",
+    "final_weather": "dark midnight, heavy rain, wet asphalt",
+    "streetlights": "off",
+    "other_traffic": false,
+    "pedestrians": false,
+    "collision": "Jeep front crushed and partially wedged beneath truck rear; both stop",
+    "fire_or_explosion": false,
+    "sound": "separate later task"
+  },
+  "environment_extent": {
+    "continuous_geometry_m": 1500,
+    "detailed_geometry_max_m": 1000,
+    "candidate_y_range_m": [
+      -350,
+      650
+    ],
+    "status": "Confirm from eventual travel distances and camera coverage"
+  },
+  "vehicle_quality_gate": "Validate silhouette and proportions against all four views before fine details. Simplistic cube assets are not acceptable as final vehicles. Report limitations and propose alternatives if required quality cannot be reached. Purchases and paid providers require approval.",
+  "stage_2a_delivery": {
+    "latest_review_scene": "scenes/work/s02a_flyover_greybox_v005.blend",
+    "initial_save": "scenes/work/s02a_flyover_greybox_v001.blend",
+    "configuration": "scripts/scene_config.json",
+    "landmark_map": "documentation/landmark_map_stage_02a.json",
+    "validation_report": "documentation/stage_02a_validation_report.txt",
+    "previews": "previews/stage_02a/",
+    "matching_status": "Approximate; unresolved visual differences documented in report"
+  },
+  "hardware_verified": {
+    "active_gpu": "AMD Radeon Pro 5500M",
+    "vram_reported": "8 GB",
+    "backend": "METAL",
+    "available_free_vram": "not accessible from inspected interfaces"
+  },
+  "stage_2a_revision_delivery": {
+    "latest_scene": "scenes/work/s02ar_flyover_refined_v009.blend",
+    "report": "documentation/stage_02a_revision_report.md",
+    "previews": "previews/stage_02a_revision/",
+    "configuration": "scripts/scene_config.json",
+    "controls": "documentation/camera_control_points.json",
+    "alignment_metrics": "documentation/camera_alignment_metrics.json",
+    "landmark_map": "documentation/landmark_map_stage_02a_revision.json",
+    "coverage": "documentation/stage_02a_revision_coverage.json",
+    "baseline_scene": "scenes/work/s02a_flyover_greybox_v005.blend",
+    "approved": false
+  },
+  "coverage_assessment": "Main deck sufficient for potential travel; 1000m detail budget leaves only 111m at worst uninterrupted Jeep travel. Tracking margins need shot-dependent allocation or reduced travel after braking. End cuts project into validation views; lightweight background road continuation or camera restrictions required before final production. No animation, starts or collision timing finalised.",
+  "road_profile_decision": "Retain flat deck. A genuine crest is not established across multiple views; do not infer elevation from one vanishing profile.",
+  "refinement_dimensions_status": "All physical dimensions remain provisional, including fitted model dimensions."
+}

@@ -1,0 +1,9 @@
+{
+  "first_build_count": 4260,
+  "second_build_count": 4260,
+  "same_object_transform_and_topology_fingerprint": true,
+  "sha256": "e5acc0b1edd241fc5533833a6ab8441ac88c7136ac771e73aa305792c9f468b9",
+  "scene_cameras_after_diagnostics": 13,
+  "pylon_footprint_primary_residential_overlaps": [],
+  "test_scope": "Two sequential calls using the same loaded script namespace, reseeding state on entry. Fingerprint covers names, types, transforms, mesh vertex/face counts and camera settings, not a full per-vertex hash."
+}

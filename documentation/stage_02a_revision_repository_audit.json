@@ -1,0 +1,66 @@
+{
+  "scope": "Project text files excluding .git and Python caches; heuristic check, not a comprehensive security audit",
+  "likely_credential_files": [],
+  "large_files_over_5MiB": [
+    {
+      "file": "scenes/work/s02a_flyover_greybox_v005.blend",
+      "bytes": 6582784
+    },
+    {
+      "file": "scenes/work/s02a_flyover_greybox_v003.blend",
+      "bytes": 6489088
+    },
+    {
+      "file": "scenes/work/s02ar_flyover_refined_v009.blend",
+      "bytes": 8423723
+    },
+    {
+      "file": "scenes/work/s02a_flyover_greybox_v001.blend",
+      "bytes": 6721239
+    },
+    {
+      "file": "scenes/work/s02a_flyover_greybox_v004.blend",
+      "bytes": 6536400
+    },
+    {
+      "file": "scenes/work/s02ar_flyover_refined_v008.blend",
+      "bytes": 8286107
+    },
+    {
+      "file": "scenes/work/s02a_flyover_greybox_v002.blend",
+      "bytes": 6787389
+    },
+    {
+      "file": "scenes/work/s02ar_flyover_refined_v006.blend",
+      "bytes": 8076123
+    },
+    {
+      "file": "scenes/work/s02ar_flyover_refined_v004.blend",
+      "bytes": 7566909
+    },
+    {
+      "file": "scenes/work/s02ar_flyover_refined_v002.blend",
+      "bytes": 7370125
+    },
+    {
+      "file": "scenes/work/s02ar_flyover_refined_v005.blend",
+      "bytes": 7969563
+    },
+    {
+      "file": "scenes/work/s02ar_flyover_refined_v007.blend",
+      "bytes": 8181419
+    },
+    {
+      "file": "scenes/work/s02ar_flyover_refined_v003.blend",
+      "bytes": 7465277
+    },
+    {
+      "file": "scenes/work/s02ar_flyover_refined_v001.blend",
+      "bytes": 6737779
+    }
+  ],
+  "files_over_100MiB": [],
+  "public_context": "Original supplied references, user registration numbers and historical machine paths/hardware records are already public in the existing repository. No tracked files were deleted or untracked; no history rewrite.",
+  "ignore_changes": "Future .env files, virtualenv/cache directories, private-key formats and credentials*.json ignored; all production .blend revisions and review PNGs retained.",
+  "future_review": "Full-resolution image sequences, simulation caches and future large binaries should be reviewed for Git LFS or separate artifact hosting before upload."
+}

@@ -1,0 +1,183 @@
+{
+  "object_count": 4266,
+  "mesh_objects": 4210,
+  "unique_meshes": 96,
+  "unique_source_vertices": 3472,
+  "evaluated_triangles": 285660,
+  "evaluated_vertices": 160120,
+  "evaluated_polygons": 120514,
+  "gpu": {
+    "renderer": "Metal API",
+    "vendor": "AMD Radeon Pro 5500M",
+    "backend": "METAL",
+    "vram_reported": "8 GB Radeon Pro 5500M (macOS hardware report retained from Stage 02A)",
+    "free_vram": "not available from inspected APIs"
+  },
+  "checks": {
+    "deck_1500m": true,
+    "two_three_lane_carriageways": true,
+    "four_dashed_rows": true,
+    "seven_reference_cameras": true,
+    "no_animation": true,
+    "streetlights_have_no_light_sources": true,
+    "no_solid_upper_construction_block": true,
+    "metric_units": true,
+    "REF_04_Top_Down_90deg_vertical": true,
+    "REF_04P_Top_Down_Perspective_vertical": true
+  },
+  "settings": {
+    "resolution": [
+      960,
+      540
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  "renders": [
+    {
+      "camera": "REF_00_Oblique_Aerial",
+      "file": "previews/stage_02a_revision/ref_00_refined.png",
+      "seconds_wall_including_write": 0.9815402330132201
+    },
+    {
+      "camera": "REF_01_Lower_Axial",
+      "file": "previews/stage_02a_revision/ref_01_refined.png",
+      "seconds_wall_including_write": 1.0474413449992426
+    },
+    {
+      "camera": "REF_02_Higher_Wide",
+      "file": "previews/stage_02a_revision/ref_02_refined.png",
+      "seconds_wall_including_write": 1.0318665060040075
+    },
+    {
+      "camera": "REF_03_Centred_Axial",
+      "file": "previews/stage_02a_revision/ref_03_refined.png",
+      "seconds_wall_including_write": 1.0177026460005436
+    },
+    {
+      "camera": "REF_04_Top_Down_90deg",
+      "file": "previews/stage_02a_revision/ref_04_refined.png",
+      "seconds_wall_including_write": 0.9864374089811463
+    },
+    {
+      "camera": "REF_05_Opposite_Direction",
+      "file": "previews/stage_02a_revision/ref_05_refined.png",
+      "seconds_wall_including_write": 1.0377292589982972
+    },
+    {
+      "camera": "REF_04P_Top_Down_Perspective",
+      "file": "previews/stage_02a_revision/ref_04p_perspective.png",
+      "seconds_wall_including_write": 1.0454628580191638
+    },
+    {
+      "camera": "DIAG_Full_Environment_Overview",
+      "file": "previews/stage_02a_revision/diag_full_environment.png",
+      "seconds_wall_including_write": 1.004673231014749
+    },
+    {
+      "camera": "DIAG_Road_Cross_Section",
+      "file": "previews/stage_02a_revision/diag_road_cross_section.png",
+      "seconds_wall_including_write": 1.0653541709762067
+    },
+    {
+      "camera": "DIAG_Service_Road_And_Piers",
+      "file": "previews/stage_02a_revision/diag_service_road_piers.png",
+      "seconds_wall_including_write": 1.029120368999429
+    },
+    {
+      "camera": "DIAG_Streetlight_Closeup",
+      "file": "previews/stage_02a_revision/diag_streetlight.png",
+      "seconds_wall_including_write": 1.0291997879976407
+    },
+    {
+      "camera": "DIAG_Construction_Silhouette",
+      "file": "previews/stage_02a_revision/diag_construction_silhouette.png",
+      "seconds_wall_including_write": 0.9988973599974997
+    },
+    {
+      "camera": "DIAG_Transmission_Silhouette",
+      "file": "previews/stage_02a_revision/diag_transmission_silhouette.png",
+      "seconds_wall_including_write": 1.0295847559755202
+    }
+  ],
+  "reference_camera_average_seconds": 1.0171195663327428,
+  "all_camera_average_seconds": 1.0234623023828204,
+  "baseline_reference_average_seconds": 2.1021388413452464,
+  "baseline_scene": {
+    "blender": "4.5.17 LTS",
+    "gpu": {
+      "renderer_get": "Metal API",
+      "vendor_get": "AMD Radeon Pro 5500M",
+      "version_get": "1.2",
+      "backend_type_get": "METAL",
+      "device_type_get": "AMD"
+    },
+    "object_count": 1463,
+    "mesh_object_count": 1414,
+    "unique_mesh_datablocks": 955,
+    "unique_source_vertices": 8444,
+    "unique_source_polygons": 6136,
+    "evaluated_scene_geometry": {
+      "vertices": 54496,
+      "polygons": 38974,
+      "triangles": 91404
+    },
+    "checks": {
+      "exactly_six_validation_cameras": true,
+      "four_dashed_separator_rows": true,
+      "two_three_lane_carriageways": true,
+      "no_animation": true,
+      "only_daylight_sun": true,
+      "frame_range_1_960": true,
+      "preview_960_540": true,
+      "topdown_exact_vertical": true,
+      "road_deck_1500m": true
+    },
+    "render_settings": {
+      "engine": "BLENDER_EEVEE_NEXT",
+      "samples": 32,
+      "resolution": [
+        960,
+        540
+      ]
+    }
+  },
+  "timing_caveat": "Wall time including PNG write; warm caches and system load vary; not a final-production performance forecast.",
+  "final_open_blend": "scenes/work/s02ar_flyover_refined_v009.blend",
+  "final_rebuild_scene_stats": {
+    "object_count": 4266,
+    "mesh_objects": 4210,
+    "unique_meshes": 96,
+    "unique_source_vertices": 3472,
+    "evaluated_triangles": 285660,
+    "evaluated_vertices": 160120,
+    "evaluated_polygons": 120514,
+    "gpu": {
+      "renderer": "Metal API",
+      "vendor": "AMD Radeon Pro 5500M",
+      "backend": "METAL",
+      "vram_reported": "8 GB Radeon Pro 5500M (macOS hardware report retained from Stage 02A)",
+      "free_vram": "not available from inspected APIs"
+    },
+    "checks": {
+      "deck_1500m": true,
+      "two_three_lane_carriageways": true,
+      "four_dashed_rows": true,
+      "seven_reference_cameras": true,
+      "no_animation": true,
+      "streetlights_have_no_light_sources": true,
+      "no_solid_upper_construction_block": true,
+      "metric_units": true,
+      "REF_04_Top_Down_90deg_vertical": true,
+      "REF_04P_Top_Down_Perspective_vertical": true
+    },
+    "settings": {
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    }
+  }
+}

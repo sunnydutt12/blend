@@ -1,0 +1,1835 @@
+{
+  "coordinate_convention": "Normalised top-left origin; u right, v down; Blender projection converted from bottom-left.",
+  "source": "Manually inspected original supplied reference images; provisional image picks, not a survey or automatic feature match.",
+  "correspondence_caveat": "Landmark identity is shared across views. Repeated pylon/light station correspondences are provisional and can be revised; errors include association uncertainty.",
+  "metrics_caveat": "Road samples on each fitted line are correlated; road-line residuals do not establish correct longitudinal distances. Overall RMS is unweighted unless explicitly labelled.",
+  "views": {
+    "0": {
+      "reference": "0.png",
+      "camera": "REF_00_Oblique_Aerial",
+      "controls": [
+        {
+          "id": "road_vanishing_point",
+          "type": "vanishing",
+          "uv": [
+            0.33,
+            0.413
+          ],
+          "weight": 2.0,
+          "uncertainty_preview_px": 4
+        },
+        {
+          "id": "barrier_neg_row_0.65",
+          "type": "road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.3885434412265758,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_neg_row_0.9",
+          "type": "road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.45029812606473596,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "median_row_0.65",
+          "type": "road_line",
+          "anchor": "median",
+          "uv": [
+            0.503611584327087,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "median_row_0.9",
+          "type": "road_line",
+          "anchor": "median",
+          "uv": [
+            0.6867461669505963,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_pos_row_0.65",
+          "type": "road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.6166609880749575,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_pos_row_0.9",
+          "type": "road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.919045996592845,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_neg_1_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_neg_1",
+          "uv": [
+            0.5679812606473595,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_neg_2_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_neg_2",
+          "uv": [
+            0.5004940374787052,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_pos_1_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_pos_1",
+          "uv": [
+            0.6994037478705282,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_pos_2_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_pos_2",
+          "uv": [
+            0.7668909710391822,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "tower_top",
+          "type": "landmark",
+          "anchor": "tower_top",
+          "uv": [
+            0.25,
+            0.096
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "tower_base",
+          "type": "landmark",
+          "anchor": "tower_base",
+          "uv": [
+            0.251,
+            0.446
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "tower_clad_top",
+          "type": "landmark",
+          "anchor": "tower_clad_top",
+          "uv": [
+            0.25,
+            0.302
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_mast_top",
+          "type": "landmark",
+          "anchor": "crane_mast_top",
+          "uv": [
+            0.248,
+            0.023
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_jib_left",
+          "type": "landmark",
+          "anchor": "crane_jib_left",
+          "uv": [
+            0.151,
+            0.021
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_jib_right",
+          "type": "landmark",
+          "anchor": "crane_jib_right",
+          "uv": [
+            0.275,
+            0.027
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "pavilion_roof",
+          "type": "landmark",
+          "anchor": "pavilion_roof",
+          "uv": [
+            0.08,
+            0.665
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "pylon_2_top",
+          "type": "landmark",
+          "anchor": "pylon_2_top",
+          "uv": [
+            0.633,
+            0.08
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_2_top",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_2_base",
+          "type": "landmark",
+          "anchor": "pylon_2_base",
+          "uv": [
+            0.627,
+            0.535
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_2_base",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_3_top",
+          "type": "landmark",
+          "anchor": "pylon_3_top",
+          "uv": [
+            0.497,
+            0.263
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_3_top",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_3_base",
+          "type": "landmark",
+          "anchor": "pylon_3_base",
+          "uv": [
+            0.496,
+            0.465
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_3_base",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "light_10_left",
+          "type": "landmark",
+          "anchor": "light_8_left",
+          "uv": [
+            0.594,
+            0.491
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "light_10_left",
+          "association_method": "closest jointly projected repeat instance after camera-only and shared-anchor fit; uncertain, not independently verified"
+        },
+        {
+          "id": "light_10_right",
+          "type": "landmark",
+          "anchor": "light_8_right",
+          "uv": [
+            0.665,
+            0.491
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "light_10_right",
+          "association_method": "closest jointly projected repeat instance after camera-only and shared-anchor fit; uncertain, not independently verified"
+        },
+        {
+          "id": "apartment_roof",
+          "type": "landmark",
+          "anchor": "apartment_roof",
+          "uv": [
+            0.923,
+            0.332
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        }
+      ]
+    },
+    "1": {
+      "reference": "1.png",
+      "camera": "REF_01_Lower_Axial",
+      "controls": [
+        {
+          "id": "road_vanishing_point",
+          "type": "vanishing",
+          "uv": [
+            0.52,
+            0.313
+          ],
+          "weight": 2.0,
+          "uncertainty_preview_px": 4
+        },
+        {
+          "id": "barrier_neg_row_0.65",
+          "type": "road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.3041630276564774,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_neg_row_0.9",
+          "type": "road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.14404657933042214,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "median_row_0.65",
+          "type": "road_line",
+          "anchor": "median",
+          "uv": [
+            0.5543377001455604,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "median_row_0.9",
+          "type": "road_line",
+          "anchor": "median",
+          "uv": [
+            0.5798107714701601,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_pos_row_0.65",
+          "type": "road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.7922489082969433,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_pos_row_0.9",
+          "type": "road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.9942139737991265,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_neg_1_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_neg_1",
+          "uv": [
+            0.444745269286754,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_neg_2_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_neg_2",
+          "uv": [
+            0.31681222707423584,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_pos_1_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_pos_1",
+          "uv": [
+            0.6945909752547307,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_pos_2_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_pos_2",
+          "uv": [
+            0.8172561863173217,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "tower_top",
+          "type": "landmark",
+          "anchor": "tower_top",
+          "uv": [
+            0.437,
+            0.083
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "tower_base",
+          "type": "landmark",
+          "anchor": "tower_base",
+          "uv": [
+            0.433,
+            0.285
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "tower_clad_top",
+          "type": "landmark",
+          "anchor": "tower_clad_top",
+          "uv": [
+            0.432,
+            0.196
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_mast_top",
+          "type": "landmark",
+          "anchor": "crane_mast_top",
+          "uv": [
+            0.432,
+            0.035
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_jib_left",
+          "type": "landmark",
+          "anchor": "crane_jib_left",
+          "uv": [
+            0.365,
+            0.034
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_jib_right",
+          "type": "landmark",
+          "anchor": "crane_jib_right",
+          "uv": [
+            0.448,
+            0.039
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "pavilion_roof",
+          "type": "landmark",
+          "anchor": "pavilion_roof",
+          "uv": [
+            0.235,
+            0.36
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "pylon_2_top",
+          "type": "landmark",
+          "anchor": "pylon_2_top",
+          "uv": [
+            0.68,
+            0.039
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_2_top",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_2_base",
+          "type": "landmark",
+          "anchor": "pylon_2_base",
+          "uv": [
+            0.675,
+            0.357
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_2_base",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_3_top",
+          "type": "landmark",
+          "anchor": "pylon_3_top",
+          "uv": [
+            0.595,
+            0.177
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_3_top",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_3_base",
+          "type": "landmark",
+          "anchor": "pylon_3_base",
+          "uv": [
+            0.594,
+            0.339
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_3_base",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "light_9_left",
+          "type": "landmark",
+          "anchor": "light_7_left",
+          "uv": [
+            0.554,
+            0.478
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "light_9_left",
+          "association_method": "closest jointly projected repeat instance after camera-only and shared-anchor fit; uncertain, not independently verified"
+        },
+        {
+          "id": "light_9_right",
+          "type": "landmark",
+          "anchor": "light_7_right",
+          "uv": [
+            0.642,
+            0.477
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "light_9_right",
+          "association_method": "closest jointly projected repeat instance after camera-only and shared-anchor fit; uncertain, not independently verified"
+        },
+        {
+          "id": "commercial_roof_left",
+          "type": "landmark",
+          "anchor": "commercial_roof_left",
+          "uv": [
+            0.002,
+            0.473
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "commercial_roof_right",
+          "type": "landmark",
+          "anchor": "commercial_roof_right",
+          "uv": [
+            0.16,
+            0.497
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "apartment_roof",
+          "type": "landmark",
+          "anchor": "apartment_roof",
+          "uv": [
+            0.902,
+            0.178
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        }
+      ]
+    },
+    "2": {
+      "reference": "2.png",
+      "camera": "REF_02_Higher_Wide",
+      "controls": [
+        {
+          "id": "road_vanishing_point",
+          "type": "vanishing",
+          "uv": [
+            0.52,
+            0.232
+          ],
+          "weight": 2.0,
+          "uncertainty_preview_px": 4
+        },
+        {
+          "id": "barrier_neg_row_0.65",
+          "type": "road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.3948177083333333,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_neg_row_0.9",
+          "type": "road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.31994791666666667,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "median_row_0.65",
+          "type": "road_line",
+          "anchor": "median",
+          "uv": [
+            0.5308854166666667,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "median_row_0.9",
+          "type": "road_line",
+          "anchor": "median",
+          "uv": [
+            0.5373958333333334,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_pos_row_0.65",
+          "type": "road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.666953125,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_pos_row_0.9",
+          "type": "road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.75484375,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_neg_1_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_neg_1",
+          "uv": [
+            0.47094531250000005,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_neg_2_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_neg_2",
+          "uv": [
+            0.40631770833333336,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_pos_1_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_pos_1",
+          "uv": [
+            0.6002005208333333,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_pos_2_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_pos_2",
+          "uv": [
+            0.6656067708333333,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "tower_top",
+          "type": "landmark",
+          "anchor": "tower_top",
+          "uv": [
+            0.432,
+            0.057
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "tower_base",
+          "type": "landmark",
+          "anchor": "tower_base",
+          "uv": [
+            0.432,
+            0.244
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "tower_clad_top",
+          "type": "landmark",
+          "anchor": "tower_clad_top",
+          "uv": [
+            0.43,
+            0.163
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_mast_top",
+          "type": "landmark",
+          "anchor": "crane_mast_top",
+          "uv": [
+            0.431,
+            0.016
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_jib_left",
+          "type": "landmark",
+          "anchor": "crane_jib_left",
+          "uv": [
+            0.363,
+            0.015
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_jib_right",
+          "type": "landmark",
+          "anchor": "crane_jib_right",
+          "uv": [
+            0.445,
+            0.02
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "pavilion_roof",
+          "type": "landmark",
+          "anchor": "pavilion_roof",
+          "uv": [
+            0.255,
+            0.369
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "pylon_2_top",
+          "type": "landmark",
+          "anchor": "pylon_2_top",
+          "uv": [
+            0.699,
+            0.087
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_2_top",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_2_base",
+          "type": "landmark",
+          "anchor": "pylon_2_base",
+          "uv": [
+            0.697,
+            0.425
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_2_base",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_3_top",
+          "type": "landmark",
+          "anchor": "pylon_3_top",
+          "uv": [
+            0.599,
+            0.174
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_3_top",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_3_base",
+          "type": "landmark",
+          "anchor": "pylon_3_base",
+          "uv": [
+            0.597,
+            0.321
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_3_base",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "light_11_left",
+          "type": "landmark",
+          "anchor": "light_8_left",
+          "uv": [
+            0.514,
+            0.649
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "light_11_left",
+          "association_method": "closest jointly projected repeat instance after camera-only and shared-anchor fit; uncertain, not independently verified"
+        },
+        {
+          "id": "light_11_right",
+          "type": "landmark",
+          "anchor": "light_8_right",
+          "uv": [
+            0.603,
+            0.656
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "light_11_right",
+          "association_method": "closest jointly projected repeat instance after camera-only and shared-anchor fit; uncertain, not independently verified"
+        },
+        {
+          "id": "commercial_roof_left",
+          "type": "landmark",
+          "anchor": "commercial_roof_left",
+          "uv": [
+            0.002,
+            0.604
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "commercial_roof_right",
+          "type": "landmark",
+          "anchor": "commercial_roof_right",
+          "uv": [
+            0.155,
+            0.611
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "apartment_roof",
+          "type": "landmark",
+          "anchor": "apartment_roof",
+          "uv": [
+            0.909,
+            0.292
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        }
+      ]
+    },
+    "3": {
+      "reference": "3.png",
+      "camera": "REF_03_Centred_Axial",
+      "controls": [
+        {
+          "id": "road_vanishing_point",
+          "type": "vanishing",
+          "uv": [
+            0.49,
+            0.31
+          ],
+          "weight": 2.0,
+          "uncertainty_preview_px": 4
+        },
+        {
+          "id": "barrier_neg_row_0.65",
+          "type": "road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.3052173913043478,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_neg_row_0.9",
+          "type": "road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.16934782608695642,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "median_row_0.65",
+          "type": "road_line",
+          "anchor": "median",
+          "uv": [
+            0.49492753623188407,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "median_row_0.9",
+          "type": "road_line",
+          "anchor": "median",
+          "uv": [
+            0.4985507246376812,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_pos_row_0.65",
+          "type": "road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.7314492753623189,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_pos_row_0.9",
+          "type": "road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.9089855072463768,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_neg_1_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_neg_1",
+          "uv": [
+            0.40107246376811595,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_neg_2_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_neg_2",
+          "uv": [
+            0.30460869565217386,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_pos_1_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_pos_1",
+          "uv": [
+            0.6181159420289856,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_pos_2_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_pos_2",
+          "uv": [
+            0.738695652173913,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "tower_top",
+          "type": "landmark",
+          "anchor": "tower_top",
+          "uv": [
+            0.368,
+            0.075
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "tower_base",
+          "type": "landmark",
+          "anchor": "tower_base",
+          "uv": [
+            0.368,
+            0.357
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "tower_clad_top",
+          "type": "landmark",
+          "anchor": "tower_clad_top",
+          "uv": [
+            0.366,
+            0.253
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_mast_top",
+          "type": "landmark",
+          "anchor": "crane_mast_top",
+          "uv": [
+            0.368,
+            0.012
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_jib_left",
+          "type": "landmark",
+          "anchor": "crane_jib_left",
+          "uv": [
+            0.304,
+            0.011
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "crane_jib_right",
+          "type": "landmark",
+          "anchor": "crane_jib_right",
+          "uv": [
+            0.389,
+            0.018
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "pavilion_roof",
+          "type": "landmark",
+          "anchor": "pavilion_roof",
+          "uv": [
+            0.059,
+            0.558
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "pylon_2_top",
+          "type": "landmark",
+          "anchor": "pylon_2_top",
+          "uv": [
+            0.682,
+            0.014
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_2_top",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_2_base",
+          "type": "landmark",
+          "anchor": "pylon_2_base",
+          "uv": [
+            0.675,
+            0.451
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_2_base",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_3_top",
+          "type": "landmark",
+          "anchor": "pylon_3_top",
+          "uv": [
+            0.599,
+            0.179
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_3_top",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_3_base",
+          "type": "landmark",
+          "anchor": "pylon_3_base",
+          "uv": [
+            0.597,
+            0.37
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_3_base",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "light_9_left",
+          "type": "landmark",
+          "anchor": "light_7_left",
+          "uv": [
+            0.465,
+            0.474
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "light_9_left",
+          "association_method": "Visible main pair near the camera after longitudinal phase correction; original far-station auto-association rejected on visual review"
+        },
+        {
+          "id": "light_9_right",
+          "type": "landmark",
+          "anchor": "light_7_right",
+          "uv": [
+            0.533,
+            0.475
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "light_9_right",
+          "association_method": "Visible main pair near the camera after longitudinal phase correction; original far-station auto-association rejected on visual review"
+        },
+        {
+          "id": "apartment_roof",
+          "type": "landmark",
+          "anchor": "apartment_roof",
+          "uv": [
+            0.927,
+            0.245
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        }
+      ]
+    },
+    "5": {
+      "reference": "5.png",
+      "camera": "REF_05_Opposite_Direction",
+      "controls": [
+        {
+          "id": "road_vanishing_point",
+          "type": "vanishing",
+          "uv": [
+            0.49,
+            0.3
+          ],
+          "weight": 2.0,
+          "uncertainty_preview_px": 4
+        },
+        {
+          "id": "barrier_pos_row_0.65",
+          "type": "road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.35749999999999993,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_pos_row_0.9",
+          "type": "road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.2628571428571428,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "median_row_0.65",
+          "type": "road_line",
+          "anchor": "median",
+          "uv": [
+            0.495,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "median_row_0.9",
+          "type": "road_line",
+          "anchor": "median",
+          "uv": [
+            0.49857142857142855,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_neg_row_0.65",
+          "type": "road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.635,
+            0.65
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "barrier_neg_row_0.9",
+          "type": "road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.7385714285714287,
+            0.9
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_pos_1_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_pos_1",
+          "uv": [
+            0.4294285714285714,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_pos_2_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_pos_2",
+          "uv": [
+            0.36128571428571427,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_neg_1_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_neg_1",
+          "uv": [
+            0.5695,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "lane_neg_2_row_0.83",
+          "type": "road_line",
+          "anchor": "lane_neg_2",
+          "uv": [
+            0.639157142857143,
+            0.83
+          ],
+          "weight": 1.3,
+          "uncertainty_preview_px": 5,
+          "method": "interpolated from manually inspected straight-line profile"
+        },
+        {
+          "id": "pylon_1_top",
+          "type": "landmark",
+          "anchor": "pylon_1_top",
+          "uv": [
+            0.293,
+            0.049
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_1_top",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_1_base",
+          "type": "landmark",
+          "anchor": "pylon_1_base",
+          "uv": [
+            0.291,
+            0.616
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_1_base",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_0_top",
+          "type": "landmark",
+          "anchor": "pylon_0_top",
+          "uv": [
+            0.414,
+            0.192
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_0_top",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "pylon_0_base",
+          "type": "landmark",
+          "anchor": "pylon_0_base",
+          "uv": [
+            0.414,
+            0.402
+          ],
+          "weight": 0.35,
+          "uncertainty_preview_px": 12,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "pylon_0_base",
+          "association_method": "Monotonic depth order validated visually: larger near tower precedes smaller far tower; no geometry moved per camera"
+        },
+        {
+          "id": "light_14_left",
+          "type": "landmark",
+          "anchor": "light_9_left",
+          "uv": [
+            0.45,
+            0.58
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "light_14_left",
+          "association_method": "Nearest fully visible fixture pair on reverse grid; nearer fixture is outside field of view"
+        },
+        {
+          "id": "light_14_right",
+          "type": "landmark",
+          "anchor": "light_9_right",
+          "uv": [
+            0.53,
+            0.57
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded",
+          "original_station_guess": "light_14_right",
+          "association_method": "Nearest fully visible fixture pair on reverse grid; nearer fixture is outside field of view"
+        },
+        {
+          "id": "westgate_roof_left",
+          "type": "landmark",
+          "anchor": "westgate_roof_left",
+          "uv": [
+            0.802,
+            0.243
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "westgate_roof_right",
+          "type": "landmark",
+          "anchor": "westgate_roof_right",
+          "uv": [
+            0.973,
+            0.241
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "water_tank",
+          "type": "landmark",
+          "anchor": "water_tank",
+          "uv": [
+            0.541,
+            0.256
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        },
+        {
+          "id": "reverse_apartment_roof",
+          "type": "landmark",
+          "anchor": "reverse_apartment_roof",
+          "uv": [
+            0.081,
+            0.331
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 8,
+          "method": "manual visual pick; base may be partly occluded"
+        }
+      ]
+    },
+    "4": {
+      "reference": "4.png",
+      "camera": "REF_04_Top_Down_90deg",
+      "controls": [
+        {
+          "id": "barrier_pos_0.2",
+          "type": "top_road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.2,
+            0.35
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "barrier_pos_0.8",
+          "type": "top_road_line",
+          "anchor": "barrier_pos",
+          "uv": [
+            0.8,
+            0.35
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "lane_pos_2_0.2",
+          "type": "top_road_line",
+          "anchor": "lane_pos_2",
+          "uv": [
+            0.2,
+            0.403
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "lane_pos_2_0.8",
+          "type": "top_road_line",
+          "anchor": "lane_pos_2",
+          "uv": [
+            0.8,
+            0.403
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "lane_pos_1_0.2",
+          "type": "top_road_line",
+          "anchor": "lane_pos_1",
+          "uv": [
+            0.2,
+            0.447
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "lane_pos_1_0.8",
+          "type": "top_road_line",
+          "anchor": "lane_pos_1",
+          "uv": [
+            0.8,
+            0.447
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "median_0.2",
+          "type": "top_road_line",
+          "anchor": "median",
+          "uv": [
+            0.2,
+            0.505
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "median_0.8",
+          "type": "top_road_line",
+          "anchor": "median",
+          "uv": [
+            0.8,
+            0.505
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "lane_neg_1_0.2",
+          "type": "top_road_line",
+          "anchor": "lane_neg_1",
+          "uv": [
+            0.2,
+            0.562
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "lane_neg_1_0.8",
+          "type": "top_road_line",
+          "anchor": "lane_neg_1",
+          "uv": [
+            0.8,
+            0.562
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "lane_neg_2_0.2",
+          "type": "top_road_line",
+          "anchor": "lane_neg_2",
+          "uv": [
+            0.2,
+            0.605
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "lane_neg_2_0.8",
+          "type": "top_road_line",
+          "anchor": "lane_neg_2",
+          "uv": [
+            0.8,
+            0.605
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "barrier_neg_0.2",
+          "type": "top_road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.2,
+            0.66
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "barrier_neg_0.8",
+          "type": "top_road_line",
+          "anchor": "barrier_neg",
+          "uv": [
+            0.8,
+            0.66
+          ],
+          "weight": 1.5,
+          "uncertainty_preview_px": 3
+        },
+        {
+          "id": "light_15_center",
+          "type": "landmark",
+          "anchor": "light_13_center",
+          "uv": [
+            0.103,
+            0.505
+          ],
+          "weight": 0.5,
+          "uncertainty_preview_px": 8,
+          "original_station_guess": "light_15_center",
+          "association_method": "Longitudinal phase resolved against the pavilion and pylon visible in the same top-down image; still provisional"
+        },
+        {
+          "id": "light_14_center",
+          "type": "landmark",
+          "anchor": "light_12_center",
+          "uv": [
+            0.352,
+            0.505
+          ],
+          "weight": 0.5,
+          "uncertainty_preview_px": 8,
+          "original_station_guess": "light_14_center",
+          "association_method": "Longitudinal phase resolved against the pavilion and pylon visible in the same top-down image; still provisional"
+        },
+        {
+          "id": "light_13_center",
+          "type": "landmark",
+          "anchor": "light_11_center",
+          "uv": [
+            0.57,
+            0.505
+          ],
+          "weight": 0.5,
+          "uncertainty_preview_px": 8,
+          "original_station_guess": "light_13_center",
+          "association_method": "Longitudinal phase resolved against the pavilion and pylon visible in the same top-down image; still provisional"
+        },
+        {
+          "id": "light_12_center",
+          "type": "landmark",
+          "anchor": "light_10_center",
+          "uv": [
+            0.839,
+            0.505
+          ],
+          "weight": 0.5,
+          "uncertainty_preview_px": 8,
+          "original_station_guess": "light_12_center",
+          "association_method": "Longitudinal phase resolved against the pavilion and pylon visible in the same top-down image; still provisional"
+        },
+        {
+          "id": "pavilion_roof_topdown",
+          "type": "landmark",
+          "anchor": "pavilion_roof",
+          "uv": [
+            0.59,
+            0.915
+          ],
+          "weight": 1.0,
+          "uncertainty_preview_px": 10
+        },
+        {
+          "id": "pylon_topdown_base",
+          "type": "landmark",
+          "anchor": "pylon_2_base",
+          "uv": [
+            0.383,
+            0.25
+          ],
+          "weight": 0.7,
+          "uncertainty_preview_px": 10
+        },
+        {
+          "id": "pylon_topdown_top",
+          "type": "landmark",
+          "anchor": "pylon_2_top",
+          "uv": [
+            0.371,
+            0.11
+          ],
+          "weight": 0,
+          "uncertainty_preview_px": 10,
+          "method": "diagnostic only: orthographic camera cannot reproduce vertical perspective parallax"
+        }
+      ],
+      "vanishing_point": "not applicable to exact vertical orthographic projection"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "main_deck_y_m": [
+    -450,
+    1050
+  ],
+  "main_deck_length_m": 1500,
+  "candidate_detail_y_m": [
+    -350,
+    650
+  ],
+  "duration_seconds": 40,
+  "truck_uninterrupted_distance_m": [
+    777.7777777777777,
+    833.3333333333333
+  ],
+  "jeep_uninterrupted_distance_m": [
+    833.3333333333333,
+    888.8888888888889
+  ],
+  "nominal_tracking_camera_margin_each_end_m": 75,
+  "max_travel_plus_two_margins_m": 1038.888888888889,
+  "detail_region_shortfall_for_75m_margins_m": 38.888888888888914,
+  "main_deck_slack_after_max_travel_and_margins_m": 461.1111111111111,
+  "end_projections": {
+    "REF_00_Oblique_Aerial": [
+      {
+        "end_y_m": -450,
+        "uv_top_left": [
+          0.2997610569000244,
+          0.3259458541870117
+        ],
+        "in_front": false,
+        "projected_in_frame": false
+      },
+      {
+        "end_y_m": 1050,
+        "uv_top_left": [
+          0.37391725182533264,
+          0.44052934646606445
+        ],
+        "in_front": true,
+        "projected_in_frame": true
+      }
+    ],
+    "REF_01_Lower_Axial": [
+      {
+        "end_y_m": -450,
+        "uv_top_left": [
+          0.5201067924499512,
+          0.25401467084884644
+        ],
+        "in_front": false,
+        "projected_in_frame": false
+      },
+      {
+        "end_y_m": 1050,
+        "uv_top_left": [
+          0.5252159833908081,
+          0.31926238536834717
+        ],
+        "in_front": true,
+        "projected_in_frame": true
+      }
+    ],
+    "REF_02_Higher_Wide": [
+      {
+        "end_y_m": -450,
+        "uv_top_left": [
+          0.5182557702064514,
+          0.1421823501586914
+        ],
+        "in_front": false,
+        "projected_in_frame": false
+      },
+      {
+        "end_y_m": 1050,
+        "uv_top_left": [
+          0.521563708782196,
+          0.25826483964920044
+        ],
+        "in_front": true,
+        "projected_in_frame": true
+      }
+    ],
+    "REF_03_Centred_Axial": [
+      {
+        "end_y_m": -450,
+        "uv_top_left": [
+          0.49000000953674316,
+          0.26992279291152954
+        ],
+        "in_front": false,
+        "projected_in_frame": false
+      },
+      {
+        "end_y_m": 1050,
+        "uv_top_left": [
+          0.49000000953674316,
+          0.36167651414871216
+        ],
+        "in_front": true,
+        "projected_in_frame": true
+      }
+    ],
+    "REF_04_Top_Down_90deg": [
+      {
+        "end_y_m": -450,
+        "uv_top_left": [
+          2.7710154056549072,
+          0.5073925256729126
+        ],
+        "in_front": true,
+        "projected_in_frame": false
+      },
+      {
+        "end_y_m": 1050,
+        "uv_top_left": [
+          -5.562318325042725,
+          0.5073913931846619
+        ],
+        "in_front": true,
+        "projected_in_frame": false
+      }
+    ],
+    "REF_05_Opposite_Direction": [
+      {
+        "end_y_m": -450,
+        "uv_top_left": [
+          0.48850205540657043,
+          0.37716972827911377
+        ],
+        "in_front": true,
+        "projected_in_frame": true
+      },
+      {
+        "end_y_m": 1050,
+        "uv_top_left": [
+          0.48700690269470215,
+          0.3095385432243347
+        ],
+        "in_front": false,
+        "projected_in_frame": false
+      }
+    ]
+  },
+  "occlusion_tested": false,
+  "decision": "Main deck sufficient for potential travel; 1000m detail budget leaves only 111m at worst uninterrupted Jeep travel. Tracking margins need shot-dependent allocation or reduced travel after braking. End cuts project into validation views; lightweight background road continuation or camera restrictions required before final production. No animation, starts or collision timing finalised."
+}
