@@ -1,0 +1,125 @@
+[
+  {
+    "camera": "S02B2A_DETAIL_commercial_facade",
+    "path": "previews/stage_02b_2a/detail_commercial_facade.png",
+    "seconds": 6.744539792998694,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "S02B2A_DETAIL_commercial_shopfront",
+    "path": "previews/stage_02b_2a/detail_commercial_shopfront.png",
+    "seconds": 1.0444390360207763,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "isolated_asset": true
+  },
+  {
+    "camera": "S02B2A_DETAIL_glass_landmark",
+    "path": "previews/stage_02b_2a/detail_glass_landmark.png",
+    "seconds": 2.542524232994765,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "S02B2A_DETAIL_additional_pavilion",
+    "path": "previews/stage_02b_2a/detail_additional_pavilion.png",
+    "seconds": 0.9376832930138335,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT",
+    "isolated_asset": true
+  },
+  {
+    "camera": "S02B2A_DETAIL_additional_water_tank",
+    "path": "previews/stage_02b_2a/detail_additional_water_tank.png",
+    "seconds": 2.543287757987855,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "S02B2A_DETAIL_construction_full",
+    "path": "previews/stage_02b_2a/detail_construction_full.png",
+    "seconds": 5.021757433976745,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "S02B2A_DETAIL_construction_exposed",
+    "path": "previews/stage_02b_2a/detail_construction_exposed.png",
+    "seconds": 5.054430341988336,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "S02B2A_DETAIL_construction_crane",
+    "path": "previews/stage_02b_2a/detail_construction_crane.png",
+    "seconds": 4.809745895006927,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "S02B2A_DETAIL_apartment_facade",
+    "path": "previews/stage_02b_2a/detail_apartment_facade.png",
+    "seconds": 5.551817358005792,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "S02B2A_DETAIL_balcony_window",
+    "path": "previews/stage_02b_2a/detail_balcony_window.png",
+    "seconds": 5.0998800469969865,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "S02B2A_DETAIL_apartment_rooftop",
+    "path": "previews/stage_02b_2a/detail_apartment_rooftop.png",
+    "seconds": 5.909832133009331,
+    "resolution": [
+      1280,
+      720
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  }
+]

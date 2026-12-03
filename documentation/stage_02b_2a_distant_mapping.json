@@ -1,0 +1,162 @@
+{
+  "LM-S03": {
+    "picks": [
+      [
+        "REF_00_Oblique_Aerial",
+        [
+          0.384,
+          0.294
+        ]
+      ],
+      [
+        "REF_03_Centred_Axial",
+        [
+          0.49,
+          0.224
+        ]
+      ]
+    ],
+    "top_candidates": [
+      {
+        "object": "S02A_Forward_Distant_0178",
+        "origin": [
+          51.33067321777344,
+          1232.6849365234375,
+          20.559858322143555
+        ],
+        "per_view_top_residual_px": [
+          61.55502312864806,
+          61.94771557502208
+        ],
+        "mean_px": 61.751369351835066
+      },
+      {
+        "object": "S02A_Forward_Distant_Roof_0225",
+        "origin": [
+          -34.676300048828125,
+          2023.4683837890625,
+          44.23052215576172
+        ],
+        "per_view_top_residual_px": [
+          66.78175543978244,
+          59.08315550130837
+        ],
+        "mean_px": 62.932455470545406
+      },
+      {
+        "object": "S02A_Forward_Distant_0225",
+        "origin": [
+          -34.676300048828125,
+          2023.4683837890625,
+          21.715259552001953
+        ],
+        "per_view_top_residual_px": [
+          67.33712457744028,
+          59.65085913734339
+        ],
+        "mean_px": 63.49399185739183
+      },
+      {
+        "object": "S02A_Forward_Distant_0341",
+        "origin": [
+          54.284645080566406,
+          1042.614501953125,
+          18.475669860839844
+        ],
+        "per_view_top_residual_px": [
+          65.65480995899986,
+          65.78707897752155
+        ],
+        "mean_px": 65.72094446826071
+      },
+      {
+        "object": "S02A_Forward_Distant_Roof_0315",
+        "origin": [
+          -55.534584045410156,
+          1670.9442138671875,
+          44.4315071105957
+        ],
+        "per_view_top_residual_px": [
+          70.78607619618018,
+          60.80728045128529
+        ],
+        "mean_px": 65.79667832373273
+      }
+    ],
+    "decision": "UNRESOLVED \u2014 no candidate has verified identity, silhouette and cross-view parcel correspondence; all generic placeholders preserved. No duplicate tower introduced."
+  },
+  "LM-S04": {
+    "picks": [
+      [
+        "REF_05_Opposite_Direction",
+        [
+          0.225,
+          0.2
+        ]
+      ]
+    ],
+    "top_candidates": [
+      {
+        "object": "S02A_East_Towers_0017",
+        "origin": [
+          290.3631591796875,
+          -697.6275024414062,
+          36.979923248291016
+        ],
+        "per_view_top_residual_px": [
+          40.58677755476279
+        ],
+        "mean_px": 40.58677755476279
+      },
+      {
+        "object": "S02A_East_Towers_Roof_0025",
+        "origin": [
+          273.4405822753906,
+          -651.8665771484375,
+          66.8834457397461
+        ],
+        "per_view_top_residual_px": [
+          46.35510350011856
+        ],
+        "mean_px": 46.35510350011856
+      },
+      {
+        "object": "S02A_East_Towers_0025",
+        "origin": [
+          273.4405822753906,
+          -651.8665771484375,
+          33.041725158691406
+        ],
+        "per_view_top_residual_px": [
+          47.396906453478294
+        ],
+        "mean_px": 47.396906453478294
+      },
+      {
+        "object": "S02A_Reverse_Distant_Roof_0235",
+        "origin": [
+          356.40240478515625,
+          -960.8048095703125,
+          38.952781677246094
+        ],
+        "per_view_top_residual_px": [
+          63.97733642487638
+        ],
+        "mean_px": 63.97733642487638
+      },
+      {
+        "object": "S02A_Reverse_Distant_0235",
+        "origin": [
+          356.40240478515625,
+          -960.8048095703125,
+          19.076391220092773
+        ],
+        "per_view_top_residual_px": [
+          65.04696511916282
+        ],
+        "mean_px": 65.04696511916282
+      }
+    ],
+    "decision": "UNRESOLVED \u2014 no candidate has verified identity, silhouette and cross-view parcel correspondence; all generic placeholders preserved. No duplicate tower introduced."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "asset": "Plastered Wall 05",
+  "id": "plastered_wall_05",
+  "source": "https://polyhaven.com/a/plastered_wall_05",
+  "author": "Charlotte Baglioni",
+  "licence": "CC0",
+  "physical_tile_m": [
+    2,
+    2
+  ],
+  "resolution": [
+    1024,
+    1024
+  ],
+  "files": [
+    {
+      "path": "textures/polyhaven/plastered_wall_05/plastered_wall_05_Diffuse_1k.jpg",
+      "bytes": 557082,
+      "sha256": "b10e2fc12c6f6bb8a355fe7c5d6eab19222337414ce055df0701e75f5f603764",
+      "role": "Diffuse"
+    },
+    {
+      "path": "textures/polyhaven/plastered_wall_05/plastered_wall_05_Rough_1k.jpg",
+      "bytes": 149189,
+      "sha256": "5e9439a03d2895acc902596a6a899509bb2b42dfb16ab4ea10a2a6a22c1329cf",
+      "role": "Rough"
+    },
+    {
+      "path": "textures/polyhaven/plastered_wall_05/plastered_wall_05_Displacement_1k.jpg",
+      "bytes": 804172,
+      "sha256": "3a2818cf202a19a13d5ab18fed8e03b8ecdd2b2478789e78d2c72ad4873e22a9",
+      "role": "Bump height only; no actual displacement"
+    }
+  ],
+  "modifications": "Diffuse multiplied at 16% into shared tinted plaster; roughness remapped .62\u2013.88; height used only as 1.2mm bump at .22 strength; world-space 2m box projection. Imported normal map discarded."
+}

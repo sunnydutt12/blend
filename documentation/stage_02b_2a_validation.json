@@ -1,0 +1,550 @@
+{
+  "checks": {
+    "protected_geometry_unchanged": true,
+    "protected_materials_unchanged": true,
+    "seven_reference_cameras_unchanged": true,
+    "neutral_lighting_unchanged": true,
+    "landmark_anchors_unchanged": true,
+    "source_scene_unchanged": true,
+    "six_lanes": true,
+    "four_divider_rows": true,
+    "asphalt_dry": true,
+    "all_architectural_emission_off": true,
+    "only_original_sun_in_production": true,
+    "no_animation_physics": true,
+    "no_missing_dependencies": true,
+    "no_temporary_QA_scenes": true
+  },
+  "anchors": {
+    "LM_C01": true,
+    "LM_R01": true,
+    "LM_R02": true,
+    "LM_R03": true,
+    "LM_R04": true,
+    "LM_R05": true,
+    "LM_R06": true,
+    "LM_R07": true,
+    "LM_R08": true,
+    "LM_R09": true,
+    "LM_R10": true,
+    "LM_R11": true,
+    "LM_C02": true,
+    "LM_C03": true,
+    "LM_C04": true,
+    "LM_S01": true,
+    "LM_S02": true
+  },
+  "missing_dependencies": [],
+  "objects": 5108,
+  "unique_meshes": 276,
+  "evaluated_visible_triangles": 1704793,
+  "unique_materials": 32,
+  "texture_images": 5,
+  "texture_gpu_estimate_bytes": 195734186.66666666,
+  "texture_cpu_float_buffer_upper_bytes": 184549376,
+  "device": {
+    "renderer": "Metal API",
+    "vendor": "AMD Radeon Pro 5500M",
+    "backend": "METAL"
+  },
+  "engine": "BLENDER_EEVEE_NEXT",
+  "blender": "4.5.17 LTS",
+  "distant_mapping": {
+    "LM-S03": {
+      "picks": [
+        [
+          "REF_00_Oblique_Aerial",
+          [
+            0.384,
+            0.294
+          ]
+        ],
+        [
+          "REF_03_Centred_Axial",
+          [
+            0.49,
+            0.224
+          ]
+        ]
+      ],
+      "top_candidates": [
+        {
+          "object": "S02A_Forward_Distant_0178",
+          "origin": [
+            51.33067321777344,
+            1232.6849365234375,
+            20.559858322143555
+          ],
+          "per_view_top_residual_px": [
+            61.55502312864806,
+            61.94771557502208
+          ],
+          "mean_px": 61.751369351835066
+        },
+        {
+          "object": "S02A_Forward_Distant_Roof_0225",
+          "origin": [
+            -34.676300048828125,
+            2023.4683837890625,
+            44.23052215576172
+          ],
+          "per_view_top_residual_px": [
+            66.78175543978244,
+            59.08315550130837
+          ],
+          "mean_px": 62.932455470545406
+        },
+        {
+          "object": "S02A_Forward_Distant_0225",
+          "origin": [
+            -34.676300048828125,
+            2023.4683837890625,
+            21.715259552001953
+          ],
+          "per_view_top_residual_px": [
+            67.33712457744028,
+            59.65085913734339
+          ],
+          "mean_px": 63.49399185739183
+        },
+        {
+          "object": "S02A_Forward_Distant_0341",
+          "origin": [
+            54.284645080566406,
+            1042.614501953125,
+            18.475669860839844
+          ],
+          "per_view_top_residual_px": [
+            65.65480995899986,
+            65.78707897752155
+          ],
+          "mean_px": 65.72094446826071
+        },
+        {
+          "object": "S02A_Forward_Distant_Roof_0315",
+          "origin": [
+            -55.534584045410156,
+            1670.9442138671875,
+            44.4315071105957
+          ],
+          "per_view_top_residual_px": [
+            70.78607619618018,
+            60.80728045128529
+          ],
+          "mean_px": 65.79667832373273
+        }
+      ],
+      "decision": "UNRESOLVED \u2014 no candidate has verified identity, silhouette and cross-view parcel correspondence; all generic placeholders preserved. No duplicate tower introduced."
+    },
+    "LM-S04": {
+      "picks": [
+        [
+          "REF_05_Opposite_Direction",
+          [
+            0.225,
+            0.2
+          ]
+        ]
+      ],
+      "top_candidates": [
+        {
+          "object": "S02A_East_Towers_0017",
+          "origin": [
+            290.3631591796875,
+            -697.6275024414062,
+            36.979923248291016
+          ],
+          "per_view_top_residual_px": [
+            40.58677755476279
+          ],
+          "mean_px": 40.58677755476279
+        },
+        {
+          "object": "S02A_East_Towers_Roof_0025",
+          "origin": [
+            273.4405822753906,
+            -651.8665771484375,
+            66.8834457397461
+          ],
+          "per_view_top_residual_px": [
+            46.35510350011856
+          ],
+          "mean_px": 46.35510350011856
+        },
+        {
+          "object": "S02A_East_Towers_0025",
+          "origin": [
+            273.4405822753906,
+            -651.8665771484375,
+            33.041725158691406
+          ],
+          "per_view_top_residual_px": [
+            47.396906453478294
+          ],
+          "mean_px": 47.396906453478294
+        },
+        {
+          "object": "S02A_Reverse_Distant_Roof_0235",
+          "origin": [
+            356.40240478515625,
+            -960.8048095703125,
+            38.952781677246094
+          ],
+          "per_view_top_residual_px": [
+            63.97733642487638
+          ],
+          "mean_px": 63.97733642487638
+        },
+        {
+          "object": "S02A_Reverse_Distant_0235",
+          "origin": [
+            356.40240478515625,
+            -960.8048095703125,
+            19.076391220092773
+          ],
+          "per_view_top_residual_px": [
+            65.04696511916282
+          ],
+          "mean_px": 65.04696511916282
+        }
+      ],
+      "decision": "UNRESOLVED \u2014 no candidate has verified identity, silhouette and cross-view parcel correspondence; all generic placeholders preserved. No duplicate tower introduced."
+    }
+  },
+  "process_peak_rss_bytes": 4027625472,
+  "gpu_memory_bytes": null,
+  "gpu_memory_note": "Metal VRAM consumption is not exposed by the Blender Python API in this instance; no inferred measurement substituted.",
+  "reference_renders": [
+    {
+      "camera": "REF_00_Oblique_Aerial",
+      "path": "previews/stage_02b_2a/ref_00.png",
+      "seconds": 7.164663219999056,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_01_Lower_Axial",
+      "path": "previews/stage_02b_2a/ref_01.png",
+      "seconds": 6.969298082985915,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_02_Higher_Wide",
+      "path": "previews/stage_02b_2a/ref_02.png",
+      "seconds": 6.860219454974867,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_03_Centred_Axial",
+      "path": "previews/stage_02b_2a/ref_03.png",
+      "seconds": 6.734897057001945,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_04_Top_Down_90deg",
+      "path": "previews/stage_02b_2a/ref_04.png",
+      "seconds": 6.403937967988895,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_05_Opposite_Direction",
+      "path": "previews/stage_02b_2a/ref_05.png",
+      "seconds": 6.945123682002304,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_04P_Top_Down_Perspective",
+      "path": "previews/stage_02b_2a/ref_04p.png",
+      "seconds": 6.585739675007062,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    }
+  ],
+  "detail_renders": [
+    {
+      "camera": "S02B2A_DETAIL_commercial_facade",
+      "path": "previews/stage_02b_2a/detail_commercial_facade.png",
+      "seconds": 6.744539792998694,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_DETAIL_commercial_shopfront",
+      "path": "previews/stage_02b_2a/detail_commercial_shopfront.png",
+      "seconds": 1.0444390360207763,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT",
+      "isolated_asset": true
+    },
+    {
+      "camera": "S02B2A_DETAIL_glass_landmark",
+      "path": "previews/stage_02b_2a/detail_glass_landmark.png",
+      "seconds": 2.542524232994765,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_DETAIL_additional_pavilion",
+      "path": "previews/stage_02b_2a/detail_additional_pavilion.png",
+      "seconds": 0.9376832930138335,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT",
+      "isolated_asset": true
+    },
+    {
+      "camera": "S02B2A_DETAIL_additional_water_tank",
+      "path": "previews/stage_02b_2a/detail_additional_water_tank.png",
+      "seconds": 2.543287757987855,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_DETAIL_construction_full",
+      "path": "previews/stage_02b_2a/detail_construction_full.png",
+      "seconds": 5.021757433976745,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_DETAIL_construction_exposed",
+      "path": "previews/stage_02b_2a/detail_construction_exposed.png",
+      "seconds": 5.054430341988336,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_DETAIL_construction_crane",
+      "path": "previews/stage_02b_2a/detail_construction_crane.png",
+      "seconds": 4.809745895006927,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_DETAIL_apartment_facade",
+      "path": "previews/stage_02b_2a/detail_apartment_facade.png",
+      "seconds": 5.551817358005792,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_DETAIL_balcony_window",
+      "path": "previews/stage_02b_2a/detail_balcony_window.png",
+      "seconds": 5.0998800469969865,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_DETAIL_apartment_rooftop",
+      "path": "previews/stage_02b_2a/detail_apartment_rooftop.png",
+      "seconds": 5.909832133009331,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    }
+  ],
+  "daylight": {
+    "renders": [
+      {
+        "camera": "S02B2A_DETAIL_construction_exposed",
+        "path": "previews/stage_02b_2a/daylight_construction_exposed.png",
+        "seconds": 6.3618009819765575,
+        "resolution": [
+          1280,
+          720
+        ],
+        "samples": 64,
+        "engine": "BLENDER_EEVEE_NEXT"
+      },
+      {
+        "camera": "S02B2A_DETAIL_apartment_facade",
+        "path": "previews/stage_02b_2a/daylight_apartment_facade.png",
+        "seconds": 7.871805475995643,
+        "resolution": [
+          1280,
+          720
+        ],
+        "samples": 64,
+        "engine": "BLENDER_EEVEE_NEXT"
+      },
+      {
+        "camera": "S02B2A_DETAIL_glass_landmark",
+        "path": "previews/stage_02b_2a/daylight_glass_landmark.png",
+        "seconds": 8.821775969001465,
+        "resolution": [
+          1280,
+          720
+        ],
+        "samples": 64,
+        "engine": "BLENDER_EEVEE_NEXT"
+      }
+    ],
+    "temporary": true,
+    "raytracing": true,
+    "sun_energy": 3,
+    "world_strength": 0.18,
+    "samples": 64
+  },
+  "scene": "scenes/work/s02b2a_landmark_architecture_v006.blend",
+  "blend_bytes": 1097694,
+  "architecture_objects": 192,
+  "stage": "02B-2A",
+  "status": "REVIEW_CHECKPOINT",
+  "final_checks": {
+    "checks": {
+      "protected_geometry_unchanged": true,
+      "protected_materials_unchanged": true,
+      "seven_reference_cameras_unchanged": true,
+      "neutral_lighting_unchanged": true,
+      "landmark_anchors_unchanged": true,
+      "source_scene_unchanged": true,
+      "six_lanes": true,
+      "four_divider_rows": true,
+      "asphalt_dry": true,
+      "all_architectural_emission_off": true,
+      "only_original_sun_in_production": true,
+      "no_animation_physics": true,
+      "no_missing_dependencies": true,
+      "no_temporary_QA_scenes": true
+    },
+    "anchors": {
+      "LM_C01": true,
+      "LM_R01": true,
+      "LM_R02": true,
+      "LM_R03": true,
+      "LM_R04": true,
+      "LM_R05": true,
+      "LM_R06": true,
+      "LM_R07": true,
+      "LM_R08": true,
+      "LM_R09": true,
+      "LM_R10": true,
+      "LM_R11": true,
+      "LM_C02": true,
+      "LM_C03": true,
+      "LM_C04": true,
+      "LM_S01": true,
+      "LM_S02": true
+    },
+    "missing_dependencies": []
+  },
+  "portability": {
+    "status": "PASS",
+    "copied_root": "/tmp/blender-stage02b2a-portability",
+    "scene": "/tmp/blender-stage02b2a-portability/scenes/work/s02b2a_landmark_architecture_v006.blend",
+    "files": [
+      "assets/environment/stage_02b_2a/architecture_modules.blend",
+      "assets/environment/stage_02b_2a/landmark_assets.blend",
+      "references/0.png",
+      "references/1.png",
+      "references/2.png",
+      "references/3.png",
+      "references/4.png",
+      "references/5.png",
+      "scenes/work/s02b2a_landmark_architecture_v006.blend",
+      "textures/polyhaven/asphalt_03/asphalt_03_Diffuse_2k.png",
+      "textures/polyhaven/asphalt_03/asphalt_03_Rough_2k.png",
+      "textures/polyhaven/plastered_wall_05/plastered_wall_05_Diffuse_1k.jpg",
+      "textures/polyhaven/plastered_wall_05/plastered_wall_05_Displacement_1k.jpg",
+      "textures/polyhaven/plastered_wall_05/plastered_wall_05_Rough_1k.jpg"
+    ],
+    "scene_file_images_before_append": 11,
+    "used_file_images_including_appended_libraries": 17,
+    "missing_files": [],
+    "all_paths_relative_or_packed": true,
+    "standalone_module_append_passed": true,
+    "landmark_library_append_passed": true,
+    "module_dependency_missing": [],
+    "library_object_names": [
+      "S02B2A_Module_Structural_Column",
+      "S02B2A_Module_Roof_Service_Room",
+      "S02B2A_Module_Railing",
+      "S02B2A_Module_Parapet",
+      "S02B2A_Module_Floor_Slab",
+      "S02B2A_Module_Facade_Panel",
+      "S02B2A_Module_Curtain_Wall",
+      "S02B2A_Module_Construction_Floor",
+      "S02B2A_Module_Construction_Crane",
+      "S02B2A_Module_Commercial_Shopfront",
+      "S02B2A_Module_Balcony_Window",
+      "S02B2A_Module_Apartment_Window",
+      "S02B2A_Module_Apartment_Facade",
+      "S02B2A_Module_AC_Condenser"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "stage": "02B-2A",
+  "status": "REVIEW_CHECKPOINT_AWAITING_APPROVAL",
+  "source_scene": "scenes/work/s02b1r_infrastructure_v005.blend",
+  "first_save_after_approval": "scenes/work/s02b2a_landmark_architecture_v001.blend",
+  "seed": 4582,
+  "immutable": [
+    "all existing infrastructure",
+    "vegetation",
+    "ground and secondary city",
+    "seven production reference cameras",
+    "neutral lighting",
+    "landmark base anchors; dimensions may be refined with evidence"
+  ],
+  "additive_budget": {
+    "visible_triangles_target": [
+      520000,
+      850000
+    ],
+    "objects_target": [
+      600,
+      1200
+    ],
+    "unique_meshes_target": [
+      80,
+      140
+    ],
+    "used_materials_target": [
+      14,
+      20
+    ],
+    "new_texture_maps_default": 0,
+    "new_texture_maps_optional_max": 4,
+    "optional_max_resolution": [
+      2048,
+      2048
+    ]
+  },
+  "combined_budget": {
+    "visible_triangles_target": [
+      1457509,
+      1787509
+    ],
+    "triangles_review_trigger": 2000000,
+    "objects_review_trigger": 6500,
+    "unique_meshes_review_trigger": 320,
+    "used_materials_review_trigger": 40
+  },
+  "benchmark": {
+    "preview_resolution": [
+      960,
+      540
+    ],
+    "samples": 32,
+    "camera_count": 7,
+    "warm_cycles_per_scene": 3,
+    "exclude_first_cycle_from_warm_statistics": true,
+    "raytracing": false,
+    "detail_resolution": [
+      1280,
+      720
+    ],
+    "historical_reference_mean_seconds": 5.847,
+    "planning_warm_mean_seconds_range": [
+      7,
+      10
+    ],
+    "planning_range_is_not_measurement": true
+  },
+  "implementation_enabled": true,
+  "construction": {
+    "center_xy_m": [
+      -90.90353998079264,
+      459.38689125687387
+    ],
+    "width_m": 49.927,
+    "depth_m": 32.385,
+    "height_m": 142.429,
+    "cladding_height_m": 70.001,
+    "floor_pitch_m": 4.024,
+    "slab_thickness_m": 0.35,
+    "column_width_m": 0.75,
+    "crane_mast_offset_xy_m": [
+      2,
+      0
+    ],
+    "crane_height_above_roof_m": 26.493380383888244,
+    "crane_jib_height_above_roof_m": 22.493380383888244,
+    "crane_jib_x_offsets_m": [
+      -56.68760140121546,
+      18.47668999824525
+    ],
+    "crane_mast_width_m": 1.1,
+    "crane_jib_depth_m": 1.1
+  },
+  "final_scene": "scenes/work/s02b2a_landmark_architecture_v006.blend",
+  "actual_counts": {
+    "objects": 5108,
+    "unique_meshes": 276,
+    "evaluated_visible_triangles": 1704793,
+    "unique_materials": 32,
+    "texture_images": 5
+  },
+  "detail_tiers": {
+    "near": [
+      "LM-R01",
+      "LM-R02",
+      "LM-R03",
+      "LM-R10",
+      "LM-R11"
+    ],
+    "far": [
+      "LM-R04",
+      "LM-R05",
+      "LM-R06",
+      "LM-R07",
+      "LM-R08",
+      "LM-R09"
+    ],
+    "policy": "One shared production representation per landmark; no per-camera swaps."
+  }
+}

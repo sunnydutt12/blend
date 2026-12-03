@@ -1,0 +1,79 @@
+[
+  {
+    "camera": "REF_00_Oblique_Aerial",
+    "path": "previews/stage_02b_2a/ref_00.png",
+    "seconds": 7.164663219999056,
+    "resolution": [
+      960,
+      540
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "REF_01_Lower_Axial",
+    "path": "previews/stage_02b_2a/ref_01.png",
+    "seconds": 6.969298082985915,
+    "resolution": [
+      960,
+      540
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "REF_02_Higher_Wide",
+    "path": "previews/stage_02b_2a/ref_02.png",
+    "seconds": 6.860219454974867,
+    "resolution": [
+      960,
+      540
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "REF_03_Centred_Axial",
+    "path": "previews/stage_02b_2a/ref_03.png",
+    "seconds": 6.734897057001945,
+    "resolution": [
+      960,
+      540
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "REF_04_Top_Down_90deg",
+    "path": "previews/stage_02b_2a/ref_04.png",
+    "seconds": 6.403937967988895,
+    "resolution": [
+      960,
+      540
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "REF_05_Opposite_Direction",
+    "path": "previews/stage_02b_2a/ref_05.png",
+    "seconds": 6.945123682002304,
+    "resolution": [
+      960,
+      540
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  },
+  {
+    "camera": "REF_04P_Top_Down_Perspective",
+    "path": "previews/stage_02b_2a/ref_04p.png",
+    "seconds": 6.585739675007062,
+    "resolution": [
+      960,
+      540
+    ],
+    "samples": 32,
+    "engine": "BLENDER_EEVEE_NEXT"
+  }
+]

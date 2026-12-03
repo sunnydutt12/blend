@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-12-04T04:01:30+0800",
+  "process_peak_rss_bytes": 4027625472,
+  "process_measurement": "macOS getrusage ru_maxrss bytes; peak for the Blender process over the session, not isolated incremental scene RAM.",
+  "system_vm_stat": "Mach Virtual Memory Statistics: (page size of 4096 bytes)\nPages free:                                  1277821.\nPages active:                                6867770.\nPages inactive:                              6478024.\nPages speculative:                            388513.\nPages throttled:                                   0.\nPages wired down:                            1543698.\nPages purgeable:                              635391.\n\"Translation faults\":                     4747126579.\nPages copy-on-write:                        81463704.\nPages zero filled:                        2112132621.\nPages reactivated:                          38635483.\nPages purged:                                2299161.\nFile-backed pages:                           3809028.\nAnonymous pages:                             9925279.\nPages stored in compressor:                  1239627.\nPages occupied by compressor:                 220221.\nDecompressions:                             18649143.\nCompressions:                               22711026.\nPageins:                                   129622231.\nPageouts:                                     231968.\nSwapins:                                     1748615.\nSwapouts:                                    2660423.\n",
+  "system_measurement": "System-wide VM page counters at package time, not Blender-only allocation.",
+  "gpu_memory_bytes": null,
+  "gpu_note": "Metal VRAM consumption is not exposed by the Blender Python API in this instance; no inferred measurement substituted.",
+  "used_material_texture_gpu_estimate_bytes": 195734186.66666666,
+  "cpu_image_float_buffer_upper_bytes": 184549376,
+  "texture_estimate_note": "Image-size estimate only; excludes meshes, render targets, shadow/reflection buffers, reference-image GPU use, drivers and caches."
+}

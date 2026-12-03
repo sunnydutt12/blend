@@ -1,0 +1,1220 @@
+{
+  "protocol": "First cycle per checkpoint is cold/cache transition; 3 warm cycles per scene, 960x540 32 samples ray tracing off. Wall seconds include PNG write. No cache flush. GPU memory unavailable through Blender API.",
+  "runs": [
+    {
+      "label": "baseline",
+      "cycle": 0,
+      "timestamp": "2026-12-03T16:36:28+0800",
+      "cold": true,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_00.png",
+          "seconds": 1.9419845439842902,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_01.png",
+          "seconds": 1.7212832299992442,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_baseline_02.png",
+          "seconds": 1.68328111799201,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_03.png",
+          "seconds": 1.7351929540163837,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_baseline_04.png",
+          "seconds": 1.8313672709919047,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_baseline_05.png",
+          "seconds": 1.8412127879855689,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_baseline_04p.png",
+          "seconds": 1.9850241510139313,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 3193380864
+    },
+    {
+      "label": "baseline",
+      "cycle": 1,
+      "timestamp": "2026-12-03T16:36:54+0800",
+      "cold": false,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_00.png",
+          "seconds": 2.028845116001321,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_01.png",
+          "seconds": 2.239247808989603,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_baseline_02.png",
+          "seconds": 2.2151562400104012,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_03.png",
+          "seconds": 2.4019358349905815,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_baseline_04.png",
+          "seconds": 2.5745804439939093,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_baseline_05.png",
+          "seconds": 2.6608309829898644,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_baseline_04p.png",
+          "seconds": 3.193055773997912,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 3193380864
+    },
+    {
+      "label": "baseline",
+      "cycle": 2,
+      "timestamp": "2026-12-03T16:37:23+0800",
+      "cold": false,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_00.png",
+          "seconds": 3.3865373349981382,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_01.png",
+          "seconds": 3.6126410290016793,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_baseline_02.png",
+          "seconds": 4.096426742995391,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_03.png",
+          "seconds": 4.012749276997056,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_baseline_04.png",
+          "seconds": 4.154157843004214,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_baseline_05.png",
+          "seconds": 4.497851519990945,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_baseline_04p.png",
+          "seconds": 4.72662594699068,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 3193380864
+    },
+    {
+      "label": "baseline",
+      "cycle": 3,
+      "timestamp": "2026-12-03T16:38:29+0800",
+      "cold": false,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_00.png",
+          "seconds": 5.525790755986236,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_01.png",
+          "seconds": 5.958868034998886,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_baseline_02.png",
+          "seconds": 6.226138495985651,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_03.png",
+          "seconds": 6.271885530004511,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_baseline_04.png",
+          "seconds": 6.201273098995443,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_baseline_05.png",
+          "seconds": 6.382825506996596,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_baseline_04p.png",
+          "seconds": 6.45647523397929,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 3193380864
+    },
+    {
+      "label": "refined",
+      "cycle": 0,
+      "timestamp": "2026-12-03T17:30:27+0800",
+      "cold": true,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_refined_00.png",
+          "seconds": 2.606327985995449,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_01.png",
+          "seconds": 2.6215829949942417,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_refined_02.png",
+          "seconds": 2.787247648986522,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_03.png",
+          "seconds": 3.0783266950165853,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_refined_04.png",
+          "seconds": 3.1680616950034164,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_refined_05.png",
+          "seconds": 3.5272508290072437,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_refined_04p.png",
+          "seconds": 4.041401416005101,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 4027625472
+    },
+    {
+      "label": "refined",
+      "cycle": 1,
+      "timestamp": "2026-12-03T17:31:27+0800",
+      "cold": false,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_refined_00.png",
+          "seconds": 4.411011213000165,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_01.png",
+          "seconds": 4.501390317018377,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_refined_02.png",
+          "seconds": 4.665545617986936,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_03.png",
+          "seconds": 4.411400032986421,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_refined_04.png",
+          "seconds": 4.347740851982962,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_refined_05.png",
+          "seconds": 4.7176799710141495,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_refined_04p.png",
+          "seconds": 4.634597886004485,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 4027625472
+    },
+    {
+      "label": "refined",
+      "cycle": 2,
+      "timestamp": "2026-12-03T17:32:09+0800",
+      "cold": false,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_refined_00.png",
+          "seconds": 4.9846139019937254,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_01.png",
+          "seconds": 5.573967692005681,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_refined_02.png",
+          "seconds": 5.489674987009494,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_03.png",
+          "seconds": 5.874904794996837,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_refined_04.png",
+          "seconds": 5.851648242998635,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_refined_05.png",
+          "seconds": 6.449671323003713,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_refined_04p.png",
+          "seconds": 7.392859282990685,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 4027625472
+    },
+    {
+      "label": "refined",
+      "cycle": 3,
+      "timestamp": "2026-12-03T17:33:08+0800",
+      "cold": false,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_refined_00.png",
+          "seconds": 6.6938225670019165,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_01.png",
+          "seconds": 6.999073379993206,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_refined_02.png",
+          "seconds": 6.977263419015799,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_03.png",
+          "seconds": 6.870942138019018,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_refined_04.png",
+          "seconds": 6.603747728979215,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_refined_05.png",
+          "seconds": 6.577078239002731,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_refined_04p.png",
+          "seconds": 6.783838069997728,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 4027625472
+    },
+    {
+      "label": "baseline_recheck",
+      "cycle": 0,
+      "timestamp": "2026-12-03T17:36:30+0800",
+      "cold": true,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_00.png",
+          "seconds": 4.854357185016852,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_01.png",
+          "seconds": 3.9110061209939886,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_02.png",
+          "seconds": 3.8024357329995837,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_03.png",
+          "seconds": 3.717007541010389,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_04.png",
+          "seconds": 3.660712146986043,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_05.png",
+          "seconds": 3.7278782140056137,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_04p.png",
+          "seconds": 3.8536506859818473,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 4027625472
+    },
+    {
+      "label": "baseline_recheck",
+      "cycle": 1,
+      "timestamp": "2026-12-03T17:36:56+0800",
+      "cold": false,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_00.png",
+          "seconds": 3.7130339720170014,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_01.png",
+          "seconds": 3.82613912600209,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_02.png",
+          "seconds": 3.8498764100077096,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_03.png",
+          "seconds": 3.766408261988545,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_04.png",
+          "seconds": 3.677983845002018,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_05.png",
+          "seconds": 3.8698462559841573,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_baseline_recheck_04p.png",
+          "seconds": 3.8979686649981886,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 4027625472
+    },
+    {
+      "label": "refined_recheck",
+      "cycle": 0,
+      "timestamp": "2026-12-03T17:38:13+0800",
+      "cold": true,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_00.png",
+          "seconds": 5.539042508986313,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_01.png",
+          "seconds": 5.505616509006359,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_02.png",
+          "seconds": 5.077624952973565,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_03.png",
+          "seconds": 5.17015515602543,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_04.png",
+          "seconds": 5.471553962997859,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_05.png",
+          "seconds": 6.959864629985532,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_04p.png",
+          "seconds": 6.755286347994115,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 4027625472
+    },
+    {
+      "label": "refined_recheck",
+      "cycle": 1,
+      "timestamp": "2026-12-03T17:39:15+0800",
+      "cold": false,
+      "renders": [
+        {
+          "camera": "REF_00_Oblique_Aerial",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_00.png",
+          "seconds": 7.475748274009675,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_01_Lower_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_01.png",
+          "seconds": 8.04419892502483,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_02_Higher_Wide",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_02.png",
+          "seconds": 8.393771327013383,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_03_Centred_Axial",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_03.png",
+          "seconds": 8.997877454006812,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04_Top_Down_90deg",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_04.png",
+          "seconds": 9.333387288002996,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_05_Opposite_Direction",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_05.png",
+          "seconds": 10.396977892989526,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        },
+        {
+          "camera": "REF_04P_Top_Down_Perspective",
+          "path": "previews/stage_02b_2a/benchmark_refined_recheck_04p.png",
+          "seconds": 9.618895977007924,
+          "resolution": [
+            960,
+            540
+          ],
+          "samples": 32,
+          "engine": "BLENDER_EEVEE_NEXT"
+        }
+      ],
+      "process_peak_rss_bytes": 4027625472
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "warm_cycles": 3,
+      "warm_samples": 21,
+      "warm_mean_seconds": 4.2297094548523,
+      "warm_median_seconds": 4.096426742995391,
+      "warm_min_seconds": 2.028845116001321,
+      "warm_max_seconds": 6.45647523397929,
+      "per_camera": {
+        "REF_02_Higher_Wide": {
+          "median": 4.096426742995391,
+          "min": 2.2151562400104012,
+          "max": 6.226138495985651
+        },
+        "REF_00_Oblique_Aerial": {
+          "median": 3.3865373349981382,
+          "min": 2.028845116001321,
+          "max": 5.525790755986236
+        },
+        "REF_04_Top_Down_90deg": {
+          "median": 4.154157843004214,
+          "min": 2.5745804439939093,
+          "max": 6.201273098995443
+        },
+        "REF_03_Centred_Axial": {
+          "median": 4.012749276997056,
+          "min": 2.4019358349905815,
+          "max": 6.271885530004511
+        },
+        "REF_01_Lower_Axial": {
+          "median": 3.6126410290016793,
+          "min": 2.239247808989603,
+          "max": 5.958868034998886
+        },
+        "REF_05_Opposite_Direction": {
+          "median": 4.497851519990945,
+          "min": 2.6608309829898644,
+          "max": 6.382825506996596
+        },
+        "REF_04P_Top_Down_Perspective": {
+          "median": 4.72662594699068,
+          "min": 3.193055773997912,
+          "max": 6.45647523397929
+        }
+      }
+    },
+    "baseline_recheck": {
+      "warm_cycles": 1,
+      "warm_samples": 7,
+      "warm_mean_seconds": 3.8001795051428156,
+      "warm_median_seconds": 3.82613912600209,
+      "warm_min_seconds": 3.677983845002018,
+      "warm_max_seconds": 3.8979686649981886,
+      "per_camera": {
+        "REF_02_Higher_Wide": {
+          "median": 3.8498764100077096,
+          "min": 3.8498764100077096,
+          "max": 3.8498764100077096
+        },
+        "REF_00_Oblique_Aerial": {
+          "median": 3.7130339720170014,
+          "min": 3.7130339720170014,
+          "max": 3.7130339720170014
+        },
+        "REF_04_Top_Down_90deg": {
+          "median": 3.677983845002018,
+          "min": 3.677983845002018,
+          "max": 3.677983845002018
+        },
+        "REF_03_Centred_Axial": {
+          "median": 3.766408261988545,
+          "min": 3.766408261988545,
+          "max": 3.766408261988545
+        },
+        "REF_01_Lower_Axial": {
+          "median": 3.82613912600209,
+          "min": 3.82613912600209,
+          "max": 3.82613912600209
+        },
+        "REF_05_Opposite_Direction": {
+          "median": 3.8698462559841573,
+          "min": 3.8698462559841573,
+          "max": 3.8698462559841573
+        },
+        "REF_04P_Top_Down_Perspective": {
+          "median": 3.8979686649981886,
+          "min": 3.8979686649981886,
+          "max": 3.8979686649981886
+        }
+      }
+    },
+    "refined": {
+      "warm_cycles": 3,
+      "warm_samples": 21,
+      "warm_mean_seconds": 5.752974840809613,
+      "warm_median_seconds": 5.851648242998635,
+      "warm_min_seconds": 4.347740851982962,
+      "warm_max_seconds": 7.392859282990685,
+      "per_camera": {
+        "REF_02_Higher_Wide": {
+          "median": 5.489674987009494,
+          "min": 4.665545617986936,
+          "max": 6.977263419015799
+        },
+        "REF_00_Oblique_Aerial": {
+          "median": 4.9846139019937254,
+          "min": 4.411011213000165,
+          "max": 6.6938225670019165
+        },
+        "REF_04_Top_Down_90deg": {
+          "median": 5.851648242998635,
+          "min": 4.347740851982962,
+          "max": 6.603747728979215
+        },
+        "REF_03_Centred_Axial": {
+          "median": 5.874904794996837,
+          "min": 4.411400032986421,
+          "max": 6.870942138019018
+        },
+        "REF_01_Lower_Axial": {
+          "median": 5.573967692005681,
+          "min": 4.501390317018377,
+          "max": 6.999073379993206
+        },
+        "REF_05_Opposite_Direction": {
+          "median": 6.449671323003713,
+          "min": 4.7176799710141495,
+          "max": 6.577078239002731
+        },
+        "REF_04P_Top_Down_Perspective": {
+          "median": 6.783838069997728,
+          "min": 4.634597886004485,
+          "max": 7.392859282990685
+        }
+      }
+    },
+    "refined_recheck": {
+      "warm_cycles": 1,
+      "warm_samples": 7,
+      "warm_mean_seconds": 8.894408162579307,
+      "warm_median_seconds": 8.997877454006812,
+      "warm_min_seconds": 7.475748274009675,
+      "warm_max_seconds": 10.396977892989526,
+      "per_camera": {
+        "REF_02_Higher_Wide": {
+          "median": 8.393771327013383,
+          "min": 8.393771327013383,
+          "max": 8.393771327013383
+        },
+        "REF_00_Oblique_Aerial": {
+          "median": 7.475748274009675,
+          "min": 7.475748274009675,
+          "max": 7.475748274009675
+        },
+        "REF_04_Top_Down_90deg": {
+          "median": 9.333387288002996,
+          "min": 9.333387288002996,
+          "max": 9.333387288002996
+        },
+        "REF_03_Centred_Axial": {
+          "median": 8.997877454006812,
+          "min": 8.997877454006812,
+          "max": 8.997877454006812
+        },
+        "REF_01_Lower_Axial": {
+          "median": 8.04419892502483,
+          "min": 8.04419892502483,
+          "max": 8.04419892502483
+        },
+        "REF_05_Opposite_Direction": {
+          "median": 10.396977892989526,
+          "min": 10.396977892989526,
+          "max": 10.396977892989526
+        },
+        "REF_04P_Top_Down_Perspective": {
+          "median": 9.618895977007924,
+          "min": 9.618895977007924,
+          "max": 9.618895977007924
+        }
+      }
+    }
+  },
+  "interpretation": "Settings match, but times drift substantially within identical checkpoints. First/cache-transition cycles are separated; true machine-cold caches were not forced. Recheck pair is sequential, not a controlled thermal/OS experiment. Do not infer the entire difference as architecture-only cost."
+}

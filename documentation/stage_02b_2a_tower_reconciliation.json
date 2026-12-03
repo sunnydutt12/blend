@@ -1,0 +1,137 @@
+{
+  "method": "Bounded least-squares tower dimensions only, fixed production cameras and world anchor. Width limits manually inspected, not survey.",
+  "width_picks": [
+    [
+      0.214,
+      0.289
+    ],
+    [
+      0.406,
+      0.466
+    ],
+    [
+      0.405,
+      0.456
+    ],
+    [
+      0.332,
+      0.403
+    ]
+  ],
+  "uncertainty_preview_px": 6,
+  "original": {
+    "center_xy_m": [
+      -90.90353998079264,
+      459.38689125687387
+    ],
+    "width_m": 28,
+    "depth_m": 30,
+    "height_m": 145.0,
+    "cladding_height_m": 71.99122366480664,
+    "floor_pitch_m": 4,
+    "slab_thickness_m": 0.35,
+    "column_width_m": 0.75,
+    "crane_mast_offset_xy_m": [
+      2,
+      0
+    ],
+    "crane_height_above_roof_m": 26.493380383888244,
+    "crane_jib_height_above_roof_m": 22.493380383888244,
+    "crane_jib_x_offsets_m": [
+      -56.68760140121546,
+      18.47668999824525
+    ],
+    "crane_mast_width_m": 1.1,
+    "crane_jib_depth_m": 1.1
+  },
+  "revised": {
+    "center_xy_m": [
+      -90.90353998079264,
+      459.38689125687387
+    ],
+    "width_m": 49.927,
+    "depth_m": 32.385,
+    "height_m": 142.429,
+    "cladding_height_m": 70.001,
+    "floor_pitch_m": 4.024,
+    "slab_thickness_m": 0.35,
+    "column_width_m": 0.75,
+    "crane_mast_offset_xy_m": [
+      2,
+      0
+    ],
+    "crane_height_above_roof_m": 26.493380383888244,
+    "crane_jib_height_above_roof_m": 22.493380383888244,
+    "crane_jib_x_offsets_m": [
+      -56.68760140121546,
+      18.47668999824525
+    ],
+    "crane_mast_width_m": 1.1,
+    "crane_jib_depth_m": 1.1
+  },
+  "original_pixel_rms": 11.179669307551146,
+  "revised_pixel_rms": 6.246762938881824,
+  "per_view": [
+    {
+      "reference": "0.png",
+      "original_residuals_px": [
+        14.031888542175297,
+        -13.194661560058574,
+        -2.417262639999391,
+        -6.838256435394282
+      ],
+      "revised_residuals_px": [
+        -2.379711570739742,
+        1.991161880493184,
+        1.4643015003204334,
+        -4.022709445953364
+      ]
+    },
+    {
+      "reference": "1.png",
+      "original_residuals_px": [
+        5.036304702758763,
+        -19.28510604858401,
+        -6.070791549682619,
+        7.070206317901607
+      ],
+      "revised_residuals_px": [
+        -6.946832427978542,
+        -8.102712020874048,
+        -3.4551549625396754,
+        9.088042888641354
+      ]
+    },
+    {
+      "reference": "2.png",
+      "original_residuals_px": [
+        16.966267776489232,
+        -3.3701989746093908,
+        -1.0463934230804455,
+        6.254797439575192
+      ],
+      "revised_residuals_px": [
+        6.7555915832519275,
+        6.2559988403320155,
+        1.2299973678588856,
+        8.010861139297482
+      ]
+    },
+    {
+      "reference": "3.png",
+      "original_residuals_px": [
+        24.09314849853514,
+        -6.0082081604004145,
+        -2.9215435981750475,
+        -11.291434164047242
+      ],
+      "revised_residuals_px": [
+        10.516478805541976,
+        6.889884109497046,
+        0.18120360374450833,
+        -8.910308475494386
+      ]
+    }
+  ],
+  "limitations": "Four scalar constraints per view: left/right lower-body limits and top/cladding transition Y. Occlusion and uncertain facade centre associations limit accuracy. Fixed anchor leaves horizontal residual. Depth restrained toward a provisional 32m prior; unconstrained fit ran to 60m and was rejected. Width/depth not independently well-constrained. No camera adjustment, no calibrated location claim."
+}

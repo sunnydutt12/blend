@@ -1,0 +1,42 @@
+{
+  "renders": [
+    {
+      "camera": "S02B2A_DETAIL_construction_exposed",
+      "path": "previews/stage_02b_2a/daylight_construction_exposed.png",
+      "seconds": 6.3618009819765575,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 64,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_DETAIL_apartment_facade",
+      "path": "previews/stage_02b_2a/daylight_apartment_facade.png",
+      "seconds": 7.871805475995643,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 64,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_DETAIL_glass_landmark",
+      "path": "previews/stage_02b_2a/daylight_glass_landmark.png",
+      "seconds": 8.821775969001465,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 64,
+      "engine": "BLENDER_EEVEE_NEXT"
+    }
+  ],
+  "temporary": true,
+  "raytracing": true,
+  "sun_energy": 3,
+  "world_strength": 0.18,
+  "samples": 64
+}

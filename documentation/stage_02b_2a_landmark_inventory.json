@@ -1,0 +1,4042 @@
+{
+  "stage": "02B-2A",
+  "status": "STAGE_02B_2A_REVIEW_CHECKPOINT",
+  "source_scene": "/Users/sunnydutt/Documents/E/Projects/Blender-Studio/scenes/work/s02b1r_infrastructure_v005.blend",
+  "source_git": "24cbf53e2cb4c59eb01f0c4fd780e424d7db4fe3",
+  "evidence": "Six originals individually inspected via Blender MCP look at 1400px; seven existing reference-camera renders individually inspected at 960px; live viewport and object bounds inspected. No new render or architecture generated. Implementation adds project-authored modules and Poly Haven plaster finish; see stage report and reconciliation records.",
+  "physical_measurements": "No surveyed dimensions. Numeric anchors, sizes and bounds describe the existing model only.",
+  "landmarks": [
+    {
+      "id": "LM-C01",
+      "title": "Unfinished construction tower",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "reference_identity_status": "Strong shared identity across forward views",
+      "existing_objects": [
+        {
+          "name": "S02A_Construction_Clad_Base",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -90.9035415649414,
+            459.38690185546875,
+            35.99561309814453
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -104.9035415649414,
+            444.38690185546875,
+            0.0
+          ],
+          "bounds_max": [
+            -76.9035415649414,
+            474.38690185546875,
+            71.99122619628906
+          ]
+        },
+        {
+          "name": "S02A_Construction_Open_Floors",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -90.9035415649414,
+            459.38690185546875,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -105.2785415649414,
+            444.01190185546875,
+            71.81622314453125
+          ],
+          "bounds_max": [
+            -76.5285415649414,
+            474.76190185546875,
+            145.0
+          ]
+        },
+        {
+          "name": "S02A_Construction_Crane",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -90.9035415649414,
+            459.38690185546875,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -147.60232543945312,
+            458.7868957519531,
+            139.98541259765625
+          ],
+          "bounds_max": [
+            -72.39470672607422,
+            459.9869079589844,
+            171.52719116210938
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        -90.90353998079264,
+        459.38689125687387,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        28,
+        30,
+        145.0
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          -147.60232543945312,
+          444.01190185546875,
+          0.0
+        ],
+        "max": [
+          -72.39470672607422,
+          474.76190185546875,
+          171.52719116210938
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "model_upper_slab_levels": 19,
+        "physical_total_range": [
+          30,
+          40
+        ],
+        "exposed_levels_visual_range": [
+          16,
+          20
+        ]
+      },
+      "roof_shape": "Flat unfinished upper platform; yellow perimeter construction enclosure and crane above",
+      "facade_composition": "Dark grey lower enclosure with fine vertical grid; pale exposed upper slabs and columns; patchy green safety mesh; yellow upper screens",
+      "window_balcony_arrangement": "Open upper rectangular structural bays, not finished apartment windows",
+      "construction_materials": [
+        "exposed concrete",
+        "dark enclosure/cladding of unresolved material",
+        "green safety mesh",
+        "yellow painted construction steel"
+      ],
+      "colour_palette": [
+        "grey-brown",
+        "charcoal",
+        "concrete beige",
+        "green",
+        "yellow"
+      ],
+      "visible_rooftop_equipment": "Mast, long horizontal jib, short counter-jib, lifting line; small second horizontal construction element is ambiguous",
+      "relative_position_to_bridge": "negative X / left forward / right reverse",
+      "confidence": {
+        "cross_view_identity": "high",
+        "structural_layout": "medium",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "True footprint, height, lower cladding material and grid pitch",
+        "Exact hidden column grid, total floor count, screen text and crane model",
+        "Whether small secondary horizontal yellow element is another crane or platform"
+      ],
+      "calibration_note": "Photo silhouette appears broader relative to height than the current narrow placeholder. Do not enlarge, relocate or rescale automatically; measure outline separately and report conflicts with the fixed envelope.",
+      "implemented_objects": [
+        "S02B2A_LM_C01_Anchor",
+        "S02B2A_LM_C01_Lower_Enclosure",
+        "S02B2A_LM_C01_Construction_Floor_Module",
+        "S02B2A_LM_C01_Screens_Upper_Platform",
+        "S02B2A_LM_C01_Crane"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          -147.60975646972656,
+          442.43438720703125,
+          -0.05000000074505806
+        ],
+        "max": [
+          -65.18003845214844,
+          476.33941650390625,
+          168.95907592773438
+        ]
+      },
+      "revised_dimensions": {
+        "center_xy_m": [
+          -90.90353998079264,
+          459.38689125687387
+        ],
+        "width_m": 49.927,
+        "depth_m": 32.385,
+        "height_m": 142.429,
+        "cladding_height_m": 70.001,
+        "floor_pitch_m": 4.024,
+        "slab_thickness_m": 0.35,
+        "column_width_m": 0.75,
+        "crane_mast_offset_xy_m": [
+          2,
+          0
+        ],
+        "crane_height_above_roof_m": 26.493380383888244,
+        "crane_jib_height_above_roof_m": 22.493380383888244,
+        "crane_jib_x_offsets_m": [
+          -56.68760140121546,
+          18.47668999824525
+        ],
+        "crane_mast_width_m": 1.1,
+        "crane_jib_depth_m": 1.1
+      }
+    },
+    {
+      "id": "LM-R01",
+      "title": "East_Apartment_00",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png"
+      ],
+      "reference_identity_status": "provisional correspondence; not a verified property identity",
+      "existing_objects": [
+        {
+          "name": "S02A_East_Apartment_00",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            46.96564483642578,
+            -105.32304382324219,
+            13.802281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            34.96564483642578,
+            -122.32304382324219,
+            0.0
+          ],
+          "bounds_max": [
+            58.96564483642578,
+            -88.32304382324219,
+            27.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_00_Wing",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            60.96564483642578,
+            -96.32304382324219,
+            11.802281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            51.96564483642578,
+            -107.32304382324219,
+            0.0
+          ],
+          "bounds_max": [
+            69.96564483642578,
+            -85.32304382324219,
+            23.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_00_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            46.96564483642578,
+            -105.32304382324219,
+            28.20456314086914
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            38.08564376831055,
+            -118.58304595947266,
+            27.604562759399414
+          ],
+          "bounds_max": [
+            55.845645904541016,
+            -92.06304168701172,
+            28.804563522338867
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        46.965644236200404,
+        -105.32304601804289,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        24,
+        34,
+        27.604562820824157
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          34.96564483642578,
+          -122.32304382324219,
+          0.0
+        ],
+        "max": [
+          69.96564483642578,
+          -85.32304382324219,
+          28.804563522338867
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          7,
+          11
+        ],
+        "status": "estimated from retained height; exact photo count not resolved"
+      },
+      "roof_shape": "Flat terraced roof with parapet; existing stepped wing retained",
+      "facade_composition": "Off-white and beige plaster planes, vertical service strips and alternating window/balcony stacks. Distinct facade assignments per landmark, derived from visible features.",
+      "window_balcony_arrangement": "Rectangular dark windows; shallow projecting/recessed balconies; railings only where resolved. Nearest forward blocks show approximately 8\u201310 occupied rows, not an exact count.",
+      "construction_materials": [
+        "painted plaster",
+        "concrete",
+        "dark glazing",
+        "metal railing/frame"
+      ],
+      "colour_palette": [
+        "off-white",
+        "warm beige",
+        "muted grey"
+      ],
+      "visible_rooftop_equipment": "Top-down image shows parapets, small roof rooms, cylindrical tanks and sparse services; individual building assignment remains uncertain",
+      "relative_position_to_bridge": "positive X / transmission corridor side / right forward / left reverse",
+      "confidence": {
+        "group_character": "high",
+        "individual_cross_view_mapping": "low to medium",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact parcel-to-image assignment, hidden elevations and interior layouts",
+        "Precise AC positions, tank counts and window bay spacing",
+        "Roof equipment from image 4 cannot be copied onto every apartment"
+      ],
+      "wing": [
+        14,
+        9,
+        18,
+        22,
+        23.604562820824157
+      ],
+      "detail_tier": "near",
+      "mapping_note": "Reference 4 spans more roof blocks than the current top-down crop. Mapping is provisional; do not duplicate/move masses to compensate.",
+      "implemented_objects": [
+        "S02B2A_LM_R01_Anchor",
+        "S02B2A_LM_R01_Shell_0",
+        "S02B2A_LM_R01_Facade_0_0",
+        "S02B2A_LM_R01_Facade_0_1",
+        "S02B2A_LM_R01_Facade_0_2",
+        "S02B2A_LM_R01_Facade_0_3",
+        "S02B2A_LM_R01_Roof_0",
+        "S02B2A_LM_R01_Shell_1",
+        "S02B2A_LM_R01_Facade_1_1",
+        "S02B2A_LM_R01_Facade_1_3",
+        "S02B2A_LM_R01_Roof_1"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          33.5256462097168,
+          -123.76304626464844,
+          0.0
+        ],
+        "max": [
+          70.47064971923828,
+          -84.81803894042969,
+          29.939563751220703
+        ]
+      },
+      "envelope_note": "Original main/wing shells and anchors retained; dimensional balconies project ~1.4m; parapets/roof services replace generic roof mass. Roof equipment count and position remain inferred, not surveyed."
+    },
+    {
+      "id": "LM-R02",
+      "title": "East_Apartment_01",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png"
+      ],
+      "reference_identity_status": "provisional correspondence; not a verified property identity",
+      "existing_objects": [
+        {
+          "name": "S02A_East_Apartment_01",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            50.96564483642578,
+            -49.32304763793945,
+            15.302281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            37.96564483642578,
+            -63.32304763793945,
+            0.0
+          ],
+          "bounds_max": [
+            63.96564483642578,
+            -35.32304763793945,
+            30.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_01_Wing",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            60.96564483642578,
+            -39.32304763793945,
+            12.802281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            52.96564483642578,
+            -49.32304763793945,
+            0.0
+          ],
+          "bounds_max": [
+            68.96564483642578,
+            -29.323047637939453,
+            25.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_01_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            50.96564483642578,
+            -49.32304763793945,
+            31.20456314086914
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            41.345645904541016,
+            -60.24304962158203,
+            30.604562759399414
+          ],
+          "bounds_max": [
+            60.58564376831055,
+            -38.403045654296875,
+            31.804563522338867
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        50.965644236200404,
+        -49.32304601804289,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        26,
+        28,
+        30.604562820824157
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          37.96564483642578,
+          -63.32304763793945,
+          0.0
+        ],
+        "max": [
+          68.96564483642578,
+          -29.323047637939453,
+          31.804563522338867
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          8,
+          12
+        ],
+        "status": "estimated from retained height; exact photo count not resolved"
+      },
+      "roof_shape": "Flat terraced roof with parapet; existing stepped wing retained",
+      "facade_composition": "Off-white and beige plaster planes, vertical service strips and alternating window/balcony stacks. Distinct facade assignments per landmark, derived from visible features.",
+      "window_balcony_arrangement": "Rectangular dark windows; shallow projecting/recessed balconies; railings only where resolved. Nearest forward blocks show approximately 8\u201310 occupied rows, not an exact count.",
+      "construction_materials": [
+        "painted plaster",
+        "concrete",
+        "dark glazing",
+        "metal railing/frame"
+      ],
+      "colour_palette": [
+        "off-white",
+        "warm beige",
+        "muted grey"
+      ],
+      "visible_rooftop_equipment": "Top-down image shows parapets, small roof rooms, cylindrical tanks and sparse services; individual building assignment remains uncertain",
+      "relative_position_to_bridge": "positive X / transmission corridor side / right forward / left reverse",
+      "confidence": {
+        "group_character": "high",
+        "individual_cross_view_mapping": "low to medium",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact parcel-to-image assignment, hidden elevations and interior layouts",
+        "Precise AC positions, tank counts and window bay spacing",
+        "Roof equipment from image 4 cannot be copied onto every apartment"
+      ],
+      "wing": [
+        10,
+        10,
+        16,
+        20,
+        25.604562820824157
+      ],
+      "detail_tier": "near",
+      "mapping_note": "Reference 4 spans more roof blocks than the current top-down crop. Mapping is provisional; do not duplicate/move masses to compensate.",
+      "implemented_objects": [
+        "S02B2A_LM_R02_Anchor",
+        "S02B2A_LM_R02_Shell_0",
+        "S02B2A_LM_R02_Facade_0_0",
+        "S02B2A_LM_R02_Facade_0_1",
+        "S02B2A_LM_R02_Facade_0_2",
+        "S02B2A_LM_R02_Facade_0_3",
+        "S02B2A_LM_R02_Roof_0",
+        "S02B2A_LM_R02_Shell_1",
+        "S02B2A_LM_R02_Facade_1_1",
+        "S02B2A_LM_R02_Facade_1_3",
+        "S02B2A_LM_R02_Roof_1"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          36.5256462097168,
+          -64.76304626464844,
+          0.0
+        ],
+        "max": [
+          69.47064971923828,
+          -28.81804656982422,
+          32.9395637512207
+        ]
+      },
+      "envelope_note": "Original main/wing shells and anchors retained; dimensional balconies project ~1.4m; parapets/roof services replace generic roof mass. Roof equipment count and position remain inferred, not surveyed."
+    },
+    {
+      "id": "LM-R03",
+      "title": "East_Apartment_02",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png"
+      ],
+      "reference_identity_status": "provisional correspondence; not a verified property identity",
+      "existing_objects": [
+        {
+          "name": "S02A_East_Apartment_02",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            43.96564483642578,
+            4.6769537925720215,
+            13.302281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            31.96564483642578,
+            -10.32304573059082,
+            0.0
+          ],
+          "bounds_max": [
+            55.96564483642578,
+            19.67695426940918,
+            26.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_02_Wing",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            57.96564483642578,
+            -3.3230459690093994,
+            10.302281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            49.46564483642578,
+            -12.32304573059082,
+            0.0
+          ],
+          "bounds_max": [
+            66.46564483642578,
+            5.67695426940918,
+            20.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_02_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            43.96564483642578,
+            4.6769537925720215,
+            27.20456314086914
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            35.08564376831055,
+            -7.023046016693115,
+            26.604562759399414
+          ],
+          "bounds_max": [
+            52.845645904541016,
+            16.376953125,
+            27.804563522338867
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        43.965644236200404,
+        4.676953981957112,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        24,
+        30,
+        26.604562820824157
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          31.96564483642578,
+          -12.32304573059082,
+          0.0
+        ],
+        "max": [
+          66.46564483642578,
+          19.67695426940918,
+          27.804563522338867
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          7,
+          11
+        ],
+        "status": "estimated from retained height; exact photo count not resolved"
+      },
+      "roof_shape": "Flat terraced roof with parapet; existing stepped wing retained",
+      "facade_composition": "Off-white and beige plaster planes, vertical service strips and alternating window/balcony stacks. Distinct facade assignments per landmark, derived from visible features.",
+      "window_balcony_arrangement": "Rectangular dark windows; shallow projecting/recessed balconies; railings only where resolved. Nearest forward blocks show approximately 8\u201310 occupied rows, not an exact count.",
+      "construction_materials": [
+        "painted plaster",
+        "concrete",
+        "dark glazing",
+        "metal railing/frame"
+      ],
+      "colour_palette": [
+        "off-white",
+        "warm beige",
+        "muted grey"
+      ],
+      "visible_rooftop_equipment": "Top-down image shows parapets, small roof rooms, cylindrical tanks and sparse services; individual building assignment remains uncertain",
+      "relative_position_to_bridge": "positive X / transmission corridor side / right forward / left reverse",
+      "confidence": {
+        "group_character": "high",
+        "individual_cross_view_mapping": "low to medium",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact parcel-to-image assignment, hidden elevations and interior layouts",
+        "Precise AC positions, tank counts and window bay spacing",
+        "Roof equipment from image 4 cannot be copied onto every apartment"
+      ],
+      "wing": [
+        14,
+        -8,
+        17,
+        18,
+        20.604562820824157
+      ],
+      "detail_tier": "near",
+      "mapping_note": "Reference 4 spans more roof blocks than the current top-down crop. Mapping is provisional; do not duplicate/move masses to compensate.",
+      "implemented_objects": [
+        "S02B2A_LM_R03_Anchor",
+        "S02B2A_LM_R03_Shell_0",
+        "S02B2A_LM_R03_Facade_0_0",
+        "S02B2A_LM_R03_Facade_0_1",
+        "S02B2A_LM_R03_Facade_0_2",
+        "S02B2A_LM_R03_Facade_0_3",
+        "S02B2A_LM_R03_Roof_0",
+        "S02B2A_LM_R03_Shell_1",
+        "S02B2A_LM_R03_Facade_1_0",
+        "S02B2A_LM_R03_Facade_1_3",
+        "S02B2A_LM_R03_Roof_1"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          30.525644302368164,
+          -12.828046798706055,
+          0.0
+        ],
+        "max": [
+          66.97064971923828,
+          20.18195343017578,
+          28.939563751220703
+        ]
+      },
+      "envelope_note": "Original main/wing shells and anchors retained; dimensional balconies project ~1.4m; parapets/roof services replace generic roof mass. Roof equipment count and position remain inferred, not surveyed."
+    },
+    {
+      "id": "LM-R04",
+      "title": "East_Apartment_03",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "reference_identity_status": "provisional correspondence; not a verified property identity",
+      "existing_objects": [
+        {
+          "name": "S02A_East_Apartment_03",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            59.96564483642578,
+            72.67695617675781,
+            17.302282333374023
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            45.96564483642578,
+            54.67695617675781,
+            0.0
+          ],
+          "bounds_max": [
+            73.96564483642578,
+            90.67695617675781,
+            34.60456466674805
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_03_Wing",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            70.96564483642578,
+            83.67695617675781,
+            14.302281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            61.96564483642578,
+            73.17695617675781,
+            0.0
+          ],
+          "bounds_max": [
+            79.96564483642578,
+            94.17695617675781,
+            28.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_03_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            59.96564483642578,
+            72.67695617675781,
+            35.20456314086914
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            49.60564422607422,
+            58.63695526123047,
+            34.60456466674805
+          ],
+          "bounds_max": [
+            70.32564544677734,
+            86.71695709228516,
+            35.804561614990234
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        59.965644236200404,
+        72.67695398195711,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        28,
+        36,
+        34.60456282082416
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          45.96564483642578,
+          54.67695617675781,
+          0.0
+        ],
+        "max": [
+          79.96564483642578,
+          94.17695617675781,
+          35.804561614990234
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          9,
+          13
+        ],
+        "status": "estimated from retained height; exact photo count not resolved"
+      },
+      "roof_shape": "Flat terraced roof with parapet; existing stepped wing retained",
+      "facade_composition": "Off-white and beige plaster planes, vertical service strips and alternating window/balcony stacks. Distinct facade assignments per landmark, derived from visible features.",
+      "window_balcony_arrangement": "Rectangular dark windows; shallow projecting/recessed balconies; railings only where resolved. Nearest forward blocks show approximately 8\u201310 occupied rows, not an exact count.",
+      "construction_materials": [
+        "painted plaster",
+        "concrete",
+        "dark glazing",
+        "metal railing/frame"
+      ],
+      "colour_palette": [
+        "off-white",
+        "warm beige",
+        "muted grey"
+      ],
+      "visible_rooftop_equipment": "Top-down image shows parapets, small roof rooms, cylindrical tanks and sparse services; individual building assignment remains uncertain",
+      "relative_position_to_bridge": "positive X / transmission corridor side / right forward / left reverse",
+      "confidence": {
+        "group_character": "high",
+        "individual_cross_view_mapping": "low",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact parcel-to-image assignment, hidden elevations and interior layouts",
+        "Precise AC positions, tank counts and window bay spacing",
+        "Roof equipment from image 4 cannot be copied onto every apartment"
+      ],
+      "wing": [
+        11,
+        11,
+        18,
+        21,
+        28.604562820824157
+      ],
+      "detail_tier": "far",
+      "mapping_note": "Reference 4 spans more roof blocks than the current top-down crop. Mapping is provisional; do not duplicate/move masses to compensate.",
+      "implemented_objects": [
+        "S02B2A_LM_R04_Anchor",
+        "S02B2A_LM_R04_Shell_0",
+        "S02B2A_LM_R04_Facade_0_0",
+        "S02B2A_LM_R04_Facade_0_1",
+        "S02B2A_LM_R04_Facade_0_2",
+        "S02B2A_LM_R04_Facade_0_3",
+        "S02B2A_LM_R04_Roof_0",
+        "S02B2A_LM_R04_Shell_1",
+        "S02B2A_LM_R04_Facade_1_1",
+        "S02B2A_LM_R04_Facade_1_3",
+        "S02B2A_LM_R04_Roof_1"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          45.59814453125,
+          54.309452056884766,
+          0.0
+        ],
+        "max": [
+          80.33314514160156,
+          94.5444564819336,
+          36.9395637512207
+        ]
+      },
+      "envelope_note": "Original main/wing shells and anchors retained; dimensional balconies project ~1.4m; parapets/roof services replace generic roof mass. Roof equipment count and position remain inferred, not surveyed."
+    },
+    {
+      "id": "LM-R05",
+      "title": "East_Apartment_04",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "reference_identity_status": "provisional correspondence; not a verified property identity",
+      "existing_objects": [
+        {
+          "name": "S02A_East_Apartment_04",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            51.96564483642578,
+            142.6769561767578,
+            14.302281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            39.46564483642578,
+            125.67695617675781,
+            0.0
+          ],
+          "bounds_max": [
+            64.46564483642578,
+            159.6769561767578,
+            28.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_04_Wing",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            63.96564483642578,
+            135.6769561767578,
+            11.302281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            54.96564483642578,
+            126.17695617675781,
+            0.0
+          ],
+          "bounds_max": [
+            72.96564483642578,
+            145.1769561767578,
+            22.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_04_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            51.96564483642578,
+            142.6769561767578,
+            29.20456314086914
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            42.71564483642578,
+            129.41696166992188,
+            28.604562759399414
+          ],
+          "bounds_max": [
+            61.21564483642578,
+            155.93695068359375,
+            29.804563522338867
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        51.965644236200404,
+        142.67695398195713,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        25,
+        34,
+        28.604562820824157
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          39.46564483642578,
+          125.67695617675781,
+          0.0
+        ],
+        "max": [
+          72.96564483642578,
+          159.6769561767578,
+          29.804563522338867
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          8,
+          11
+        ],
+        "status": "estimated from retained height; exact photo count not resolved"
+      },
+      "roof_shape": "Flat terraced roof with parapet; existing stepped wing retained",
+      "facade_composition": "Off-white and beige plaster planes, vertical service strips and alternating window/balcony stacks. Distinct facade assignments per landmark, derived from visible features.",
+      "window_balcony_arrangement": "Rectangular dark windows; shallow projecting/recessed balconies; railings only where resolved. Nearest forward blocks show approximately 8\u201310 occupied rows, not an exact count.",
+      "construction_materials": [
+        "painted plaster",
+        "concrete",
+        "dark glazing",
+        "metal railing/frame"
+      ],
+      "colour_palette": [
+        "off-white",
+        "warm beige",
+        "muted grey"
+      ],
+      "visible_rooftop_equipment": "Top-down image shows parapets, small roof rooms, cylindrical tanks and sparse services; individual building assignment remains uncertain",
+      "relative_position_to_bridge": "positive X / transmission corridor side / right forward / left reverse",
+      "confidence": {
+        "group_character": "high",
+        "individual_cross_view_mapping": "low",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact parcel-to-image assignment, hidden elevations and interior layouts",
+        "Precise AC positions, tank counts and window bay spacing",
+        "Roof equipment from image 4 cannot be copied onto every apartment"
+      ],
+      "wing": [
+        12,
+        -7,
+        18,
+        19,
+        22.604562820824157
+      ],
+      "detail_tier": "far",
+      "mapping_note": "Reference 4 spans more roof blocks than the current top-down crop. Mapping is provisional; do not duplicate/move masses to compensate.",
+      "implemented_objects": [
+        "S02B2A_LM_R05_Anchor",
+        "S02B2A_LM_R05_Shell_0",
+        "S02B2A_LM_R05_Facade_0_0",
+        "S02B2A_LM_R05_Facade_0_1",
+        "S02B2A_LM_R05_Facade_0_2",
+        "S02B2A_LM_R05_Facade_0_3",
+        "S02B2A_LM_R05_Roof_0",
+        "S02B2A_LM_R05_Shell_1",
+        "S02B2A_LM_R05_Facade_1_0",
+        "S02B2A_LM_R05_Facade_1_3",
+        "S02B2A_LM_R05_Roof_1"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          39.09814453125,
+          125.30945587158203,
+          0.0
+        ],
+        "max": [
+          73.33314514160156,
+          160.04444885253906,
+          30.939563751220703
+        ]
+      },
+      "envelope_note": "Original main/wing shells and anchors retained; dimensional balconies project ~1.4m; parapets/roof services replace generic roof mass. Roof equipment count and position remain inferred, not surveyed."
+    },
+    {
+      "id": "LM-R06",
+      "title": "East_Apartment_05",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "reference_identity_status": "provisional correspondence; not a verified property identity",
+      "existing_objects": [
+        {
+          "name": "S02A_East_Apartment_05",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            67.96564483642578,
+            214.6769561767578,
+            16.302282333374023
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            51.96564483642578,
+            196.6769561767578,
+            0.0
+          ],
+          "bounds_max": [
+            83.96564483642578,
+            232.6769561767578,
+            32.60456466674805
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_05_Wing",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            80.96564483642578,
+            224.6769561767578,
+            12.802281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            70.96564483642578,
+            214.1769561767578,
+            0.0
+          ],
+          "bounds_max": [
+            90.96564483642578,
+            235.1769561767578,
+            25.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_05_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            67.96564483642578,
+            214.6769561767578,
+            33.20456314086914
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            56.12564468383789,
+            200.636962890625,
+            32.60456466674805
+          ],
+          "bounds_max": [
+            79.80564880371094,
+            228.71694946289062,
+            33.804561614990234
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        67.9656442362004,
+        214.67695398195713,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        32,
+        36,
+        32.60456282082416
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          51.96564483642578,
+          196.6769561767578,
+          0.0
+        ],
+        "max": [
+          90.96564483642578,
+          235.1769561767578,
+          33.804561614990234
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          9,
+          13
+        ],
+        "status": "estimated from retained height; exact photo count not resolved"
+      },
+      "roof_shape": "Flat terraced roof with parapet; existing stepped wing retained",
+      "facade_composition": "Off-white and beige plaster planes, vertical service strips and alternating window/balcony stacks. Distinct facade assignments per landmark, derived from visible features.",
+      "window_balcony_arrangement": "Rectangular dark windows; shallow projecting/recessed balconies; railings only where resolved. Nearest forward blocks show approximately 8\u201310 occupied rows, not an exact count.",
+      "construction_materials": [
+        "painted plaster",
+        "concrete",
+        "dark glazing",
+        "metal railing/frame"
+      ],
+      "colour_palette": [
+        "off-white",
+        "warm beige",
+        "muted grey"
+      ],
+      "visible_rooftop_equipment": "Top-down image shows parapets, small roof rooms, cylindrical tanks and sparse services; individual building assignment remains uncertain",
+      "relative_position_to_bridge": "positive X / transmission corridor side / right forward / left reverse",
+      "confidence": {
+        "group_character": "high",
+        "individual_cross_view_mapping": "low",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact parcel-to-image assignment, hidden elevations and interior layouts",
+        "Precise AC positions, tank counts and window bay spacing",
+        "Roof equipment from image 4 cannot be copied onto every apartment"
+      ],
+      "wing": [
+        13,
+        10,
+        20,
+        21,
+        25.604562820824157
+      ],
+      "detail_tier": "far",
+      "mapping_note": "Reference 4 spans more roof blocks than the current top-down crop. Mapping is provisional; do not duplicate/move masses to compensate.",
+      "implemented_objects": [
+        "S02B2A_LM_R06_Anchor",
+        "S02B2A_LM_R06_Shell_0",
+        "S02B2A_LM_R06_Facade_0_0",
+        "S02B2A_LM_R06_Facade_0_1",
+        "S02B2A_LM_R06_Facade_0_2",
+        "S02B2A_LM_R06_Facade_0_3",
+        "S02B2A_LM_R06_Roof_0",
+        "S02B2A_LM_R06_Shell_1",
+        "S02B2A_LM_R06_Facade_1_1",
+        "S02B2A_LM_R06_Facade_1_3",
+        "S02B2A_LM_R06_Roof_1"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          51.598140716552734,
+          196.30946350097656,
+          0.0
+        ],
+        "max": [
+          91.33314514160156,
+          235.54444885253906,
+          34.9395637512207
+        ]
+      },
+      "envelope_note": "Original main/wing shells and anchors retained; dimensional balconies project ~1.4m; parapets/roof services replace generic roof mass. Roof equipment count and position remain inferred, not surveyed."
+    },
+    {
+      "id": "LM-R07",
+      "title": "East_Apartment_06",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "reference_identity_status": "provisional correspondence; not a verified property identity",
+      "existing_objects": [
+        {
+          "name": "S02A_East_Apartment_06",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            52.96564483642578,
+            299.67694091796875,
+            12.802281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            40.46564483642578,
+            283.67694091796875,
+            0.0
+          ],
+          "bounds_max": [
+            65.46564483642578,
+            315.67694091796875,
+            25.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_06_Wing",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            65.96564483642578,
+            308.67694091796875,
+            10.302281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            57.96564483642578,
+            299.67694091796875,
+            0.0
+          ],
+          "bounds_max": [
+            73.96564483642578,
+            317.67694091796875,
+            20.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_06_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            52.96564483642578,
+            299.67694091796875,
+            26.20456314086914
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            43.71564483642578,
+            287.1969299316406,
+            25.604562759399414
+          ],
+          "bounds_max": [
+            62.21564483642578,
+            312.1569519042969,
+            26.804563522338867
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        52.965644236200404,
+        299.6769539819571,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        25,
+        32,
+        25.604562820824157
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          40.46564483642578,
+          283.67694091796875,
+          0.0
+        ],
+        "max": [
+          73.96564483642578,
+          317.67694091796875,
+          26.804563522338867
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          7,
+          10
+        ],
+        "status": "estimated from retained height; exact photo count not resolved"
+      },
+      "roof_shape": "Flat terraced roof with parapet; existing stepped wing retained",
+      "facade_composition": "Off-white and beige plaster planes, vertical service strips and alternating window/balcony stacks. Distinct facade assignments per landmark, derived from visible features.",
+      "window_balcony_arrangement": "Rectangular dark windows; shallow projecting/recessed balconies; railings only where resolved. Nearest forward blocks show approximately 8\u201310 occupied rows, not an exact count.",
+      "construction_materials": [
+        "painted plaster",
+        "concrete",
+        "dark glazing",
+        "metal railing/frame"
+      ],
+      "colour_palette": [
+        "off-white",
+        "warm beige",
+        "muted grey"
+      ],
+      "visible_rooftop_equipment": "Top-down image shows parapets, small roof rooms, cylindrical tanks and sparse services; individual building assignment remains uncertain",
+      "relative_position_to_bridge": "positive X / transmission corridor side / right forward / left reverse",
+      "confidence": {
+        "group_character": "high",
+        "individual_cross_view_mapping": "low",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact parcel-to-image assignment, hidden elevations and interior layouts",
+        "Precise AC positions, tank counts and window bay spacing",
+        "Roof equipment from image 4 cannot be copied onto every apartment"
+      ],
+      "wing": [
+        13,
+        9,
+        16,
+        18,
+        20.604562820824157
+      ],
+      "detail_tier": "far",
+      "mapping_note": "Reference 4 spans more roof blocks than the current top-down crop. Mapping is provisional; do not duplicate/move masses to compensate.",
+      "implemented_objects": [
+        "S02B2A_LM_R07_Anchor",
+        "S02B2A_LM_R07_Shell_0",
+        "S02B2A_LM_R07_Facade_0_0",
+        "S02B2A_LM_R07_Facade_0_1",
+        "S02B2A_LM_R07_Facade_0_2",
+        "S02B2A_LM_R07_Facade_0_3",
+        "S02B2A_LM_R07_Roof_0",
+        "S02B2A_LM_R07_Shell_1",
+        "S02B2A_LM_R07_Facade_1_1",
+        "S02B2A_LM_R07_Facade_1_3",
+        "S02B2A_LM_R07_Roof_1"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          40.09814453125,
+          283.3094482421875,
+          0.0
+        ],
+        "max": [
+          74.33314514160156,
+          318.04443359375,
+          27.939563751220703
+        ]
+      },
+      "envelope_note": "Original main/wing shells and anchors retained; dimensional balconies project ~1.4m; parapets/roof services replace generic roof mass. Roof equipment count and position remain inferred, not surveyed."
+    },
+    {
+      "id": "LM-R08",
+      "title": "East_Apartment_07",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "reference_identity_status": "provisional correspondence; not a verified property identity",
+      "existing_objects": [
+        {
+          "name": "S02A_East_Apartment_07",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            64.96564483642578,
+            384.67694091796875,
+            15.802281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            50.96564483642578,
+            364.67694091796875,
+            0.0
+          ],
+          "bounds_max": [
+            78.96564483642578,
+            404.67694091796875,
+            31.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_07_Wing",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            79.96564483642578,
+            375.67694091796875,
+            13.302281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            71.46564483642578,
+            364.67694091796875,
+            0.0
+          ],
+          "bounds_max": [
+            88.46564483642578,
+            386.67694091796875,
+            26.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_07_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            64.96564483642578,
+            384.67694091796875,
+            32.20456314086914
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            54.60564422607422,
+            369.0769348144531,
+            31.604562759399414
+          ],
+          "bounds_max": [
+            75.32564544677734,
+            400.2769470214844,
+            32.804561614990234
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        64.9656442362004,
+        384.6769539819571,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        28,
+        40,
+        31.604562820824157
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          50.96564483642578,
+          364.67694091796875,
+          0.0
+        ],
+        "max": [
+          88.46564483642578,
+          404.67694091796875,
+          32.804561614990234
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          9,
+          12
+        ],
+        "status": "estimated from retained height; exact photo count not resolved"
+      },
+      "roof_shape": "Flat terraced roof with parapet; existing stepped wing retained",
+      "facade_composition": "Off-white and beige plaster planes, vertical service strips and alternating window/balcony stacks. Distinct facade assignments per landmark, derived from visible features.",
+      "window_balcony_arrangement": "Rectangular dark windows; shallow projecting/recessed balconies; railings only where resolved. Nearest forward blocks show approximately 8\u201310 occupied rows, not an exact count.",
+      "construction_materials": [
+        "painted plaster",
+        "concrete",
+        "dark glazing",
+        "metal railing/frame"
+      ],
+      "colour_palette": [
+        "off-white",
+        "warm beige",
+        "muted grey"
+      ],
+      "visible_rooftop_equipment": "Top-down image shows parapets, small roof rooms, cylindrical tanks and sparse services; individual building assignment remains uncertain",
+      "relative_position_to_bridge": "positive X / transmission corridor side / right forward / left reverse",
+      "confidence": {
+        "group_character": "high",
+        "individual_cross_view_mapping": "low",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact parcel-to-image assignment, hidden elevations and interior layouts",
+        "Precise AC positions, tank counts and window bay spacing",
+        "Roof equipment from image 4 cannot be copied onto every apartment"
+      ],
+      "wing": [
+        15,
+        -9,
+        17,
+        22,
+        26.604562820824157
+      ],
+      "detail_tier": "far",
+      "mapping_note": "Reference 4 spans more roof blocks than the current top-down crop. Mapping is provisional; do not duplicate/move masses to compensate.",
+      "implemented_objects": [
+        "S02B2A_LM_R08_Anchor",
+        "S02B2A_LM_R08_Shell_0",
+        "S02B2A_LM_R08_Facade_0_0",
+        "S02B2A_LM_R08_Facade_0_1",
+        "S02B2A_LM_R08_Facade_0_2",
+        "S02B2A_LM_R08_Facade_0_3",
+        "S02B2A_LM_R08_Roof_0",
+        "S02B2A_LM_R08_Shell_1",
+        "S02B2A_LM_R08_Facade_1_0",
+        "S02B2A_LM_R08_Facade_1_3",
+        "S02B2A_LM_R08_Roof_1"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          50.59814453125,
+          364.3094482421875,
+          0.0
+        ],
+        "max": [
+          88.83314514160156,
+          405.04443359375,
+          33.9395637512207
+        ]
+      },
+      "envelope_note": "Original main/wing shells and anchors retained; dimensional balconies project ~1.4m; parapets/roof services replace generic roof mass. Roof equipment count and position remain inferred, not surveyed."
+    },
+    {
+      "id": "LM-R09",
+      "title": "East_Apartment_08",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "reference_identity_status": "provisional correspondence; not a verified property identity",
+      "existing_objects": [
+        {
+          "name": "S02A_East_Apartment_08",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            75.96564483642578,
+            489.67694091796875,
+            18.302282333374023
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            60.96564483642578,
+            471.67694091796875,
+            0.0
+          ],
+          "bounds_max": [
+            90.96564483642578,
+            507.67694091796875,
+            36.60456466674805
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_08_Wing",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            88.96564483642578,
+            498.67694091796875,
+            14.802281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            78.96564483642578,
+            488.67694091796875,
+            0.0
+          ],
+          "bounds_max": [
+            98.96564483642578,
+            508.67694091796875,
+            29.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_East_Apartment_08_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            75.96564483642578,
+            489.67694091796875,
+            37.20456314086914
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            64.86564636230469,
+            475.6369323730469,
+            36.60456466674805
+          ],
+          "bounds_max": [
+            87.06564331054688,
+            503.7169494628906,
+            37.804561614990234
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        75.9656442362004,
+        489.6769539819571,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        30,
+        36,
+        36.60456282082416
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          60.96564483642578,
+          471.67694091796875,
+          0.0
+        ],
+        "max": [
+          98.96564483642578,
+          508.67694091796875,
+          37.804561614990234
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          10,
+          14
+        ],
+        "status": "estimated from retained height; exact photo count not resolved"
+      },
+      "roof_shape": "Flat terraced roof with parapet; existing stepped wing retained",
+      "facade_composition": "Off-white and beige plaster planes, vertical service strips and alternating window/balcony stacks. Distinct facade assignments per landmark, derived from visible features.",
+      "window_balcony_arrangement": "Rectangular dark windows; shallow projecting/recessed balconies; railings only where resolved. Nearest forward blocks show approximately 8\u201310 occupied rows, not an exact count.",
+      "construction_materials": [
+        "painted plaster",
+        "concrete",
+        "dark glazing",
+        "metal railing/frame"
+      ],
+      "colour_palette": [
+        "off-white",
+        "warm beige",
+        "muted grey"
+      ],
+      "visible_rooftop_equipment": "Top-down image shows parapets, small roof rooms, cylindrical tanks and sparse services; individual building assignment remains uncertain",
+      "relative_position_to_bridge": "positive X / transmission corridor side / right forward / left reverse",
+      "confidence": {
+        "group_character": "high",
+        "individual_cross_view_mapping": "low",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact parcel-to-image assignment, hidden elevations and interior layouts",
+        "Precise AC positions, tank counts and window bay spacing",
+        "Roof equipment from image 4 cannot be copied onto every apartment"
+      ],
+      "wing": [
+        13,
+        9,
+        20,
+        20,
+        29.604562820824157
+      ],
+      "detail_tier": "far",
+      "mapping_note": "Reference 4 spans more roof blocks than the current top-down crop. Mapping is provisional; do not duplicate/move masses to compensate.",
+      "implemented_objects": [
+        "S02B2A_LM_R09_Anchor",
+        "S02B2A_LM_R09_Shell_0",
+        "S02B2A_LM_R09_Facade_0_0",
+        "S02B2A_LM_R09_Facade_0_1",
+        "S02B2A_LM_R09_Facade_0_2",
+        "S02B2A_LM_R09_Facade_0_3",
+        "S02B2A_LM_R09_Roof_0",
+        "S02B2A_LM_R09_Shell_1",
+        "S02B2A_LM_R09_Facade_1_1",
+        "S02B2A_LM_R09_Facade_1_3",
+        "S02B2A_LM_R09_Roof_1"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          60.59814453125,
+          471.3094482421875,
+          0.0
+        ],
+        "max": [
+          99.33314514160156,
+          509.04443359375,
+          38.9395637512207
+        ]
+      },
+      "envelope_note": "Original main/wing shells and anchors retained; dimensional balconies project ~1.4m; parapets/roof services replace generic roof mass. Roof equipment count and position remain inferred, not surveyed."
+    },
+    {
+      "id": "LM-R10",
+      "title": "West_Residential_00",
+      "reference_images": [
+        "5.png"
+      ],
+      "reference_identity_status": "provisional correspondence; not a verified property identity",
+      "existing_objects": [
+        {
+          "name": "S02A_West_Residential_00",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            55.96564483642578,
+            -240.3230438232422,
+            18.302282333374023
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            42.46564483642578,
+            -258.32305908203125,
+            0.0
+          ],
+          "bounds_max": [
+            69.46564483642578,
+            -222.3230438232422,
+            36.60456466674805
+          ]
+        },
+        {
+          "name": "S02A_West_Residential_00_Wing",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            68.96564483642578,
+            -230.3230438232422,
+            14.802281379699707
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            60.46564483642578,
+            -240.3230438232422,
+            0.0
+          ],
+          "bounds_max": [
+            77.46564483642578,
+            -220.3230438232422,
+            29.604562759399414
+          ]
+        },
+        {
+          "name": "S02A_West_Residential_00_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            55.96564483642578,
+            -240.3230438232422,
+            37.20456314086914
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            45.97564697265625,
+            -254.363037109375,
+            36.60456466674805
+          ],
+          "bounds_max": [
+            65.95564270019531,
+            -226.28305053710938,
+            37.804561614990234
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        55.965644236200404,
+        -240.32304601804287,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        27,
+        36,
+        36.60456282082416
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          42.46564483642578,
+          -258.32305908203125,
+          0.0
+        ],
+        "max": [
+          77.46564483642578,
+          -220.3230438232422,
+          37.804561614990234
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          10,
+          14
+        ],
+        "status": "estimated from retained height; exact photo count not resolved"
+      },
+      "roof_shape": "Flat terraced roof with parapet; existing stepped wing retained",
+      "facade_composition": "Off-white and beige plaster planes, vertical service strips and alternating window/balcony stacks. Distinct facade assignments per landmark, derived from visible features.",
+      "window_balcony_arrangement": "Rectangular dark windows; shallow projecting/recessed balconies; railings only where resolved. Nearest forward blocks show approximately 8\u201310 occupied rows, not an exact count.",
+      "construction_materials": [
+        "painted plaster",
+        "concrete",
+        "dark glazing",
+        "metal railing/frame"
+      ],
+      "colour_palette": [
+        "off-white",
+        "warm beige",
+        "muted grey"
+      ],
+      "visible_rooftop_equipment": "Top-down image shows parapets, small roof rooms, cylindrical tanks and sparse services; individual building assignment remains uncertain",
+      "relative_position_to_bridge": "positive X / transmission corridor side / right forward / left reverse",
+      "confidence": {
+        "group_character": "high",
+        "individual_cross_view_mapping": "low",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact parcel-to-image assignment, hidden elevations and interior layouts",
+        "Precise AC positions, tank counts and window bay spacing",
+        "Roof equipment from image 4 cannot be copied onto every apartment"
+      ],
+      "wing": [
+        13,
+        10,
+        17,
+        20,
+        29.604562820824157
+      ],
+      "detail_tier": "near",
+      "mapping_note": "Legacy West_Residential name is misleading: actual X is positive, on the transmission side.",
+      "implemented_objects": [
+        "S02B2A_LM_R10_Anchor",
+        "S02B2A_LM_R10_Shell_0",
+        "S02B2A_LM_R10_Facade_0_0",
+        "S02B2A_LM_R10_Facade_0_1",
+        "S02B2A_LM_R10_Facade_0_2",
+        "S02B2A_LM_R10_Facade_0_3",
+        "S02B2A_LM_R10_Roof_0",
+        "S02B2A_LM_R10_Shell_1",
+        "S02B2A_LM_R10_Facade_1_1",
+        "S02B2A_LM_R10_Facade_1_3",
+        "S02B2A_LM_R10_Roof_1"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          41.0256462097168,
+          -259.7630615234375,
+          0.0
+        ],
+        "max": [
+          77.97064971923828,
+          -219.81805419921875,
+          38.9395637512207
+        ]
+      },
+      "envelope_note": "Original main/wing shells and anchors retained; dimensional balconies project ~1.4m; parapets/roof services replace generic roof mass. Roof equipment count and position remain inferred, not surveyed."
+    },
+    {
+      "id": "LM-R11",
+      "title": "West_Residential_01",
+      "reference_images": [
+        "5.png"
+      ],
+      "reference_identity_status": "provisional correspondence; not a verified property identity",
+      "existing_objects": [
+        {
+          "name": "S02A_West_Residential_01",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            67.96564483642578,
+            -320.32305908203125,
+            19.802282333374023
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            53.46564483642578,
+            -336.32305908203125,
+            0.0
+          ],
+          "bounds_max": [
+            82.46564483642578,
+            -304.32305908203125,
+            39.60456466674805
+          ]
+        },
+        {
+          "name": "S02A_West_Residential_01_Wing",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            79.96564483642578,
+            -312.32305908203125,
+            16.802282333374023
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            70.96564483642578,
+            -321.82305908203125,
+            0.0
+          ],
+          "bounds_max": [
+            88.96564483642578,
+            -302.82305908203125,
+            33.60456466674805
+          ]
+        },
+        {
+          "name": "S02A_West_Residential_01_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            67.96564483642578,
+            -320.32305908203125,
+            40.20456314086914
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            57.23564529418945,
+            -332.8030700683594,
+            39.60456466674805
+          ],
+          "bounds_max": [
+            78.69564819335938,
+            -307.8430480957031,
+            40.804561614990234
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        67.9656442362004,
+        -320.3230460180429,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        29,
+        32,
+        39.60456282082416
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          53.46564483642578,
+          -336.32305908203125,
+          0.0
+        ],
+        "max": [
+          88.96564483642578,
+          -302.82305908203125,
+          40.804561614990234
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          11,
+          15
+        ],
+        "status": "estimated from retained height; exact photo count not resolved"
+      },
+      "roof_shape": "Flat terraced roof with parapet; existing stepped wing retained",
+      "facade_composition": "Off-white and beige plaster planes, vertical service strips and alternating window/balcony stacks. Distinct facade assignments per landmark, derived from visible features.",
+      "window_balcony_arrangement": "Rectangular dark windows; shallow projecting/recessed balconies; railings only where resolved. Nearest forward blocks show approximately 8\u201310 occupied rows, not an exact count.",
+      "construction_materials": [
+        "painted plaster",
+        "concrete",
+        "dark glazing",
+        "metal railing/frame"
+      ],
+      "colour_palette": [
+        "off-white",
+        "warm beige",
+        "muted grey"
+      ],
+      "visible_rooftop_equipment": "Top-down image shows parapets, small roof rooms, cylindrical tanks and sparse services; individual building assignment remains uncertain",
+      "relative_position_to_bridge": "positive X / transmission corridor side / right forward / left reverse",
+      "confidence": {
+        "group_character": "high",
+        "individual_cross_view_mapping": "low",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact parcel-to-image assignment, hidden elevations and interior layouts",
+        "Precise AC positions, tank counts and window bay spacing",
+        "Roof equipment from image 4 cannot be copied onto every apartment"
+      ],
+      "wing": [
+        12,
+        8,
+        18,
+        19,
+        33.60456282082416
+      ],
+      "detail_tier": "near",
+      "mapping_note": "Legacy West_Residential name is misleading: actual X is positive, on the transmission side.",
+      "implemented_objects": [
+        "S02B2A_LM_R11_Anchor",
+        "S02B2A_LM_R11_Shell_0",
+        "S02B2A_LM_R11_Facade_0_0",
+        "S02B2A_LM_R11_Facade_0_1",
+        "S02B2A_LM_R11_Facade_0_2",
+        "S02B2A_LM_R11_Facade_0_3",
+        "S02B2A_LM_R11_Roof_0",
+        "S02B2A_LM_R11_Shell_1",
+        "S02B2A_LM_R11_Facade_1_1",
+        "S02B2A_LM_R11_Facade_1_3",
+        "S02B2A_LM_R11_Roof_1"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          52.0256462097168,
+          -337.7630615234375,
+          0.0
+        ],
+        "max": [
+          89.47064971923828,
+          -302.31805419921875,
+          41.9395637512207
+        ]
+      },
+      "envelope_note": "Original main/wing shells and anchors retained; dimensional balconies project ~1.4m; parapets/roof services replace generic roof mass. Roof equipment count and position remain inferred, not surveyed."
+    },
+    {
+      "id": "LM-C02",
+      "title": "West_Commercial_Frontage",
+      "reference_images": [
+        "1.png",
+        "2.png",
+        "4.png"
+      ],
+      "reference_identity_status": "Provisional current-mass association; footprint is not a surveyed parcel",
+      "existing_objects": [
+        {
+          "name": "S02A_West_Commercial_Frontage",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -55.0,
+            -108.8021011352539,
+            6.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -67.0,
+            -125.8021011352539,
+            0.0
+          ],
+          "bounds_max": [
+            -43.0,
+            -91.8021011352539,
+            12.0
+          ]
+        },
+        {
+          "name": "S02A_West_Commercial_Frontage_Step_0",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -55.0,
+            -118.8021011352539,
+            10.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -68.0,
+            -125.8021011352539,
+            0.0
+          ],
+          "bounds_max": [
+            -42.0,
+            -111.8021011352539,
+            20.0
+          ]
+        },
+        {
+          "name": "S02A_West_Commercial_Frontage_Step_1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -55.0,
+            -97.8021011352539,
+            7.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -66.0,
+            -103.8021011352539,
+            0.0
+          ],
+          "bounds_max": [
+            -44.0,
+            -91.8021011352539,
+            14.0
+          ]
+        },
+        {
+          "name": "S02A_West_Commercial_Frontage_MajorDivision_-1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -59.0,
+            -91.77210235595703,
+            6.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -59.119998931884766,
+            -91.84709930419922,
+            0.0
+          ],
+          "bounds_max": [
+            -58.880001068115234,
+            -91.69710540771484,
+            12.0
+          ]
+        },
+        {
+          "name": "S02A_West_Commercial_Frontage_MajorDivision_1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -51.0,
+            -91.77210235595703,
+            6.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -51.119998931884766,
+            -91.84709930419922,
+            0.0
+          ],
+          "bounds_max": [
+            -50.880001068115234,
+            -91.69710540771484,
+            12.0
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        -55.0,
+        -108.80210437544622,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        24,
+        34,
+        12.0
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          -68.0,
+          -125.8021011352539,
+          0.0
+        ],
+        "max": [
+          -42.0,
+          -91.69710540771484,
+          20.0
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          3,
+          5
+        ],
+        "status": "visual estimate; stepped portions have separate heights"
+      },
+      "roof_shape": "Flat parapet and stepped rooftop masses",
+      "facade_composition": "Stepped commercial podium, horizontal signage bands, rectangular shop openings and glazed upper bays",
+      "window_balcony_arrangement": "Repeated storefront bays with shallow recessed doors and independently editable signs",
+      "construction_materials": [
+        "dark glass",
+        "aluminium",
+        "stone/plaster cladding",
+        "concrete"
+      ],
+      "colour_palette": [
+        "warm ivory",
+        "beige",
+        "grey"
+      ],
+      "visible_rooftop_equipment": "Parapets and low rooftop rooms; equipment positions unresolved",
+      "relative_position_to_bridge": "negative X / left forward / right reverse",
+      "confidence": {
+        "recognisable_identity": "medium",
+        "individual_mass_mapping": "low to medium",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Rear elevations, exact grid dimensions and interior use",
+        "Small storefront lettering; do not invent brands",
+        "Adjacent podium ownership/connection uncertain"
+      ],
+      "stepped_masses": [
+        [
+          0,
+          -10,
+          10,
+          26,
+          14,
+          20
+        ],
+        [
+          0,
+          11,
+          7,
+          22,
+          12,
+          14
+        ]
+      ],
+      "signage_policy": "WESTGATE text visible and usable as an editable unlit label; other exact branding optional only if legible, otherwise blank neutral sign panels",
+      "implemented_objects": [
+        "S02B2A_LM_C02_Anchor",
+        "S02B2A_LM_C02_Shell_0",
+        "S02B2A_LM_C02_Facade_0_0",
+        "S02B2A_LM_C02_Facade_0_1",
+        "S02B2A_LM_C02_Facade_0_2",
+        "S02B2A_LM_C02_Facade_0_3",
+        "S02B2A_LM_C02_Parapet_0",
+        "S02B2A_LM_C02_Shell_1",
+        "S02B2A_LM_C02_Facade_1_0",
+        "S02B2A_LM_C02_Facade_1_3",
+        "S02B2A_LM_C02_Parapet_1",
+        "S02B2A_LM_C02_Shell_2",
+        "S02B2A_LM_C02_Facade_2_0",
+        "S02B2A_LM_C02_Facade_2_3",
+        "S02B2A_LM_C02_Parapet_2",
+        "S02B2A_LM_C02_Shopfronts_Signage"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          -68.0,
+          -126.34709930419922,
+          0.0
+        ],
+        "max": [
+          -41.45499801635742,
+          -91.2571029663086,
+          20.959999084472656
+        ]
+      }
+    },
+    {
+      "id": "LM-C03",
+      "title": "WESTGATE",
+      "reference_images": [
+        "5.png"
+      ],
+      "reference_identity_status": "Probable WESTGATE association from visible roof text; existing model name retained",
+      "existing_objects": [
+        {
+          "name": "S02A_WESTGATE",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -65.0,
+            -205.0,
+            19.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -83.0,
+            -219.5,
+            0.0
+          ],
+          "bounds_max": [
+            -47.0,
+            -190.5,
+            38.0
+          ]
+        },
+        {
+          "name": "S02A_WESTGATE_Step_0",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -65.0,
+            -205.0,
+            37.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -79.5,
+            -217.0,
+            36.5
+          ],
+          "bounds_max": [
+            -50.5,
+            -193.0,
+            38.5
+          ]
+        },
+        {
+          "name": "S02A_WESTGATE_Step_1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -57.0,
+            -223.0,
+            9.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -74.5,
+            -230.0,
+            0.0
+          ],
+          "bounds_max": [
+            -39.5,
+            -216.0,
+            18.0
+          ]
+        },
+        {
+          "name": "S02A_WESTGATE_Step_2",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -83.0,
+            -210.0,
+            13.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -90.5,
+            -226.0,
+            0.0
+          ],
+          "bounds_max": [
+            -75.5,
+            -194.0,
+            26.0
+          ]
+        },
+        {
+          "name": "S02A_WESTGATE_MajorDivision_-1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -71.0,
+            -190.47000122070312,
+            19.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -71.12000274658203,
+            -190.5449981689453,
+            0.0
+          ],
+          "bounds_max": [
+            -70.87999725341797,
+            -190.39500427246094,
+            38.0
+          ]
+        },
+        {
+          "name": "S02A_WESTGATE_MajorDivision_1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -59.0,
+            -190.47000122070312,
+            19.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -59.119998931884766,
+            -190.5449981689453,
+            0.0
+          ],
+          "bounds_max": [
+            -58.880001068115234,
+            -190.39500427246094,
+            38.0
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        -65,
+        -205,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        36,
+        29,
+        38
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          -90.5,
+          -230.0,
+          0.0
+        ],
+        "max": [
+          -39.5,
+          -190.39500427246094,
+          38.5
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          9,
+          12
+        ],
+        "status": "visual estimate; stepped portions have separate heights"
+      },
+      "roof_shape": "Flat parapet and stepped rooftop masses",
+      "facade_composition": "Dark vertically gridded curtain wall above commercial podium; separate WESTGATE roof sign",
+      "window_balcony_arrangement": "Curtain wall mullions and subtle slab/spandrel rhythm; no full interiors",
+      "construction_materials": [
+        "dark glass",
+        "aluminium",
+        "stone/plaster cladding",
+        "concrete"
+      ],
+      "colour_palette": [
+        "dark blue-grey",
+        "charcoal",
+        "sand beige"
+      ],
+      "visible_rooftop_equipment": "WESTGATE upper terrace vegetation visible; retain existing vegetation only, defer new planting",
+      "relative_position_to_bridge": "negative X / left forward / right reverse",
+      "confidence": {
+        "recognisable_identity": "high",
+        "individual_mass_mapping": "medium",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Rear elevations, exact grid dimensions and interior use",
+        "Small storefront lettering; do not invent brands",
+        "Adjacent podium ownership/connection uncertain"
+      ],
+      "stepped_masses": [
+        [
+          0,
+          0,
+          37.5,
+          29,
+          24,
+          2
+        ],
+        [
+          8,
+          -18,
+          9,
+          35,
+          14,
+          18
+        ],
+        [
+          -18,
+          -5,
+          13,
+          15,
+          32,
+          26
+        ]
+      ],
+      "signage_policy": "WESTGATE text visible and usable as an editable unlit label; other exact branding optional only if legible, otherwise blank neutral sign panels",
+      "implemented_objects": [
+        "S02B2A_LM_C03_Anchor",
+        "S02B2A_LM_C03_Shell_0",
+        "S02B2A_LM_C03_Facade_0_0",
+        "S02B2A_LM_C03_Facade_0_1",
+        "S02B2A_LM_C03_Facade_0_2",
+        "S02B2A_LM_C03_Facade_0_3",
+        "S02B2A_LM_C03_Parapet_0",
+        "S02B2A_LM_C03_Shell_1",
+        "S02B2A_LM_C03_Parapet_1",
+        "S02B2A_LM_C03_Shell_2",
+        "S02B2A_LM_C03_Facade_2_0",
+        "S02B2A_LM_C03_Facade_2_3",
+        "S02B2A_LM_C03_Parapet_2",
+        "S02B2A_LM_C03_Shell_3",
+        "S02B2A_LM_C03_Facade_3_0",
+        "S02B2A_LM_C03_Facade_3_3",
+        "S02B2A_LM_C03_Parapet_3",
+        "S02B2A_LM_C03_Shopfronts_Signage",
+        "S02B2A_LM_C03_WESTGATE_Sign"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          -90.5,
+          -230.5449981689453,
+          0.0
+        ],
+        "max": [
+          -38.95499801635742,
+          -190.1999969482422,
+          39.459999084472656
+        ]
+      }
+    },
+    {
+      "id": "LM-C04",
+      "title": "West_Adjacent_Commercial",
+      "reference_images": [
+        "5.png"
+      ],
+      "reference_identity_status": "Provisional current-mass association; footprint is not a surveyed parcel",
+      "existing_objects": [
+        {
+          "name": "S02A_West_Adjacent_Commercial",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -46.0,
+            -280.0,
+            13.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -60.5,
+            -296.0,
+            0.0
+          ],
+          "bounds_max": [
+            -31.5,
+            -264.0,
+            27.0
+          ]
+        },
+        {
+          "name": "S02A_West_Adjacent_Commercial_Step_0",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -46.0,
+            -280.0,
+            27.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -57.5,
+            -293.0,
+            26.0
+          ],
+          "bounds_max": [
+            -34.5,
+            -267.0,
+            28.0
+          ]
+        },
+        {
+          "name": "S02A_West_Adjacent_Commercial_Step_1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -35.0,
+            -277.0,
+            11.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -43.0,
+            -287.0,
+            0.0
+          ],
+          "bounds_max": [
+            -27.0,
+            -267.0,
+            22.0
+          ]
+        },
+        {
+          "name": "S02A_West_Adjacent_Commercial_MajorDivision_-1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -50.83333206176758,
+            -263.9700012207031,
+            13.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -50.953330993652344,
+            -264.0450134277344,
+            0.0
+          ],
+          "bounds_max": [
+            -50.71333312988281,
+            -263.8949890136719,
+            27.0
+          ]
+        },
+        {
+          "name": "S02A_West_Adjacent_Commercial_MajorDivision_1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -41.16666793823242,
+            -263.9700012207031,
+            13.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -41.28666687011719,
+            -264.0450134277344,
+            0.0
+          ],
+          "bounds_max": [
+            -41.046669006347656,
+            -263.8949890136719,
+            27.0
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        -46,
+        -280,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        29,
+        32,
+        27
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          -60.5,
+          -296.0,
+          0.0
+        ],
+        "max": [
+          -27.0,
+          -263.8949890136719,
+          28.0
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          5,
+          8
+        ],
+        "status": "visual estimate; stepped portions have separate heights"
+      },
+      "roof_shape": "Flat parapet and stepped rooftop masses",
+      "facade_composition": "Stepped commercial podium, horizontal signage bands, rectangular shop openings and glazed upper bays",
+      "window_balcony_arrangement": "Repeated storefront bays with shallow recessed doors and independently editable signs",
+      "construction_materials": [
+        "dark glass",
+        "aluminium",
+        "stone/plaster cladding",
+        "concrete"
+      ],
+      "colour_palette": [
+        "warm ivory",
+        "beige",
+        "grey"
+      ],
+      "visible_rooftop_equipment": "Parapets and low rooftop rooms; equipment positions unresolved",
+      "relative_position_to_bridge": "negative X / left forward / right reverse",
+      "confidence": {
+        "recognisable_identity": "medium",
+        "individual_mass_mapping": "low to medium",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Rear elevations, exact grid dimensions and interior use",
+        "Small storefront lettering; do not invent brands",
+        "Adjacent podium ownership/connection uncertain"
+      ],
+      "stepped_masses": [
+        [
+          0,
+          0,
+          27,
+          23,
+          26,
+          2
+        ],
+        [
+          11,
+          3,
+          11,
+          16,
+          20,
+          22
+        ]
+      ],
+      "signage_policy": "WESTGATE text visible and usable as an editable unlit label; other exact branding optional only if legible, otherwise blank neutral sign panels",
+      "implemented_objects": [
+        "S02B2A_LM_C04_Anchor",
+        "S02B2A_LM_C04_Shell_0",
+        "S02B2A_LM_C04_Facade_0_0",
+        "S02B2A_LM_C04_Facade_0_1",
+        "S02B2A_LM_C04_Facade_0_2",
+        "S02B2A_LM_C04_Facade_0_3",
+        "S02B2A_LM_C04_Parapet_0",
+        "S02B2A_LM_C04_Shell_1",
+        "S02B2A_LM_C04_Parapet_1",
+        "S02B2A_LM_C04_Shell_2",
+        "S02B2A_LM_C04_Facade_2_0",
+        "S02B2A_LM_C04_Facade_2_3",
+        "S02B2A_LM_C04_Parapet_2",
+        "S02B2A_LM_C04_Shopfronts_Signage"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          -61.04500198364258,
+          -296.5450134277344,
+          0.0
+        ],
+        "max": [
+          -26.454999923706055,
+          -263.4549865722656,
+          28.959999084472656
+        ]
+      }
+    },
+    {
+      "id": "LM-S01",
+      "title": "White pavilion / arched structure",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png"
+      ],
+      "reference_identity_status": "Distinctive shared curved-roof landmark across 0\u20134",
+      "existing_objects": [
+        {
+          "name": "S02A_Pavilion_Platform",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -39.0,
+            -57.16789627075195,
+            0.17499999701976776
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -49.0,
+            -64.66789245605469,
+            0.0
+          ],
+          "bounds_max": [
+            -29.0,
+            -49.66789627075195,
+            0.3499999940395355
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_Side_-1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -48.29999923706055,
+            -57.16789627075195,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -48.5,
+            -64.16789245605469,
+            0.0
+          ],
+          "bounds_max": [
+            -48.099998474121094,
+            -50.16789627075195,
+            8.0
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_Side_1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -29.700000762939453,
+            -57.16789627075195,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -29.900001525878906,
+            -64.16789245605469,
+            0.0
+          ],
+          "bounds_max": [
+            -29.5,
+            -50.16789627075195,
+            8.0
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_Barrel_Roof",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -39.0,
+            -57.16789627075195,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -48.5,
+            -64.16789245605469,
+            8.0
+          ],
+          "bounds_max": [
+            -29.5,
+            -50.16789627075195,
+            11.800000190734863
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_ArchPier_0_-1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -47.400001525878906,
+            -64.16789245605469,
+            1.5499999523162842
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -47.625,
+            -64.4678955078125,
+            0.0
+          ],
+          "bounds_max": [
+            -47.17500305175781,
+            -63.86789321899414,
+            3.0999999046325684
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_ArchPier_0_1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -42.20000076293945,
+            -64.16789245605469,
+            1.5499999523162842
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -42.42499923706055,
+            -64.4678955078125,
+            0.0
+          ],
+          "bounds_max": [
+            -41.97500228881836,
+            -63.86789321899414,
+            3.0999999046325684
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_Arch_0",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -47.599998474121094,
+            -64.4678955078125,
+            3.0999999046325684
+          ],
+          "bounds_max": [
+            -42.0,
+            -63.867897033691406,
+            5.900000095367432
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_ArchPier_1_-1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -41.599998474121094,
+            -64.16789245605469,
+            1.5499999523162842
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -41.82499694824219,
+            -64.4678955078125,
+            0.0
+          ],
+          "bounds_max": [
+            -41.375,
+            -63.86789321899414,
+            3.0999999046325684
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_ArchPier_1_1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -36.400001525878906,
+            -64.16789245605469,
+            1.5499999523162842
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -36.625,
+            -64.4678955078125,
+            0.0
+          ],
+          "bounds_max": [
+            -36.17500305175781,
+            -63.86789321899414,
+            3.0999999046325684
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_Arch_1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -41.79999923706055,
+            -64.4678955078125,
+            3.0999999046325684
+          ],
+          "bounds_max": [
+            -36.20000076293945,
+            -63.867897033691406,
+            5.900000095367432
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_ArchPier_2_-1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -35.79999923706055,
+            -64.16789245605469,
+            1.5499999523162842
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -36.02499771118164,
+            -64.4678955078125,
+            0.0
+          ],
+          "bounds_max": [
+            -35.57500076293945,
+            -63.86789321899414,
+            3.0999999046325684
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_ArchPier_2_1",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -30.600000381469727,
+            -64.16789245605469,
+            1.5499999523162842
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -30.825000762939453,
+            -64.4678955078125,
+            0.0
+          ],
+          "bounds_max": [
+            -30.375,
+            -63.86789321899414,
+            3.0999999046325684
+          ]
+        },
+        {
+          "name": "S02A_Pavilion_Arch_2",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -36.0,
+            -64.4678955078125,
+            3.0999999046325684
+          ],
+          "bounds_max": [
+            -30.399999618530273,
+            -63.867897033691406,
+            5.900000095367432
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        -39.0,
+        -57.16789543304212,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        19,
+        14,
+        11.8
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          -49.0,
+          -64.66789245605469,
+          0.0
+        ],
+        "max": [
+          -29.0,
+          -49.66789627075195,
+          11.800000190734863
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": [
+          1,
+          2
+        ],
+        "status": "main arched volume; occupied floor count unknown"
+      },
+      "roof_shape": "Pale curved barrel roof with ribs and small crest details",
+      "facade_composition": "Pale arched ends, slender supports and restrained cornice/rib relief",
+      "window_balcony_arrangement": "Open arches; minor openings partly hidden by foliage",
+      "construction_materials": [
+        "pale plaster/stone-like finish",
+        "concrete"
+      ],
+      "colour_palette": [
+        "ivory",
+        "white",
+        "subtle warm grey"
+      ],
+      "visible_rooftop_equipment": "Small roof crest/finials visible; exact count/profile unclear",
+      "relative_position_to_bridge": "negative X / left forward / right reverse",
+      "confidence": {
+        "cross_view_identity": "high",
+        "roof_form": "high",
+        "ornament": "low",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Function, date, detailed ornament, hidden walls and exact height"
+      ],
+      "calibration_note": "Top-down roof ridges are useful future controls, but vegetation currently hides parts of the placeholder. Vegetation stays unchanged.",
+      "implemented_objects": [
+        "S02B2A_LM_S01_Anchor",
+        "S02B2A_LM_S01_Pavilion_ArchPier_0_-1",
+        "S02B2A_LM_S01_Pavilion_ArchPier_1_1",
+        "S02B2A_LM_S01_Pavilion_ArchPier_2_1",
+        "S02B2A_LM_S01_Pavilion_ArchPier_1_-1",
+        "S02B2A_LM_S01_Pavilion_Arch_1",
+        "S02B2A_LM_S01_Pavilion_Arch_2",
+        "S02B2A_LM_S01_Pavilion_Barrel_Roof",
+        "S02B2A_LM_S01_Pavilion_Side_-1",
+        "S02B2A_LM_S01_Pavilion_Arch_0",
+        "S02B2A_LM_S01_Pavilion_ArchPier_2_-1",
+        "S02B2A_LM_S01_Pavilion_ArchPier_0_1",
+        "S02B2A_LM_S01_Pavilion_Side_1",
+        "S02B2A_LM_S01_Pavilion_Platform",
+        "S02B2A_LM_S01_Roof_Ribs"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          -49.0,
+          -64.66789245605469,
+          0.0
+        ],
+        "max": [
+          -29.0,
+          -49.66789627075195,
+          12.470000267028809
+        ]
+      }
+    },
+    {
+      "id": "LM-S02",
+      "title": "Distant reverse-view elevated water tank",
+      "reference_images": [
+        "5.png"
+      ],
+      "reference_identity_status": "Probable corresponding distant silhouette; no independent site confirmation",
+      "existing_objects": [
+        {
+          "name": "S02A_Distant_Water_Tank",
+          "collections": [
+            "S02A_Landmarks"
+          ],
+          "origin": [
+            -25.0,
+            -640.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bounds_min": [
+            -33.0,
+            -648.0,
+            0.0
+          ],
+          "bounds_max": [
+            -17.0,
+            -632.0,
+            30.799999237060547
+          ]
+        }
+      ],
+      "collections": [
+        "S02A_Landmarks"
+      ],
+      "existing_base_anchor_xyz_m": [
+        -25,
+        -640,
+        0
+      ],
+      "primary_mass_size_xyz_m": [
+        16,
+        16,
+        30.8
+      ],
+      "combined_current_world_bounds_m": {
+        "min": [
+          -33.0,
+          -648.0,
+          0.0
+        ],
+        "max": [
+          -17.0,
+          -632.0,
+          30.799999237060547
+        ]
+      },
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": null,
+        "status": "not a building floor count"
+      },
+      "roof_shape": "Broad circular tank bowl and shallow cap",
+      "facade_composition": "Slender pale support with flared elevated tank",
+      "window_balcony_arrangement": "No resolved windows",
+      "construction_materials": [
+        "pale concrete"
+      ],
+      "colour_palette": [
+        "warm white",
+        "light grey"
+      ],
+      "visible_rooftop_equipment": "Small top projection visible, mechanism uncertain",
+      "relative_position_to_bridge": "negative X / left forward / right reverse",
+      "confidence": {
+        "identity": "medium to high",
+        "dimensions": "low"
+      },
+      "indeterminate_details": [
+        "Exact support arrangement, access ladder and cap profile"
+      ],
+      "implemented_objects": [
+        "S02B2A_LM_S02_Anchor",
+        "S02B2A_LM_S02_Distant_Water_Tank"
+      ],
+      "implementation_status": "editable architecture developed; reference accuracy awaiting review",
+      "revised_world_bounds_m": {
+        "min": [
+          -33.0,
+          -648.0,
+          0.0
+        ],
+        "max": [
+          -17.0,
+          -632.0,
+          30.799999237060547
+        ]
+      }
+    },
+    {
+      "id": "LM-S03",
+      "title": "Smaller distant dark tower in forward views",
+      "reference_images": [
+        "0.png",
+        "1.png",
+        "2.png",
+        "3.png"
+      ],
+      "reference_identity_status": "Recognisable image feature, no confidently mapped existing object",
+      "existing_objects": [],
+      "collections": [],
+      "existing_base_anchor_xyz_m": null,
+      "primary_mass_size_xyz_m": null,
+      "combined_current_world_bounds_m": null,
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "range": null,
+        "status": "unresolved"
+      },
+      "roof_shape": "Flat roof with small construction element",
+      "facade_composition": "Narrow dark tower with light vertical accent near top",
+      "window_balcony_arrangement": "Unresolved at current pixel size",
+      "construction_materials": [
+        "dark facade of unresolved material"
+      ],
+      "colour_palette": [
+        "blue-grey",
+        "charcoal"
+      ],
+      "visible_rooftop_equipment": "Possible small crane/roof projection",
+      "relative_position_to_bridge": "unresolved",
+      "confidence": {
+        "cross_view_identity": "medium",
+        "existing_object_mapping": "unresolved",
+        "dimensions": "unresolved"
+      },
+      "indeterminate_details": [
+        "Which existing skyline object represents it, position, footprint, height and facade detail"
+      ],
+      "implementation_policy": "Inventory and screen-space silhouette analysis only until an existing mass can be defensibly mapped. No new location or fabricated world coordinates.",
+      "implemented_objects": [],
+      "implementation_status": "unresolved existing placeholder identity; no geometry change"
+    },
+    {
+      "id": "LM-S04",
+      "title": "Reverse-view SHILP-labelled residential tower group",
+      "reference_images": [
+        "5.png"
+      ],
+      "reference_identity_status": "Visible named roof sign; no verified property identity or placeholder mapping",
+      "existing_objects": [],
+      "collections": [],
+      "existing_base_anchor_xyz_m": null,
+      "primary_mass_size_xyz_m": null,
+      "combined_current_world_bounds_m": null,
+      "dimension_status": "Existing model values verified by live MCP. Physical dimensions and floor counts are visual estimates, not surveyed.",
+      "estimated_floor_count": {
+        "visual_range": [
+          13,
+          18
+        ],
+        "status": "uncertain image row count, not a measurement"
+      },
+      "roof_shape": "Flat crown with visible rooftop lettering",
+      "facade_composition": "Tall pale repeated residential bays behind near apartment blocks",
+      "window_balcony_arrangement": "Repeated dark windows and balcony stacks; precise pattern unresolved",
+      "construction_materials": [
+        "pale plaster/concrete",
+        "dark windows"
+      ],
+      "colour_palette": [
+        "off-white",
+        "muted beige"
+      ],
+      "visible_rooftop_equipment": "SHILP roof lettering visible",
+      "relative_position_to_bridge": "unresolved",
+      "confidence": {
+        "image_identity": "medium",
+        "existing_object_mapping": "unresolved"
+      },
+      "indeterminate_details": [
+        "Which generic skyline masses correspond, true heights and parcel extents"
+      ],
+      "implementation_policy": "Do not relabel arbitrary skyline boxes. Add restrained crown treatment only after mapping an existing mass; otherwise retain as documented omission.",
+      "implemented_objects": [],
+      "implementation_status": "unresolved existing placeholder identity; no geometry change"
+    }
+  ],
+  "reference_inventory": {
+    "0.png": [
+      "LM-C01",
+      "LM-R01\u2013R09 group, partial/overlapping",
+      "LM-S01",
+      "LM-S03"
+    ],
+    "1.png": [
+      "LM-C01",
+      "LM-C02",
+      "LM-R01\u2013R09 group",
+      "LM-S01",
+      "LM-S03"
+    ],
+    "2.png": [
+      "LM-C01",
+      "LM-C02",
+      "LM-R01\u2013R09 group",
+      "LM-S01",
+      "LM-S03"
+    ],
+    "3.png": [
+      "LM-C01",
+      "LM-R01\u2013R09 group",
+      "LM-S01",
+      "LM-S03"
+    ],
+    "4.png": [
+      "LM-R01\u2013R03 tentative roof group; additional unmatched roof blocks",
+      "LM-C02 tentative",
+      "LM-S01"
+    ],
+    "5.png": [
+      "LM-R10\u2013R11 tentative foreground masses",
+      "LM-C03",
+      "LM-C04",
+      "LM-S02",
+      "LM-S04"
+    ]
+  },
+  "unassigned_features": [
+    "Blue/white grid-faced low wing between forward residential blocks; probably existing wing, assignment unresolved",
+    "Other skyline blocks stay generic placeholders at this stage"
+  ]
+}

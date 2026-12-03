@@ -1,0 +1,71 @@
+{
+  "stage": "02B-2A",
+  "status": "PROPOSED_NOT_AUTHORISED_FOR_EXECUTION",
+  "source_scene": "scenes/work/s02b1r_infrastructure_v005.blend",
+  "first_save_after_approval": "scenes/work/s02b2a_landmark_architecture_v001.blend",
+  "seed": 4582,
+  "immutable": [
+    "all existing infrastructure",
+    "vegetation",
+    "ground and secondary city",
+    "seven production reference cameras",
+    "neutral lighting",
+    "landmark base anchors and primary footprints"
+  ],
+  "additive_budget": {
+    "visible_triangles_target": [
+      520000,
+      850000
+    ],
+    "objects_target": [
+      600,
+      1200
+    ],
+    "unique_meshes_target": [
+      80,
+      140
+    ],
+    "used_materials_target": [
+      14,
+      20
+    ],
+    "new_texture_maps_default": 0,
+    "new_texture_maps_optional_max": 4,
+    "optional_max_resolution": [
+      2048,
+      2048
+    ]
+  },
+  "combined_budget": {
+    "visible_triangles_target": [
+      1457509,
+      1787509
+    ],
+    "triangles_review_trigger": 2000000,
+    "objects_review_trigger": 6500,
+    "unique_meshes_review_trigger": 320,
+    "used_materials_review_trigger": 40
+  },
+  "benchmark": {
+    "preview_resolution": [
+      960,
+      540
+    ],
+    "samples": 32,
+    "camera_count": 7,
+    "warm_cycles_per_scene": 3,
+    "exclude_first_cycle_from_warm_statistics": true,
+    "raytracing": false,
+    "detail_resolution": [
+      1280,
+      720
+    ],
+    "historical_reference_mean_seconds": 5.847,
+    "planning_warm_mean_seconds_range": [
+      7,
+      10
+    ],
+    "planning_range_is_not_measurement": true
+  },
+  "implementation_enabled": false
+}

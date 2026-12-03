@@ -1,0 +1,331 @@
+{
+  "stage": "02B-2A",
+  "final_scene": "scenes/work/s02b2a_landmark_architecture_v006.blend",
+  "image_count": 34,
+  "comparison_count": 7,
+  "detail_count": 11,
+  "daylight_count": 3,
+  "internal_count": 6,
+  "files": [
+    {
+      "path": "previews/stage_02b_2a/daylight_apartment_facade.png",
+      "bytes": 1169525,
+      "sha256": "b8fc19cf289fff35b93d71f33e6936a5eedb64ab3cdec051fbc89347c0b89499"
+    },
+    {
+      "path": "previews/stage_02b_2a/daylight_construction_exposed.png",
+      "bytes": 1049444,
+      "sha256": "ac5d09a8b7d50673b6497fb6f5e88e9ce768873e27c9d0348eb0b083ec016a44"
+    },
+    {
+      "path": "previews/stage_02b_2a/daylight_glass_landmark.png",
+      "bytes": 1119457,
+      "sha256": "d59ecf8e48a081cb2254e59a5a5e291ef77c75151e32ec8ac1cb75dc7a0d84d5"
+    },
+    {
+      "path": "previews/stage_02b_2a/detail_additional_pavilion.png",
+      "bytes": 911788,
+      "sha256": "4abb4613c5d6c962bd041d6e71e68dcec7de5c589d2825cf30bd5a213995d19d"
+    },
+    {
+      "path": "previews/stage_02b_2a/detail_additional_water_tank.png",
+      "bytes": 902750,
+      "sha256": "c45209a1264f95c004018d6bde0f5340b3d4e25314ee4c9bec5f27952e91de78"
+    },
+    {
+      "path": "previews/stage_02b_2a/detail_apartment_facade.png",
+      "bytes": 1029130,
+      "sha256": "e7aac3003c994d7a5d92287bff1587ef3489b6a7867b0a22bd9644fdb44d22af"
+    },
+    {
+      "path": "previews/stage_02b_2a/detail_apartment_rooftop.png",
+      "bytes": 1078373,
+      "sha256": "50f6fdbaacf7c6e0f5859a990cd77393f6fe9ea212f0b5e0b8b0d7add198f9e1"
+    },
+    {
+      "path": "previews/stage_02b_2a/detail_balcony_window.png",
+      "bytes": 819267,
+      "sha256": "cae34c3d7784cc4f8da429df3d7cced6626ee4f45985b0d9928b510f1da57587"
+    },
+    {
+      "path": "previews/stage_02b_2a/detail_commercial_facade.png",
+      "bytes": 852697,
+      "sha256": "c6b0fa74abc4c9cb884523c0f7704548676e1c1c891442851201d4b0b9786000"
+    },
+    {
+      "path": "previews/stage_02b_2a/detail_commercial_shopfront.png",
+      "bytes": 943197,
+      "sha256": "5276274ff9e06685bd402db73a791cc873135482b46c615aecbe0167b2a36ea9"
+    },
+    {
+      "path": "previews/stage_02b_2a/detail_construction_crane.png",
+      "bytes": 865004,
+      "sha256": "253e762d04e42a4ea1e24222877933d7e4fb92263747604f1a063fbf9afed0d2"
+    },
+    {
+      "path": "previews/stage_02b_2a/detail_construction_exposed.png",
+      "bytes": 862640,
+      "sha256": "735e1e8a26c20b0e3c7eb5af2521589dfa3fa13b4fa5990e89884ca2f31a9ef1"
+    },
+    {
+      "path": "previews/stage_02b_2a/detail_construction_full.png",
+      "bytes": 964677,
+      "sha256": "7337fbaef02d51703b91398b1eaa0565e4ad4cad189ece8d7d4173c577a96ba3"
+    },
+    {
+      "path": "previews/stage_02b_2a/detail_glass_landmark.png",
+      "bytes": 903218,
+      "sha256": "d85629e4ef59519845fafb7bcc0ea818f5948606d5b8fbbb26a5192746c0d33c"
+    },
+    {
+      "path": "previews/stage_02b_2a/internal_apartment_facade.png",
+      "bytes": 911641,
+      "sha256": "b3bf81666ee9fb60f8aef0958bef41b74548a80f8b361aec0e741107628e32fd"
+    },
+    {
+      "path": "previews/stage_02b_2a/internal_balcony_window.png",
+      "bytes": 929734,
+      "sha256": "1d2234a3efae5f130ef51368d2a8f7ee20ff5ac60cadf050d0ea3465bc54c7b5"
+    },
+    {
+      "path": "previews/stage_02b_2a/internal_commercial_shopfront.png",
+      "bytes": 887603,
+      "sha256": "7637201f4a6c71eb97662137297691dee201e6bd68eca3e6e8c0adad6befd8da"
+    },
+    {
+      "path": "previews/stage_02b_2a/internal_construction_crane.png",
+      "bytes": 882384,
+      "sha256": "ccf08079f448b92d3398898f1c713d6745b3297fb9f84631336dbfa5b0095376"
+    },
+    {
+      "path": "previews/stage_02b_2a/internal_construction_tower.png",
+      "bytes": 900904,
+      "sha256": "e471e85779bd1e3ebd13109d769080e126ec6e94f892800d5afd25abb34da4d0"
+    },
+    {
+      "path": "previews/stage_02b_2a/internal_glass_curtain_wall.png",
+      "bytes": 873920,
+      "sha256": "f6ad0e7c28a5a111d0a6d4c3be56ec05959cb76c0cdb5ada91f6edd4ea2cbc0f"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_00.png",
+      "bytes": 575634,
+      "sha256": "c1e3d75be129ad128d5ea44b72e9407d659e99b0ae902859241a58e9c2a7a8c1"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_00_three_panel.png",
+      "bytes": 1823895,
+      "sha256": "a20b2e3165f22e8e04f81daf47bcb8dec69abee831280e305f95f3efda0cdd63"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_01.png",
+      "bytes": 562324,
+      "sha256": "385a2de3c2e7bbf8fc01d3a5284b5cabe92409df2c84ac33e91aa6c0c9fbe48e"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_01_three_panel.png",
+      "bytes": 1785535,
+      "sha256": "d3affcdbec0f09a18e18a3a9c1e7992233ab0f721683a413a5c1a9d4c5122030"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_02.png",
+      "bytes": 585456,
+      "sha256": "fc06b63f123c0dbf4cea042fc90710a7dec8d6afbe2dd928e4c3f26f7de4b25d"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_02_three_panel.png",
+      "bytes": 1914060,
+      "sha256": "1b31c747a85b6cb6bc75eecaa6d2f8249266790b733cd4f7b741f6229134ed71"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_03.png",
+      "bytes": 568548,
+      "sha256": "42ae1eceec234b3fb9f081ffc74f521dd357eefd958f7529c7eabc4f3a2e67dc"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_03_three_panel.png",
+      "bytes": 1922184,
+      "sha256": "bde35e1e8c200799a3d0a04f6b7e9ed1ac69081bd041b31790e93ab5d253b2b7"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_04.png",
+      "bytes": 546556,
+      "sha256": "2217457c6372258248893fab935879c479a0b63108dd8b7d91afac29302f2e21"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_04_three_panel.png",
+      "bytes": 1912374,
+      "sha256": "416fdae741683ec344b827fe53676404df6a8e94e470e5a27ad454c36f6374e0"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_04p.png",
+      "bytes": 557253,
+      "sha256": "1a16b854451cb04aa78b1b448bfba64e60ad71f537cef8caa2741bfffa028ae7"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_04p_three_panel.png",
+      "bytes": 1919012,
+      "sha256": "504dd38b789cf8494316e4dcf1b2e3dd9fae77610c65b78b72390b775d08a5a1"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_05.png",
+      "bytes": 557642,
+      "sha256": "42e6a68521f009e5a9b1beb056743e2476a22f293162ee20e195d99cbac74666"
+    },
+    {
+      "path": "previews/stage_02b_2a/ref_05_three_panel.png",
+      "bytes": 1883480,
+      "sha256": "329b1b77260711c6f81114c5ad4aeaf565cfcb914d139369c2041aa01b9d6a31"
+    },
+    {
+      "path": "documentation/stage_02b_2a_asset_register.json",
+      "bytes": 2404,
+      "sha256": "7e51e897170788913bc5a1f7b58d56a67fdcc5b173185534a843ba4000d8b71e"
+    },
+    {
+      "path": "documentation/stage_02b_2a_checkpoint.json",
+      "bytes": 4369,
+      "sha256": "fe7f959e3d8301ae681083d1cecfbbb18838bd5efa2661fadfe38c546a2b5d26"
+    },
+    {
+      "path": "documentation/stage_02b_2a_daylight_renders.json",
+      "bytes": 981,
+      "sha256": "19a310905cbd4631103899686dd310881b7e35d26222fcf7b60b17dacb11cbc6"
+    },
+    {
+      "path": "documentation/stage_02b_2a_detail_renders.json",
+      "bytes": 2945,
+      "sha256": "a22070aafc1cf410ce8406131f1d6a50d1d4be0bbf842c2ea3bd6004bf4bf778"
+    },
+    {
+      "path": "documentation/stage_02b_2a_distant_mapping.json",
+      "bytes": 3958,
+      "sha256": "a2b18b7fbfdcabbe4da7f290d050d79f8fa5b10e8344499bd50c9c7193854214"
+    },
+    {
+      "path": "documentation/stage_02b_2a_implementation_plan.md",
+      "bytes": 19860,
+      "sha256": "01bd8f6848a28878caedde5a82e6377cad1510d5fd799b1642a4a65f70a1b7ab"
+    },
+    {
+      "path": "documentation/stage_02b_2a_internal_qa.json",
+      "bytes": 2256,
+      "sha256": "936926f550a67d1f267b95f7edf3e3f796426f25b603201faaf7f96fc1562f0f"
+    },
+    {
+      "path": "documentation/stage_02b_2a_landmark_inventory.json",
+      "bytes": 112793,
+      "sha256": "322d8497f40e6fba1661d000522996f65cf86fed17b587b13730390cc5c84649"
+    },
+    {
+      "path": "documentation/stage_02b_2a_memory.json",
+      "bytes": 2069,
+      "sha256": "05397f545e19cab94794dc0310be9f9362d1ef4eb9695847eea9dd71da8a6749"
+    },
+    {
+      "path": "documentation/stage_02b_2a_performance.json",
+      "bytes": 35070,
+      "sha256": "124270333b6bc6f8719fbab67d9421fbdbeedae7af98be3211b32f209cfc2198"
+    },
+    {
+      "path": "documentation/stage_02b_2a_portability.json",
+      "bytes": 1701,
+      "sha256": "8187b01bcccc4928b2e95d9ea6f554ec821b3ab7711878ae5f117e838977c92c"
+    },
+    {
+      "path": "documentation/stage_02b_2a_preimplementation_audit.json",
+      "bytes": 40990,
+      "sha256": "2971ee51ee9618c9c093a095398410ecfa77acfc5dd08262e1ce61ba1ac9ea75"
+    },
+    {
+      "path": "documentation/stage_02b_2a_reference_renders.json",
+      "bytes": 1632,
+      "sha256": "ec4c1d773518cac78150c695993e814a1937353ec18670ea5bc457c61b79cddd"
+    },
+    {
+      "path": "documentation/stage_02b_2a_report.md",
+      "bytes": 16535,
+      "sha256": "39e9e8c3096774da273effc47bee30e4f0dc2b61bd2449f24c852935687668e4"
+    },
+    {
+      "path": "documentation/stage_02b_2a_texture_sources.json",
+      "bytes": 1221,
+      "sha256": "15cd5f9975852fd55f380c15a31e41ed7b9c7f8e060b2b8226752987d7414444"
+    },
+    {
+      "path": "documentation/stage_02b_2a_tower_reconciliation.json",
+      "bytes": 3465,
+      "sha256": "5e2e9fe18934cdfc92acd3f078cfc66903b86e0924cb7329d8d80cde61977190"
+    },
+    {
+      "path": "documentation/stage_02b_2a_validation.json",
+      "bytes": 14967,
+      "sha256": "48d834bfb5e4000edbab674a252e3468398ca57dc98e50bc017cd05b412d15d3"
+    },
+    {
+      "path": "scripts/02b2a_asset_qa.py",
+      "bytes": 2593,
+      "sha256": "00ccfeb021b76b29e49893d59c2798c05c4856a41c78353b8c84c2e65bfbbd8b"
+    },
+    {
+      "path": "scripts/02b2a_common.py",
+      "bytes": 4152,
+      "sha256": "d5c5b0fc4f93b705156a96b8d14214b00464cf36a894d147a8beee83e987faba"
+    },
+    {
+      "path": "scripts/02b2a_fit_tower.py",
+      "bytes": 3915,
+      "sha256": "e952bde48863ff06a0ed2c9a4654268b0537a22da74bdbc157cfa0d4f943eccf"
+    },
+    {
+      "path": "scripts/02b2a_generate_architecture.py",
+      "bytes": 7992,
+      "sha256": "58df642cf7ad10ce94e001a4bea52706b8686d0f0cf7ca5986872e94b21dba2b"
+    },
+    {
+      "path": "scripts/02b2a_inspect_landmarks.py",
+      "bytes": 2193,
+      "sha256": "85b19ab4d6cac9c1265cb691b4eb4694e1ab1ead8a02340185885ddf545461f6"
+    },
+    {
+      "path": "scripts/02b2a_materials.py",
+      "bytes": 2841,
+      "sha256": "f58b271fa524441045f26b09e748c2f64b05dd8fb84930154deb41bf856e6ac1"
+    },
+    {
+      "path": "scripts/02b2a_package.py",
+      "bytes": 24121,
+      "sha256": "4d720a177a719130651c07623abd095c6e9c0e4495741261c1d15aebcaab5d68"
+    },
+    {
+      "path": "scripts/02b2a_place_landmarks.py",
+      "bytes": 9829,
+      "sha256": "f03211d1cd9220ca44ffbbbf35eed614600a53b3a9342bfee615d0b78183e18e"
+    },
+    {
+      "path": "scripts/02b2a_portability.py",
+      "bytes": 5950,
+      "sha256": "ba4ef3d5063ccf35f37e1d441868108ed4ed05aa9c085117ef80cd55f0fa8d6d"
+    },
+    {
+      "path": "scripts/02b2a_texture_finish.py",
+      "bytes": 3604,
+      "sha256": "87d288669d7386600f2dfe041c343fe740c9270c35dee09670bb98b979e15963"
+    },
+    {
+      "path": "scripts/02b2a_validate.py",
+      "bytes": 9970,
+      "sha256": "da7019e2952f60f864789279283e7c1e14cd6fa0016849c83db0c1ca6fcbd8a0"
+    },
+    {
+      "path": "scripts/scene_config_stage_02b_2a.json",
+      "bytes": 2801,
+      "sha256": "89f0fed553dc63bed332a030412c9a7369bbf2620f5103dddb54c6e600c87ca7"
+    },
+    {
+      "path": "scripts/scene_config_stage_02b_2a_proposed.json",
+      "bytes": 1609,
+      "sha256": "3c37d97600a3a2d7bc9003b0522d9430ad54992983eeb5b4c90b0d4b46610b3f"
+    }
+  ]
+}

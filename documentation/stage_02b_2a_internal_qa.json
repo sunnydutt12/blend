@@ -1,0 +1,80 @@
+{
+  "renders": [
+    {
+      "camera": "S02B2A_QA_construction_tower",
+      "path": "previews/stage_02b_2a/internal_construction_tower.png",
+      "seconds": 1.1627030220115557,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_QA_construction_crane",
+      "path": "previews/stage_02b_2a/internal_construction_crane.png",
+      "seconds": 0.9964149850129616,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_QA_apartment_facade",
+      "path": "previews/stage_02b_2a/internal_apartment_facade.png",
+      "seconds": 1.5557108680077363,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_QA_balcony_window",
+      "path": "previews/stage_02b_2a/internal_balcony_window.png",
+      "seconds": 1.3379058300051838,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_QA_commercial_shopfront",
+      "path": "previews/stage_02b_2a/internal_commercial_shopfront.png",
+      "seconds": 1.502580892003607,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B2A_QA_glass_curtain_wall",
+      "path": "previews/stage_02b_2a/internal_glass_curtain_wall.png",
+      "seconds": 1.5070309680013452,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    }
+  ],
+  "status": "VISUALLY_INSPECTED_BEFORE_PLACEMENT",
+  "production_lighting_untouched": true,
+  "corrections": [
+    "Recessed facade pane was occluded by backing: backing moved behind glazing, re-rendered and verified.",
+    "Full tower view widened to include crane; shopfront and glass module framed fully."
+  ],
+  "limitations": [
+    "Glass uses opaque thin-pane EEVEE approximation; full refraction/interiors are deferred.",
+    "Neutral QA has a simple world; production surrounding geometry supplies additional visual context."
+  ]
+}
