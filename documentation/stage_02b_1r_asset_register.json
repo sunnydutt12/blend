@@ -1,0 +1,240 @@
+{
+  "stage": "02B-1R",
+  "assets": [
+    {
+      "asset_name": "Poly Haven Asphalt 03 Diffuse",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/asphalt_03",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Charlotte Baglioni",
+        "Dario Barresi"
+      ],
+      "local_path": "textures/polyhaven/asphalt_03/asphalt_03_Diffuse_2k.png",
+      "texture_resolution": [
+        2048,
+        2048
+      ],
+      "physical_tile_m": [
+        2.05,
+        2.05
+      ],
+      "required": true,
+      "intended_use": "Asphalt diffuse/roughness",
+      "modifications": "Source pixels unchanged; metre mapping, rotated blend, desaturation, macro masks and procedural bump in shader; Stage 02B-1R refines existing shader grain/roughness; source file unchanged",
+      "bytes": 23209080,
+      "sha256": "acb2fa9219e539ea14e4b53368b17b99d964b775bfc358b3e08e530b78924a74"
+    },
+    {
+      "asset_name": "Poly Haven Asphalt 03 Rough",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/asphalt_03",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Charlotte Baglioni",
+        "Dario Barresi"
+      ],
+      "local_path": "textures/polyhaven/asphalt_03/asphalt_03_Rough_2k.png",
+      "texture_resolution": [
+        2048,
+        2048
+      ],
+      "physical_tile_m": [
+        2.05,
+        2.05
+      ],
+      "required": true,
+      "intended_use": "Asphalt diffuse/roughness",
+      "modifications": "Source pixels unchanged; metre mapping, rotated blend, desaturation, macro masks and procedural bump in shader; Stage 02B-1R refines existing shader grain/roughness; source file unchanged",
+      "bytes": 10258289,
+      "sha256": "e8fc11f96eeaf19b09f0350ad4a56c9b989bd4d4f263832981852f869825a495"
+    },
+    {
+      "asset_name": "Poly Haven Asphalt 03 Displacement",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/asphalt_03",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Charlotte Baglioni",
+        "Dario Barresi"
+      ],
+      "local_path": "textures/polyhaven/asphalt_03/asphalt_03_Displacement_2k.png",
+      "texture_resolution": [
+        2048,
+        2048
+      ],
+      "physical_tile_m": [
+        2.05,
+        2.05
+      ],
+      "required": false,
+      "intended_use": "Downloaded optional map, not used or required; excluded from Git",
+      "modifications": "Source pixels unchanged; metre mapping, rotated blend, desaturation, macro masks and procedural bump in shader",
+      "bytes": 6485766,
+      "sha256": "4fe1ffbe12f600e6ee3585b80624e1beeed5a158accfa87e3c73c28223c1d365"
+    },
+    {
+      "asset_name": "Poly Haven Asphalt 03 nor_gl",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/asphalt_03",
+      "licence": "CC0-1.0",
+      "authors": [
+        "Charlotte Baglioni",
+        "Dario Barresi"
+      ],
+      "local_path": "textures/polyhaven/asphalt_03/asphalt_03_nor_gl_2k.png",
+      "texture_resolution": [
+        2048,
+        2048
+      ],
+      "physical_tile_m": [
+        2.05,
+        2.05
+      ],
+      "required": false,
+      "intended_use": "Downloaded optional map, not used or required; excluded from Git",
+      "modifications": "Source pixels unchanged; metre mapping, rotated blend, desaturation, macro masks and procedural bump in shader",
+      "bytes": 22958354,
+      "sha256": "dd79099053896af558c3e99568b34a4677f613764c9da8676ae412d66c8ef01c"
+    },
+    {
+      "asset_name": "Dry asphalt",
+      "source": "Project-authored procedural asset",
+      "source_url": null,
+      "licence": "Project-authored; no third-party asset licence dependency",
+      "local_path": "scripts/02b1_materials.py",
+      "texture_resolution": null,
+      "intended_use": "World-metre variation, tyre wear; wetness control zero",
+      "modifications": "Reference-informed, physical dimensions estimated"
+    },
+    {
+      "asset_name": "Road paint",
+      "source": "Project-authored procedural asset",
+      "source_url": null,
+      "licence": "Project-authored; no third-party asset licence dependency",
+      "local_path": "scripts/02b1_materials.py",
+      "texture_resolution": null,
+      "intended_use": "Non-emissive worn white, 2mm geometric layer",
+      "modifications": "Reference-informed, physical dimensions estimated"
+    },
+    {
+      "asset_name": "Civil concrete",
+      "source": "Project-authored procedural asset",
+      "source_url": null,
+      "licence": "Project-authored; no third-party asset licence dependency",
+      "local_path": "scripts/02b1_materials.py",
+      "texture_resolution": null,
+      "intended_use": "Deck, supports, pavement; procedural surface pores",
+      "modifications": "Reference-informed, physical dimensions estimated"
+    },
+    {
+      "asset_name": "Painted concrete",
+      "source": "Project-authored procedural asset",
+      "source_url": null,
+      "licence": "Project-authored; no third-party asset licence dependency",
+      "local_path": "scripts/02b1_materials.py",
+      "texture_resolution": null,
+      "intended_use": "World-space 2m black/white period, chips and grime",
+      "modifications": "Reference-informed, physical dimensions estimated"
+    },
+    {
+      "asset_name": "Galvanised steel",
+      "source": "Project-authored procedural asset",
+      "source_url": null,
+      "licence": "Project-authored; no third-party asset licence dependency",
+      "local_path": "scripts/02b1_materials.py",
+      "texture_resolution": null,
+      "intended_use": "Streetlights, lattice structures",
+      "modifications": "Reference-informed, physical dimensions estimated"
+    },
+    {
+      "asset_name": "Infrastructure geometry",
+      "source": "Project-authored procedural asset",
+      "source_url": null,
+      "licence": "Project-authored; no third-party asset licence dependency",
+      "local_path": "scripts/02b1_infrastructure.py",
+      "texture_resolution": null,
+      "intended_use": "Barrier modules, streetlights, towers, simplified colliders",
+      "modifications": "Reference-informed, physical dimensions estimated"
+    }
+  ],
+  "library": "assets/environment/stage_02b_1r/infrastructure_materials.blend",
+  "required_external_files": [
+    "textures/polyhaven/asphalt_03/asphalt_03_Diffuse_2k.png",
+    "textures/polyhaven/asphalt_03/asphalt_03_Rough_2k.png"
+  ],
+  "restore": "All required maps are committed: clone/download the repository preserving its structure. No excluded dependency is required. Optional source maps may be restored through Blender MCP import_asset(source=polyhaven,id=asphalt_03,asset_type=textures,resolution=2k,file_format=png), exporting packed image bytes to the local texture folder.",
+  "packing": "Optional transfer copy: open the review scene, File > External Data > Pack Resources, then Save As a NEW filename outside approved checkpoints. Required maps use //../../textures/... from scenes/work; library paths are remapped relative to its directory.",
+  "paid_assets": false,
+  "additional_providers_enabled": false,
+  "refinement_script": "scripts/02b1r_materials.py",
+  "refinement_notes": {
+    "materials": {
+      "S02B1_Asphalt_Dry": {
+        "coordinates": "world metres",
+        "physical_tile_size_m": 2.05,
+        "wetness": 0.0,
+        "aggregate_bump_depth_m": 0.0008,
+        "stage02b1r_refined": true,
+        "micro_cavity_depth_m": 0,
+        "coordinate_warp_uv_max": 0,
+        "stage02b1r_version": 2
+      },
+      "S02B1_Asphalt_Maintenance": {
+        "coordinates": "world metres",
+        "physical_tile_size_m": 2.05,
+        "wetness": 0.0,
+        "aggregate_bump_depth_m": 0.0008,
+        "stage02b1r_refined": true,
+        "micro_cavity_depth_m": 0,
+        "coordinate_warp_uv_max": 0,
+        "stage02b1r_version": 2
+      },
+      "S02B1_Cable": {
+        "coordinates": "world metres"
+      },
+      "S02B1_Civil_Concrete": {
+        "coordinates": "world metres",
+        "stripe_period_m": 0,
+        "weathering": "world-space continuous, no per-module tile reset",
+        "stage02b1r_refined": true,
+        "micro_bump_depth_m": 0.00045,
+        "macro_colour_range": "0.325..0.375 linear, muted warm grey"
+      },
+      "S02B1_Galvanised_Steel": {
+        "coordinates": "world metres"
+      },
+      "S02B1_Housing": {
+        "coordinates": "world metres"
+      },
+      "S02B1_Insulator": {
+        "coordinates": "world metres"
+      },
+      "S02B1_Joint": {
+        "coordinates": "world metres"
+      },
+      "S02B1_Lens": {
+        "coordinates": "world metres",
+        "emission_control": 0.0
+      },
+      "S02B1_Painted_Barrier": {
+        "coordinates": "world metres",
+        "stripe_period_m": 2,
+        "weathering": "world-space continuous, no per-module tile reset",
+        "stage02b1r_refined": true,
+        "micro_bump_depth_m": 0.00045,
+        "macro_colour_range": "0.325..0.375 linear, muted warm grey"
+      },
+      "S02B1_Road_Paint": {
+        "coordinates": "world metres",
+        "visual_edge_irregularity_max_m": 0.001,
+        "geometry_unchanged": true
+      }
+    },
+    "new_textures": 0,
+    "geometry_sha256": "68c34630a258a34f5980a0c956ba812fdf5f0ab667f21b7f40a6fd30efdce53b",
+    "wetness": 0,
+    "production_lighting_unchanged": true
+  },
+  "dependencies_unchanged": true
+}

@@ -1,0 +1,55 @@
+{
+  "images": [
+    {
+      "name": "0.png",
+      "path": "//../../scenes/work/../../scenes/work/../../references/0.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "1.png",
+      "path": "//../../scenes/work/../../scenes/work/../../references/1.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "2.png",
+      "path": "//../../scenes/work/../../scenes/work/../../references/2.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "3.png",
+      "path": "//../../scenes/work/../../scenes/work/../../references/3.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "4.png",
+      "path": "//../../scenes/work/../../scenes/work/../../references/4.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "5.png",
+      "path": "//../../scenes/work/../../scenes/work/../../references/5.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "asphalt_03_Diffuse",
+      "path": "//../../scenes/work/../../scenes/work/../../textures/polyhaven/asphalt_03/asphalt_03_Diffuse_2k.png",
+      "exists": true,
+      "packed": false
+    },
+    {
+      "name": "asphalt_03_Rough",
+      "path": "//../../scenes/work/../../scenes/work/../../textures/polyhaven/asphalt_03/asphalt_03_Rough_2k.png",
+      "exists": true,
+      "packed": false
+    }
+  ],
+  "missing": [],
+  "passed": true,
+  "method": "Opened a relocated scene with copied references and unchanged required textures under /tmp; restored final production file afterward"
+}

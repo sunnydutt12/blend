@@ -1,0 +1,68 @@
+{
+  "materials": {
+    "S02B1_Asphalt_Dry": {
+      "coordinates": "world metres",
+      "physical_tile_size_m": 2.05,
+      "wetness": 0.0,
+      "aggregate_bump_depth_m": 0.0008,
+      "stage02b1r_refined": true,
+      "micro_cavity_depth_m": 0,
+      "coordinate_warp_uv_max": 0,
+      "stage02b1r_version": 2
+    },
+    "S02B1_Asphalt_Maintenance": {
+      "coordinates": "world metres",
+      "physical_tile_size_m": 2.05,
+      "wetness": 0.0,
+      "aggregate_bump_depth_m": 0.0008,
+      "stage02b1r_refined": true,
+      "micro_cavity_depth_m": 0,
+      "coordinate_warp_uv_max": 0,
+      "stage02b1r_version": 2
+    },
+    "S02B1_Cable": {
+      "coordinates": "world metres"
+    },
+    "S02B1_Civil_Concrete": {
+      "coordinates": "world metres",
+      "stripe_period_m": 0,
+      "weathering": "world-space continuous, no per-module tile reset",
+      "stage02b1r_refined": true,
+      "micro_bump_depth_m": 0.00045,
+      "macro_colour_range": "0.325..0.375 linear, muted warm grey"
+    },
+    "S02B1_Galvanised_Steel": {
+      "coordinates": "world metres"
+    },
+    "S02B1_Housing": {
+      "coordinates": "world metres"
+    },
+    "S02B1_Insulator": {
+      "coordinates": "world metres"
+    },
+    "S02B1_Joint": {
+      "coordinates": "world metres"
+    },
+    "S02B1_Lens": {
+      "coordinates": "world metres",
+      "emission_control": 0.0
+    },
+    "S02B1_Painted_Barrier": {
+      "coordinates": "world metres",
+      "stripe_period_m": 2,
+      "weathering": "world-space continuous, no per-module tile reset",
+      "stage02b1r_refined": true,
+      "micro_bump_depth_m": 0.00045,
+      "macro_colour_range": "0.325..0.375 linear, muted warm grey"
+    },
+    "S02B1_Road_Paint": {
+      "coordinates": "world metres",
+      "visual_edge_irregularity_max_m": 0.001,
+      "geometry_unchanged": true
+    }
+  },
+  "new_textures": 0,
+  "geometry_sha256": "68c34630a258a34f5980a0c956ba812fdf5f0ab667f21b7f40a6fd30efdce53b",
+  "wetness": 0,
+  "production_lighting_unchanged": true
+}

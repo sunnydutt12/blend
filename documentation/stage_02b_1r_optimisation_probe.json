@@ -1,0 +1,11 @@
+{
+  "camera": "REF_00_Oblique_Aerial",
+  "path": "previews/stage_02b_1r/optimisation_probe.png",
+  "seconds": 19.7224425120221,
+  "resolution": [
+    960,
+    540
+  ],
+  "samples": 32,
+  "engine": "BLENDER_EEVEE_NEXT"
+}

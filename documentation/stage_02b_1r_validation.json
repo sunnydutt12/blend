@@ -1,0 +1,353 @@
+{
+  "objects": 4971,
+  "unique_meshes": 168,
+  "evaluated_visible_triangles": 937509,
+  "unique_materials": 19,
+  "texture_images": 2,
+  "texture_gpu_estimate_bytes": 178956970.66666666,
+  "texture_cpu_float_buffer_upper_bytes": 134217728,
+  "device": {
+    "renderer": "Metal API",
+    "vendor": "AMD Radeon Pro 5500M",
+    "backend": "METAL"
+  },
+  "engine": "BLENDER_EEVEE_NEXT",
+  "blender": "4.5.17 LTS",
+  "checks_before": {
+    "full_geometry_digest_unchanged": true,
+    "all_reference_camera_settings_unchanged": true,
+    "neutral_production_lighting_unchanged": true,
+    "source_v005_sha256_unchanged": true,
+    "approved_v009_sha256_unchanged": true,
+    "six_lanes": true,
+    "four_dashed_divider_rows": true,
+    "wetness_zero": true,
+    "streetlights_off": true,
+    "no_emission": true,
+    "no_animation_or_physics": true,
+    "missing_images_absent": true,
+    "temporary_lighting_removed": true
+  },
+  "reference_renders": [
+    {
+      "camera": "REF_00_Oblique_Aerial",
+      "path": "previews/stage_02b_1r/ref_00.png",
+      "seconds": 4.975377836992266,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_01_Lower_Axial",
+      "path": "previews/stage_02b_1r/ref_01.png",
+      "seconds": 5.557681712001795,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_02_Higher_Wide",
+      "path": "previews/stage_02b_1r/ref_02.png",
+      "seconds": 6.100358538009459,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_03_Centred_Axial",
+      "path": "previews/stage_02b_1r/ref_03.png",
+      "seconds": 6.013154529995518,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_04_Top_Down_90deg",
+      "path": "previews/stage_02b_1r/ref_04.png",
+      "seconds": 6.276341471995693,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_05_Opposite_Direction",
+      "path": "previews/stage_02b_1r/ref_05.png",
+      "seconds": 6.031893495004624,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_04P_Top_Down_Perspective",
+      "path": "previews/stage_02b_1r/ref_04p.png",
+      "seconds": 5.973565994005185,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    }
+  ],
+  "detail_renders": [
+    {
+      "camera": "REF_00_Oblique_Aerial",
+      "path": "previews/stage_02b_1r/detail_aerial_road.png",
+      "seconds": 7.17417842100258,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1R_Medium",
+      "path": "previews/stage_02b_1r/detail_medium_road.png",
+      "seconds": 7.59239654999692,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1_DETAIL_Driver_Eye",
+      "path": "previews/stage_02b_1r/detail_driver_eye.png",
+      "seconds": 7.757537008001236,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1_DETAIL_Bumper_Height",
+      "path": "previews/stage_02b_1r/detail_bumper_height.png",
+      "seconds": 8.127491466002539,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1R_Extreme_Asphalt",
+      "path": "previews/stage_02b_1r/detail_asphalt_extreme.png",
+      "seconds": 7.512182373000542,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1_DETAIL_Lane_Marking",
+      "path": "previews/stage_02b_1r/detail_paint_close.png",
+      "seconds": 6.951300810993416,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1_DETAIL_Outer_Barrier",
+      "path": "previews/stage_02b_1r/detail_outer_barrier.png",
+      "seconds": 7.093681246013148,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1_DETAIL_Central_Divider",
+      "path": "previews/stage_02b_1r/detail_central_divider.png",
+      "seconds": 7.58414800700848,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1_DETAIL_Lamp_Housing",
+      "path": "previews/stage_02b_1r/detail_streetlight_housing.png",
+      "seconds": 5.85621909701149,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1_DETAIL_Transmission",
+      "path": "previews/stage_02b_1r/detail_transmission_tower.png",
+      "seconds": 5.94921429399983,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1_DETAIL_Transmission_Insulator",
+      "path": "previews/stage_02b_1r/detail_transmission_insulator.png",
+      "seconds": 4.3947807070217095,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1_DETAIL_Underside_Piers",
+      "path": "previews/stage_02b_1r/detail_underside.png",
+      "seconds": 6.012465678999433,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "S02B1_DETAIL_Concrete_Support",
+      "path": "previews/stage_02b_1r/detail_concrete_support.png",
+      "seconds": 5.816833593999036,
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    }
+  ],
+  "directional_validation": {
+    "settings": {
+      "world_color": [
+        0.6299999952316284,
+        0.699999988079071,
+        0.800000011920929,
+        1.0
+      ],
+      "world_strength": 0.18000000715255737,
+      "lights": [
+        {
+          "name": "S02B1R_Directional_Test_Sun",
+          "kind": "SUN",
+          "energy": 3.0,
+          "angle": 0.009250245057046413,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.9075711965560913,
+            -0.20943951606750488,
+            -0.6108652353286743
+          ]
+        }
+      ],
+      "raytracing": true,
+      "samples": 64,
+      "temporary_only": true
+    },
+    "renders": [
+      {
+        "camera": "S02B1_DETAIL_Driver_Eye",
+        "path": "previews/stage_02b_1r/daylight_road_barriers.png",
+        "seconds": 7.062798372993711,
+        "resolution": [
+          1280,
+          720
+        ],
+        "samples": 64,
+        "engine": "BLENDER_EEVEE_NEXT"
+      },
+      {
+        "camera": "S02B1_DETAIL_Lane_Marking",
+        "path": "previews/stage_02b_1r/daylight_asphalt_paint.png",
+        "seconds": 7.341725042002508,
+        "resolution": [
+          1280,
+          720
+        ],
+        "samples": 64,
+        "engine": "BLENDER_EEVEE_NEXT"
+      },
+      {
+        "camera": "S02B1R_Streetlight_Base",
+        "path": "previews/stage_02b_1r/daylight_streetlight_concrete.png",
+        "seconds": 8.788172672997462,
+        "resolution": [
+          1280,
+          720
+        ],
+        "samples": 64,
+        "engine": "BLENDER_EEVEE_NEXT"
+      }
+    ]
+  },
+  "checks_after": {
+    "full_geometry_digest_unchanged": true,
+    "all_reference_camera_settings_unchanged": true,
+    "neutral_production_lighting_unchanged": true,
+    "source_v005_sha256_unchanged": true,
+    "approved_v009_sha256_unchanged": true,
+    "six_lanes": true,
+    "four_dashed_divider_rows": true,
+    "wetness_zero": true,
+    "streetlights_off": true,
+    "no_emission": true,
+    "no_animation_or_physics": true,
+    "missing_images_absent": true,
+    "temporary_lighting_removed": true
+  },
+  "scene": "scenes/work/s02b1r_infrastructure_v005.blend",
+  "blend_bytes": 742357,
+  "material_nodes": {
+    "S02B1_Asphalt_Dry": 111,
+    "S02B1_Asphalt_Maintenance": 112,
+    "S02B1_Cable": 6,
+    "S02B1_Civil_Concrete": 34,
+    "S02B1_Galvanised_Steel": 11,
+    "S02B1_Housing": 6,
+    "S02B1_Insulator": 6,
+    "S02B1_Joint": 3,
+    "S02B1_Lens": 6,
+    "S02B1_Painted_Barrier": 43,
+    "S02B1_Road_Paint": 52
+  },
+  "production_raytracing": false
+}

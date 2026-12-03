@@ -1,0 +1,332 @@
+{
+  "objects": 4968,
+  "unique_meshes": 168,
+  "evaluated_visible_triangles": 937509,
+  "unique_materials": 19,
+  "texture_images": 2,
+  "texture_gpu_estimate_bytes": 178956970.66666666,
+  "texture_cpu_float_buffer_upper_bytes": 134217728,
+  "device": {
+    "renderer": "Metal API",
+    "vendor": "AMD Radeon Pro 5500M",
+    "backend": "METAL"
+  },
+  "engine": "BLENDER_EEVEE_NEXT",
+  "blender": "4.5.17 LTS",
+  "geometry_sha256": "68c34630a258a34f5980a0c956ba812fdf5f0ab667f21b7f40a6fd30efdce53b",
+  "cameras": [
+    {
+      "name": "REF_00_Oblique_Aerial",
+      "position": [
+        -14.864131927490234,
+        -212.34019470214844,
+        21.38611602783203
+      ],
+      "rotation": [
+        1.3096674680709839,
+        -0.019322142004966736,
+        -0.2873651385307312
+      ],
+      "type": "PERSP",
+      "lens_mm": 29.409088134765625,
+      "ortho_scale": 6.0,
+      "shift_x": -0.11281807720661163,
+      "shift_y": 0.18000000715255737
+    },
+    {
+      "name": "REF_01_Lower_Axial",
+      "position": [
+        -1.3438304662704468,
+        -218.91329956054688,
+        18.21673011779785
+      ],
+      "rotation": [
+        1.5557962656021118,
+        0.004311068914830685,
+        -0.13661547005176544
+      ],
+      "type": "PERSP",
+      "lens_mm": 25.024734497070312,
+      "ortho_scale": 6.0,
+      "shift_x": -0.11999999731779099,
+      "shift_y": -0.09729506820440292
+    },
+    {
+      "name": "REF_02_Higher_Wide",
+      "position": [
+        -0.6761182546615601,
+        -198.4074249267578,
+        30.839296340942383
+      ],
+      "rotation": [
+        1.5557935237884521,
+        0.019997751340270042,
+        -0.06453122943639755
+      ],
+      "type": "PERSP",
+      "lens_mm": 21.492998123168945,
+      "ortho_scale": 6.0,
+      "shift_x": -0.05958608537912369,
+      "shift_y": -0.13872511684894562
+    },
+    {
+      "name": "REF_03_Centred_Axial",
+      "position": [
+        0.0,
+        -227.03196716308594,
+        19.5
+      ],
+      "rotation": [
+        1.5307008028030396,
+        -0.0,
+        0.0
+      ],
+      "type": "PERSP",
+      "lens_mm": 30.567724227905273,
+      "ortho_scale": 6.0,
+      "shift_x": 0.009999999776482582,
+      "shift_y": -0.05139937624335289
+    },
+    {
+      "name": "REF_04_Top_Down_90deg",
+      "position": [
+        0.7484610080718994,
+        -41.21723937988281,
+        150.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -1.570796251296997
+      ],
+      "type": "ORTHO",
+      "lens_mm": 50.0,
+      "ortho_scale": 171.0,
+      "shift_x": 0.0,
+      "shift_y": 0.0
+    },
+    {
+      "name": "REF_05_Opposite_Direction",
+      "position": [
+        0.3232348561286926,
+        -88.5645751953125,
+        25.311735153198242
+      ],
+      "rotation": [
+        1.555793285369873,
+        0.019997835159301758,
+        3.101292610168457
+      ],
+      "type": "PERSP",
+      "lens_mm": 21.70508575439453,
+      "ortho_scale": 6.0,
+      "shift_x": -0.011675863526761532,
+      "shift_y": -0.08940096944570541
+    },
+    {
+      "name": "REF_04P_Top_Down_Perspective",
+      "position": [
+        0.7484610080718994,
+        -41.21723937988281,
+        240.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -1.5707963705062866
+      ],
+      "type": "PERSP",
+      "lens_mm": 48.842105865478516,
+      "ortho_scale": 6.0,
+      "shift_x": 0.0,
+      "shift_y": 0.0
+    }
+  ],
+  "lighting": {
+    "world_color": [
+      0.550000011920929,
+      0.6499999761581421,
+      0.75,
+      1.0
+    ],
+    "world_strength": 0.6499999761581421,
+    "lights": [
+      {
+        "name": "S02A_Daylight_Sun",
+        "kind": "SUN",
+        "energy": 2.0,
+        "angle": 0.15000000596046448,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.48869219422340393,
+          -0.4363323152065277,
+          -0.6108652353286743
+        ]
+      }
+    ]
+  },
+  "source_sha256": "18e103f7651de2b05ca1a417e36401fbde5d00843f6d2c50d49bc7d24089aa0b",
+  "renders": [
+    {
+      "camera": "REF_00_Oblique_Aerial",
+      "path": "previews/stage_02b_1r/baseline_00.png",
+      "seconds": 4.94786478401511,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_01_Lower_Axial",
+      "path": "previews/stage_02b_1r/baseline_01.png",
+      "seconds": 4.059697659977246,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_02_Higher_Wide",
+      "path": "previews/stage_02b_1r/baseline_02.png",
+      "seconds": 4.0460012139810715,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_03_Centred_Axial",
+      "path": "previews/stage_02b_1r/baseline_03.png",
+      "seconds": 4.096612551016733,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_04_Top_Down_90deg",
+      "path": "previews/stage_02b_1r/baseline_04.png",
+      "seconds": 4.07026633399073,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_05_Opposite_Direction",
+      "path": "previews/stage_02b_1r/baseline_05.png",
+      "seconds": 4.720480398013024,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_04P_Top_Down_Perspective",
+      "path": "previews/stage_02b_1r/baseline_04p.png",
+      "seconds": 4.928141918004258,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    }
+  ],
+  "initial_renders": [
+    {
+      "camera": "REF_00_Oblique_Aerial",
+      "path": "previews/stage_02b_1r/baseline_00.png",
+      "seconds": 1.7630689840007108,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_01_Lower_Axial",
+      "path": "previews/stage_02b_1r/baseline_01.png",
+      "seconds": 1.6000745439960156,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_02_Higher_Wide",
+      "path": "previews/stage_02b_1r/baseline_02.png",
+      "seconds": 1.5541839490178972,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_03_Centred_Axial",
+      "path": "previews/stage_02b_1r/baseline_03.png",
+      "seconds": 1.585121448006248,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_04_Top_Down_90deg",
+      "path": "previews/stage_02b_1r/baseline_04.png",
+      "seconds": 1.6669347679999191,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_05_Opposite_Direction",
+      "path": "previews/stage_02b_1r/baseline_05.png",
+      "seconds": 1.658986469003139,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_04P_Top_Down_Perspective",
+      "path": "previews/stage_02b_1r/baseline_04p.png",
+      "seconds": 1.6949800919974223,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    }
+  ],
+  "timing_note": "Baseline rechecked after the material experiment, with the v005 file reopened; same cameras, resolution and samples as final comparison."
+}

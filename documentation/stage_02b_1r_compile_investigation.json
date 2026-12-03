@@ -1,0 +1,162 @@
+{
+  "reference_renders": [
+    {
+      "camera": "REF_00_Oblique_Aerial",
+      "path": "previews/stage_02b_1r/ref_00.png",
+      "seconds": 148.87368618897744,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_01_Lower_Axial",
+      "path": "previews/stage_02b_1r/ref_01.png",
+      "seconds": 22.303785786003573,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_02_Higher_Wide",
+      "path": "previews/stage_02b_1r/ref_02.png",
+      "seconds": 4.147023926023394,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_03_Centred_Axial",
+      "path": "previews/stage_02b_1r/ref_03.png",
+      "seconds": 4.136493747995701,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_04_Top_Down_90deg",
+      "path": "previews/stage_02b_1r/ref_04.png",
+      "seconds": 4.125444965000497,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_05_Opposite_Direction",
+      "path": "previews/stage_02b_1r/ref_05.png",
+      "seconds": 4.285832706984365,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    },
+    {
+      "camera": "REF_04P_Top_Down_Perspective",
+      "path": "previews/stage_02b_1r/ref_04p.png",
+      "seconds": 4.3018397909763735,
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32,
+      "engine": "BLENDER_EEVEE_NEXT"
+    }
+  ],
+  "directional_validation": {
+    "settings": {
+      "world_color": [
+        0.6299999952316284,
+        0.699999988079071,
+        0.800000011920929,
+        1.0
+      ],
+      "world_strength": 0.18000000715255737,
+      "lights": [
+        {
+          "name": "S02B1R_Directional_Test_Sun",
+          "kind": "SUN",
+          "energy": 3.0,
+          "angle": 0.009250245057046413,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.9075711965560913,
+            -0.20943951606750488,
+            -0.6108652353286743
+          ]
+        }
+      ],
+      "raytracing": true,
+      "samples": 64,
+      "temporary_only": true
+    },
+    "renders": [
+      {
+        "camera": "S02B1_DETAIL_Driver_Eye",
+        "path": "previews/stage_02b_1r/daylight_road_barriers.png",
+        "seconds": 69.53869028200279,
+        "resolution": [
+          1280,
+          720
+        ],
+        "samples": 64,
+        "engine": "BLENDER_EEVEE_NEXT"
+      },
+      {
+        "camera": "S02B1_DETAIL_Lane_Marking",
+        "path": "previews/stage_02b_1r/daylight_asphalt_paint.png",
+        "seconds": 8.120203443977516,
+        "resolution": [
+          1280,
+          720
+        ],
+        "samples": 64,
+        "engine": "BLENDER_EEVEE_NEXT"
+      },
+      {
+        "camera": "S02B1R_Streetlight_Base",
+        "path": "previews/stage_02b_1r/daylight_streetlight_concrete.png",
+        "seconds": 8.089832942001522,
+        "resolution": [
+          1280,
+          720
+        ],
+        "samples": 64,
+        "engine": "BLENDER_EEVEE_NEXT"
+      }
+    ]
+  },
+  "material_nodes": {
+    "S02B1_Asphalt_Dry": 118,
+    "S02B1_Asphalt_Maintenance": 119,
+    "S02B1_Cable": 6,
+    "S02B1_Civil_Concrete": 34,
+    "S02B1_Galvanised_Steel": 11,
+    "S02B1_Housing": 6,
+    "S02B1_Insulator": 6,
+    "S02B1_Joint": 3,
+    "S02B1_Lens": 6,
+    "S02B1_Painted_Barrier": 43,
+    "S02B1_Road_Paint": 52
+  },
+  "note": "Initial experimental nested-bump/warped-UV shader. MCP call timed out at 300 seconds but Blender completed and saved normally. These shaders are simplified for the delivered revision."
+}
