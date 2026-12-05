@@ -26,3 +26,7 @@ textures/polyhaven/asphalt_03/*_nor_gl_*.png
 # Local repeated timing/probe images; JSON timings and final review views are tracked.
 previews/stage_02b_2a/benchmark_*.png
 previews/stage_02b_2a/probe_*.png
+
+# Production working binaries include high-resolution imported vehicle candidates.
+# Keep them locally; the final self-contained transfer package is delivered separately.
+scenes/work/production_cinematic_v*.blend

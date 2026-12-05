@@ -1,0 +1,17 @@
+# Production sequence checkpoint
+
+Stage 02B-2A v006 and Git checkpoint a1ec73aa0b67e14df5db21686297e9c77de179aa are the accepted production foundation. Standalone Stages 02B-2B, 02B-2C and 02B-2D are cancelled per the accelerated production brief. Historical plans and checkpoints remain intact; their collision scope and approval requirements do not govern this production stage. No accident sequence is included.
+
+Working scene: `scenes/work/production_cinematic_v002.blend`. This is **not render-ready**. The accepted v006 file was not overwritten. Blender 4.5.17 LTS and MCP responded successfully (add-on protocol 17, server expects 18; executed calls succeeded).
+
+Completed: separate versioned scene; imported vehicle candidates with packed images; five animated camera drafts and timeline camera cuts at 1, 145, 337, 529 and 769; two editable continuous path rigs in the outer-left lane X=-9.4 m, road surface Z=8.03 m; 72 km/h truck path and 78 km/h SUV path; 24 fps, frames 1–960, 1920×1080 EEVEE settings, PNG output `//renders/final/frame_`, motion blur and ray tracing enabled. Daylight source is disabled and a low-strength midnight world is established, pending lighting validation. Standalone stages are marked cancelled in scene metadata.
+
+Ten cut-boundary samples verified camera switching, continuous root motion and centre-to-centre vehicle separation decreasing from 120 m to 53.40 m. These are path-root checks, **not** final vehicle intersection or wheel validation. Vehicle candidates remain excluded in both viewport and render, unattached to the paths. Camera composition is provisional until final vehicles and weather are integrated. No render has been executed.
+
+Critical pending decision: the selected Isuzu TX has a long bonnet and a shallow bed. It does not match the modern cab-over dumper reference. A replacement search requires the user's response because the asset picker expressly instructed the agent to retain the selected result unless the user asks otherwise. The user has been asked to permit a matching cab-over replacement search, request a reference-led rebuild, or explicitly accept the vintage silhouette. Do not silently substitute it as the final truck.
+
+Remaining: reference-matched truck; Thar quality and component checks; vehicle materials, RHD, lighting, plates, rigs, wheel rotation and suspension; actual-camera environment finishing and vegetation; wet surfaces, puddles, haze, rain, splashes and movement-linked tyre spray; visual camera validation; five test stills; portable final package and relocated render validation; final render instructions, size and transfer archive. No complete animation render is authorised on the development Mac.
+
+The existing untracked `production/README_RENDER.md` and `production/scripts/render_sequence.py` were inspected and left unchanged. They are not represented as finished delivery files. The new `production/Iskcon_Bridge_Final_Production/` folder is only a scaffold with checkpoint data and candidate credits; it is not yet a transfer package.
+
+Reproduction: start at the accepted v006 foundation, save a new production v001, import the documented candidates through MCP, group/rename them as in the live scene, then run `scripts/production_01_sequence.py` once. The script deliberately refuses a different file or an already-created sequence collection. It packs resources, creates v002, writes trajectory evidence and never renders. Imports are preserved in the saved v002 scene.
