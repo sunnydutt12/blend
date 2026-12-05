@@ -30,3 +30,9 @@ previews/stage_02b_2a/probe_*.png
 # Production working binaries include high-resolution imported vehicle candidates.
 # Keep them locally; the final self-contained transfer package is delivered separately.
 scenes/work/production_cinematic_v*.blend
+production/vehicle_sources_v*.blend
+production/Mahindra Thar 3D Model.blend
+production/vehicle_sources_free/
+production/Iskcon_Bridge_Final_Production/*.blend
+production/Iskcon_Bridge_Final_Production/assets/**/*.blend
+production/Iskcon_Bridge_Final_Production_*.zip

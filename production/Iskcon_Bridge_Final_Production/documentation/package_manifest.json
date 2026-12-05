@@ -1,0 +1,62 @@
+{
+  "status": "PORTABLE_TECHNICAL_CANDIDATE_VISUAL_TARGET_PENDING",
+  "scene": "Iskcon_Bridge_Final.blend",
+  "scene_sha256": "5dcd23ffde2dff7f729edbb6d286eda1f1c89d22931373eeed206fe9af498f0f",
+  "scene_bytes": 107765603,
+  "free_assets_only": true,
+  "full_animation_rendered": false,
+  "representative_stills": [
+    {
+      "frame": 72,
+      "path": "previews/shot01_f0072.png",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32
+    },
+    {
+      "frame": 240,
+      "path": "previews/shot02_f0240.png",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32
+    },
+    {
+      "frame": 430,
+      "path": "previews/shot03_f0430.png",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 8
+    },
+    {
+      "frame": 648,
+      "path": "previews/shot04_f0648.png",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32
+    },
+    {
+      "frame": 864,
+      "path": "previews/shot05_f0864.png",
+      "resolution": [
+        960,
+        540
+      ],
+      "samples": 32
+    }
+  ],
+  "preview_note": "Frame 430 is the final relocated scene test. Other representative stills precede the camera-pointer culling correction; that correction changes vegetation visibility at cuts, not vehicle geometry, materials or lighting. Culling was independently checked at 14 timeline frames and in out-of-order cut samples.",
+  "relocation_render_seconds": 20.181,
+  "relocation_samples": 8,
+  "packed_used_images": 38,
+  "technical_validation": "documentation/validation_report.json",
+  "visual_fidelity_certified": false,
+  "windows_linux_tested": false
+}

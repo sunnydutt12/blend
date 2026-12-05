@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "frames": [
+    648,
+    864
+  ],
+  "completed": [
+    {
+      "frame": 648,
+      "shot": 4,
+      "file": "shot04_f0648.png",
+      "seconds": 87.064
+    },
+    {
+      "frame": 864,
+      "shot": 5,
+      "file": "shot05_f0864.png",
+      "seconds": 55.651
+    }
+  ],
+  "current_frame": 864
+}

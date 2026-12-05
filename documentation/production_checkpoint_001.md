@@ -1,5 +1,9 @@
 # Production sequence checkpoint
 
+Current milestone (5 December 2026): the free Aakash Damare Thar and vinish.dev tipper replace the earlier vehicle candidates. The Thar has a corrected 2.4485m wheelbase, wet black materials and a rear spare; the truck uses adapted two-axle proportions with an empty bed. Both retain continuous paths, distance-driven wheels, lamps, RHD driver representations and spray. Camera-four framing and black-body reflection fill were corrected. Fixed camera targets now make vegetation culling update at every cut and for out-of-order frames. The current scene is `production/Iskcon_Bridge_Final_Production/Iskcon_Bridge_Final.blend`; all used images are packed and no linked library or simulation cache is required. The accompanying validation report is authoritative for the latest relocation test. This remains a visual-quality candidate, not a certified live-action master. All assets used are free; no purchase or paid generation was used. Earlier foundation and development checkpoints are preserved.
+
+## Historical initial checkpoint
+
 Stage 02B-2A v006 and Git checkpoint a1ec73aa0b67e14df5db21686297e9c77de179aa are the accepted production foundation. Standalone Stages 02B-2B, 02B-2C and 02B-2D are cancelled per the accelerated production brief. Historical plans and checkpoints remain intact; their collision scope and approval requirements do not govern this production stage. No accident sequence is included.
 
 Working scene: `scenes/work/production_cinematic_v002.blend`. This is **not render-ready**. The accepted v006 file was not overwritten. Blender 4.5.17 LTS and MCP responded successfully (add-on protocol 17, server expects 18; executed calls succeeded).

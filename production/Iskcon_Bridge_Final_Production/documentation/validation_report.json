@@ -1,0 +1,200 @@
+{
+  "status": "TECHNICAL_CHECKS_PASSED",
+  "blender": "4.5.17 LTS",
+  "scene": "Iskcon_Bridge_Final_Production/Iskcon_Bridge_Final.blend",
+  "cuts": [
+    [
+      1,
+      "PROD_SH01_Aerial_Empty_Flyover"
+    ],
+    [
+      145,
+      "PROD_SH02_Truck_Rear_Descent"
+    ],
+    [
+      337,
+      "PROD_SH03_Truck_Front_Tracking"
+    ],
+    [
+      529,
+      "PROD_SH04_Thar_Approach_Reveal"
+    ],
+    [
+      769,
+      "PROD_SH05_Two_Vehicle_Aerial"
+    ]
+  ],
+  "trajectory_samples": [
+    {
+      "frame": 1,
+      "camera": "PROD_SH01_Aerial_Empty_Flyover",
+      "truck_y": -300.0,
+      "suv_y": -420.0,
+      "gap_m": 120.0,
+      "wheel_error_rad": 0.0,
+      "visible_tree_instances": 85,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 144,
+      "camera": "PROD_SH01_Aerial_Empty_Flyover",
+      "truck_y": -180.83334350585938,
+      "suv_y": -290.90277099609375,
+      "gap_m": 110.06942749023438,
+      "wheel_error_rad": 1.647485601097287e-05,
+      "visible_tree_instances": 87,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 145,
+      "camera": "PROD_SH02_Truck_Rear_Descent",
+      "truck_y": -180.0,
+      "suv_y": -290.0000305175781,
+      "gap_m": 110.00003051757812,
+      "wheel_error_rad": 5.223303048751404e-06,
+      "visible_tree_instances": 103,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 240,
+      "camera": "PROD_SH02_Truck_Rear_Descent",
+      "truck_y": -100.83333587646484,
+      "suv_y": -204.23609924316406,
+      "gap_m": 103.40276336669922,
+      "wheel_error_rad": 1.52587890625e-05,
+      "visible_tree_instances": 90,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 336,
+      "camera": "PROD_SH02_Truck_Rear_Descent",
+      "truck_y": -20.833328247070312,
+      "suv_y": -117.5694580078125,
+      "gap_m": 96.73612976074219,
+      "wheel_error_rad": 3.0517578125e-05,
+      "visible_tree_instances": 89,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 337,
+      "camera": "PROD_SH03_Truck_Front_Tracking",
+      "truck_y": -20.000015258789062,
+      "suv_y": -116.66670227050781,
+      "gap_m": 96.66668701171875,
+      "wheel_error_rad": 3.0517578125e-05,
+      "visible_tree_instances": 79,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 430,
+      "camera": "PROD_SH03_Truck_Front_Tracking",
+      "truck_y": 57.5,
+      "suv_y": -32.70832824707031,
+      "gap_m": 90.20832824707031,
+      "wheel_error_rad": 2.226676861027954e-05,
+      "visible_tree_instances": 92,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 528,
+      "camera": "PROD_SH03_Truck_Front_Tracking",
+      "truck_y": 139.16665649414062,
+      "suv_y": 55.76387023925781,
+      "gap_m": 83.40278625488281,
+      "wheel_error_rad": 2.127365746673604e-05,
+      "visible_tree_instances": 79,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 529,
+      "camera": "PROD_SH04_Thar_Approach_Reveal",
+      "truck_y": 140.0,
+      "suv_y": 56.66667175292969,
+      "gap_m": 83.33332824707031,
+      "wheel_error_rad": 7.271779850270832e-05,
+      "visible_tree_instances": 80,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 648,
+      "camera": "PROD_SH04_Thar_Approach_Reveal",
+      "truck_y": 239.16664123535156,
+      "suv_y": 164.09722900390625,
+      "gap_m": 75.06941223144531,
+      "wheel_error_rad": 4.226898045089911e-05,
+      "visible_tree_instances": 74,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 768,
+      "camera": "PROD_SH04_Thar_Approach_Reveal",
+      "truck_y": 339.1666564941406,
+      "suv_y": 272.4305725097656,
+      "gap_m": 66.736083984375,
+      "wheel_error_rad": 6.103515625e-05,
+      "visible_tree_instances": 62,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 769,
+      "camera": "PROD_SH05_Two_Vehicle_Aerial",
+      "truck_y": 339.9999694824219,
+      "suv_y": 273.33331298828125,
+      "gap_m": 66.66665649414062,
+      "wheel_error_rad": 6.103515625e-05,
+      "visible_tree_instances": 65,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 864,
+      "camera": "PROD_SH05_Two_Vehicle_Aerial",
+      "truck_y": 419.1666564941406,
+      "suv_y": 359.09722900390625,
+      "gap_m": 60.069427490234375,
+      "wheel_error_rad": 0.0001274377236768487,
+      "visible_tree_instances": 61,
+      "culling_mismatches": 0
+    },
+    {
+      "frame": 960,
+      "camera": "PROD_SH05_Two_Vehicle_Aerial",
+      "truck_y": 499.1666564941406,
+      "suv_y": 445.7638854980469,
+      "gap_m": 53.40277099609375,
+      "wheel_error_rad": 0.00011071458993683336,
+      "visible_tree_instances": 65,
+      "culling_mismatches": 0
+    }
+  ],
+  "vehicle_lane_bounds": {
+    "truck": {
+      "min_x": -10.80666446685791,
+      "max_x": -7.996284008026123,
+      "width_m": 2.810380458831787
+    },
+    "thar": {
+      "min_x": -10.401865005493164,
+      "max_x": -8.400341987609863,
+      "width_m": 2.001523017883301
+    }
+  },
+  "thar_wheelbase_m": 2.4485,
+  "weather_out_of_order_hash": "c02c49bf800664a5ff545bad1d07c67799d843c45c02bdd31d0b1426e580f469",
+  "packed_used_images": 38,
+  "external_libraries": 0,
+  "external_simulation_caches": 0,
+  "rendered_in_this_check": false,
+  "relocated_render_passed": true,
+  "windows_linux_tested": false,
+  "visual_fidelity_certified": false,
+  "relocation_frame": 430,
+  "relocation_seconds": 20.181,
+  "relocation_resolution": [
+    960,
+    540
+  ],
+  "relocation_samples": 8,
+  "relocation_host": "same macOS development computer; different folder",
+  "main_scene_reopened_after_relocation": true,
+  "blender_mcp_confirmed_functional": true
+}

@@ -1,8 +1,17 @@
-# Imported vehicle candidates
+# Asset credits and licences
 
-Both models were selected through the configured Blender MCP Sketchfab picker and downloaded through its asset importer. The picker reported the following attribution licences. These candidates are retained, packed, and excluded from render in the working scene; neither is certified as a completed production vehicle.
+Include these credits in the video description/credits and when redistributing the adapted CC BY vehicle assets. Free creator listings and embedded asset metadata were checked on 5 December 2026. No paid asset or subscription was used.
 
-- **Mahendra Thar 3 Door**, by **doraemondt200**. Source: https://sketchfab.com/3d-models/b044bb5c930b4924ad0f752080fedeb9 . Licence reported by the provider: **CC Attribution**. Imported at 4.1 m overall length; no mesh edits yet. Provider reported 1,275,888 faces. The exact Creative Commons licence version still needs confirmation before final redistribution.
-- **Isuzu TX Tipper truck**, by **DoggFathera**. Source: https://sketchfab.com/3d-models/716ed002ef0e4f5abc2d4ded74e050ca . Licence reported by the provider: **CC Attribution**. Imported at 5.8 m overall length; no mesh edits yet. Provider reported 45,498 faces. This long-bonnet vintage vehicle differs materially from the supplied modern cab-over truck reference. Awaiting the user's replacement decision. The exact Creative Commons licence version still needs confirmation before final redistribution.
+| Asset | Author | Source | Licence | Adaptations |
+|---|---|---|---|---|
+| Tipper Truck | vinish.dev | https://vinish.dev/free-3d-models/trucks | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Retained modeled cab, cabin, tyre/rim detail and empty bed. Adapted the four-axle generic truck into a two-axle truck with the authored chassis, shortened bed, yellow wet paint, RHD steering, fictional registration and animation. Reference-led adaptation, not a manufacturer-accurate replica. Original GLB embeds the author and licence; development source is cached separately from the transfer package. |
+| Mahindra Thar 3D Model | Aakash Damare / aakash2__2 | https://blendswap.com/blend/31849 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | User supplied original Blender file. Evaluated panels, grille, lamps, logos, wheels and rear spare retained; scale corrected to 2.4485m wheelbase, mirrored wheel groups separated, materials replaced with black wet PBR shading, packed sidewall artwork retained, RHD driver/cabin representation, fictional plates, lights and continuous rig added. Source studio ground/HDRI excluded. |
+| Jacaranda Tree | Rico Cilliers, Rob Tuytel | https://polyhaven.com/a/jacaranda_tree | [CC0](https://polyhaven.com/license) | Reduced shared roadside mesh, 1K textures, scaled/rotated instances. General broadleaf roadside vegetation, not a surveyed species inventory. |
+| Asphalt 03 maps | Poly Haven contributors | https://polyhaven.com/a/asphalt_03 | [CC0](https://polyhaven.com/license) | Approved foundation maps with production wetness shading. |
+| Plastered Wall 05 maps | Charlotte Baglioni | https://polyhaven.com/a/plastered_wall_05 | [CC0](https://polyhaven.com/license) | Approved landmark material maps. |
 
-Model origins were moved for temporary inspection only. Existing environment provenance is retained in the original project's Stage 02B asset registers. This is an incomplete working folder, not a distributable final package.
+Remaining road, infrastructure, approximate architecture, procedural materials, bed/chassis additions, rigs and weather derive from the existing authored project or this production work. Blender's built-in font is used for plate text; no separate proprietary font is required.
+
+Earlier Isuzu TX, Isuzu Giga and Deepak Raj Thar candidates remain only in historical development checkpoints. Their vehicle geometry/textures are excluded from this replacement scene. The authored chassis, driver silhouettes, plates and rigs are retained.
+
+Supplied reference images are excluded from the transfer scene. No third-party licence for those references is asserted. Vehicle names and marks are descriptive; asset licences do not establish trademark endorsement.

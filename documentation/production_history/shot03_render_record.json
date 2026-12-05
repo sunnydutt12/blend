@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "frames": [
+    430
+  ],
+  "completed": [
+    {
+      "frame": 430,
+      "shot": 3,
+      "file": "shot03_f0430.png",
+      "seconds": 58.862
+    }
+  ],
+  "current_frame": 430
+}
