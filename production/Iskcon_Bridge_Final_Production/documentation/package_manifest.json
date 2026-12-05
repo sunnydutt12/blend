@@ -1,8 +1,8 @@
 {
   "status": "PORTABLE_TECHNICAL_CANDIDATE_VISUAL_TARGET_PENDING",
   "scene": "Iskcon_Bridge_Final.blend",
-  "scene_sha256": "5dcd23ffde2dff7f729edbb6d286eda1f1c89d22931373eeed206fe9af498f0f",
-  "scene_bytes": 107765603,
+  "scene_sha256": "51409baaaf200e002cb54ed334fc9c893b7acc7647d4eb84da336537ed03b270",
+  "scene_bytes": 107736726,
   "free_assets_only": true,
   "full_animation_rendered": false,
   "representative_stills": [
@@ -13,7 +13,7 @@
         960,
         540
       ],
-      "samples": 32
+      "samples": 8
     },
     {
       "frame": 240,
@@ -22,7 +22,7 @@
         960,
         540
       ],
-      "samples": 32
+      "samples": 8
     },
     {
       "frame": 430,
@@ -40,7 +40,7 @@
         960,
         540
       ],
-      "samples": 32
+      "samples": 8
     },
     {
       "frame": 864,
@@ -49,14 +49,121 @@
         960,
         540
       ],
-      "samples": 32
+      "samples": 8
     }
   ],
-  "preview_note": "Frame 430 is the final relocated scene test. Other representative stills precede the camera-pointer culling correction; that correction changes vegetation visibility at cuts, not vehicle geometry, materials or lighting. Culling was independently checked at 14 timeline frames and in out-of-order cut samples.",
-  "relocation_render_seconds": 20.181,
+  "preview_note": "All five 960x540 cinematic previews regenerated from the final relocated scene at 8 samples after the foliage culling correction. Previous previews are preserved in Git checkpoint 501ed52.",
+  "relocation_render_seconds": 6.015,
   "relocation_samples": 8,
   "packed_used_images": 38,
   "technical_validation": "documentation/validation_report.json",
   "visual_fidelity_certified": false,
-  "windows_linux_tested": false
+  "windows_linux_tested": false,
+  "base_git_checkpoint": "501ed52",
+  "final_verification": "documentation/final_animation_verification.json",
+  "final_handover": "documentation/FINAL_HANDOVER.md",
+  "lane": "outermost left slow lane, negative-X carriageway travelling +Y",
+  "lane_position_corrected": false,
+  "all_960_frames_evaluated": true,
+  "viewport_playblast": {
+    "path": "previews/viewport_playblast_40s.mp4",
+    "resolution": [
+      640,
+      360
+    ],
+    "fps": 24,
+    "frames": 960,
+    "duration_seconds": 40,
+    "method": "solid viewport / Workbench, not EEVEE"
+  },
+  "topdown_lane_screenshot": "previews/topdown_lane_f0864.png",
+  "relocation_repeated": true,
+  "relocation_note": "Final modified scene copied to a separate temporary folder, opened and validated there; representative stills rendered from that relocated scene.",
+  "files": [
+    {
+      "path": "Iskcon_Bridge_Final.blend",
+      "bytes": 107736726,
+      "sha256": "51409baaaf200e002cb54ed334fc9c893b7acc7647d4eb84da336537ed03b270"
+    },
+    {
+      "path": "README_RENDER.md",
+      "bytes": 4458,
+      "sha256": "b8b7ea65acb16ace7465b2330b747a32ac0936858d8bcf2159da724b57c7d81e"
+    },
+    {
+      "path": "documentation/ASSET_LICENCES.md",
+      "bytes": 2788,
+      "sha256": "9ebbd26d61b24a53f27864b199140d556a6795558500ca895e05ac28711eeabf"
+    },
+    {
+      "path": "documentation/FINAL_HANDOVER.md",
+      "bytes": 4741,
+      "sha256": "3eec7ab929c947f68ccf7cc3992562a74af982e03f392582c9c81e119a1e71fd"
+    },
+    {
+      "path": "documentation/KNOWN_LIMITATIONS.md",
+      "bytes": 3453,
+      "sha256": "8a8ba0b1a48c5564e21d6a7bb550e9b41b0a37f3fccfec38881bb3f8726951a7"
+    },
+    {
+      "path": "documentation/final_animation_verification.json",
+      "bytes": 378578,
+      "sha256": "fc65c3fa4b13eabc9c1d676743ae79881eaf351a2d7a936ca338c6a78bd6f4b3"
+    },
+    {
+      "path": "documentation/representative_still_log.json",
+      "bytes": 669,
+      "sha256": "96c2885cb53fdf1f5f6b848f0b33c1e2c8b1563a88a1a3655fdef4a54bec7889"
+    },
+    {
+      "path": "documentation/validation_report.json",
+      "bytes": 5776,
+      "sha256": "823bbb6739621401a8c1592a0a7c9af8754a8ac7880aa32579d0d207b5e6055a"
+    },
+    {
+      "path": "previews/shot01_f0072.png",
+      "bytes": 540950,
+      "sha256": "9b109ac96a7b2cf7dcd8d695880142d143eee612c1e07e0a5d772b6ef2c57115"
+    },
+    {
+      "path": "previews/shot02_f0240.png",
+      "bytes": 551613,
+      "sha256": "a78d6894f47693b3d4d294fae9363cb3768c45491afe1fd7c1c7b67c08d9fcc5"
+    },
+    {
+      "path": "previews/shot03_f0430.png",
+      "bytes": 567822,
+      "sha256": "8c210f3a69bfacd960d6f893050ddedc6814af1e429cba0359344077b585230f"
+    },
+    {
+      "path": "previews/shot04_f0648.png",
+      "bytes": 576257,
+      "sha256": "dc11d7bcdc1d30fa9f841aab665eb04b7d87b9259f6185174c11eb05723390a7"
+    },
+    {
+      "path": "previews/shot05_f0864.png",
+      "bytes": 523116,
+      "sha256": "d636c8ac0897b4c53893b522b3a01bfa4699bb7a2d54ccb5b4a240ef4bc78bd4"
+    },
+    {
+      "path": "previews/topdown_lane_f0864.png",
+      "bytes": 433235,
+      "sha256": "86a4f9ca0fcd2dac2d22b2ad9865d1a51982027ceb835ecc33e5755cbd91ebf0"
+    },
+    {
+      "path": "previews/viewport_playblast_40s.mp4",
+      "bytes": 6179453,
+      "sha256": "e7d1c9bceaa238bb45e824e57899713889db25bcc14261a48453a143151223c3"
+    },
+    {
+      "path": "scripts/render_sequence.py",
+      "bytes": 3502,
+      "sha256": "c716f88fa17802b95eeef227f31ef6044627a1d0ffb34dabc4156592911496d7"
+    },
+    {
+      "path": "scripts/validate_scene.py",
+      "bytes": 5919,
+      "sha256": "9110434d80714a8f9bc893162370fde3e2e42986fe560aca62a81f7aff836060"
+    }
+  ]
 }

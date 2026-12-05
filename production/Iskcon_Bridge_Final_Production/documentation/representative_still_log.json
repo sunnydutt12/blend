@@ -1,0 +1,43 @@
+{
+  "status": "complete",
+  "frames": [
+    72,
+    240,
+    430,
+    648,
+    864
+  ],
+  "completed": [
+    {
+      "frame": 72,
+      "shot": 1,
+      "file": "shot01_f0072.png",
+      "seconds": 16.877
+    },
+    {
+      "frame": 240,
+      "shot": 2,
+      "file": "shot02_f0240.png",
+      "seconds": 5.486
+    },
+    {
+      "frame": 430,
+      "shot": 3,
+      "file": "shot03_f0430.png",
+      "seconds": 6.015
+    },
+    {
+      "frame": 648,
+      "shot": 4,
+      "file": "shot04_f0648.png",
+      "seconds": 4.188
+    },
+    {
+      "frame": 864,
+      "shot": 5,
+      "file": "shot05_f0864.png",
+      "seconds": 4.001
+    }
+  ],
+  "current_frame": 864
+}

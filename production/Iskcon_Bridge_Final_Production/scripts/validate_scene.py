@@ -26,6 +26,15 @@ assert s.objects.get('PROD_Truck_HD_Cab') and s.objects.get('PROD_Thar_HD_Bonet_
 assert abs(float(s.get('thar_wheelbase_m',0))-2.4485)<.001
 rows=[]
 trees=list(bpy.data.collections['PROD_Vegetation'].objects)
+assert [sum(int(o['production_shot_visibility'][i]) for o in trees) for i in range(5)]==[93,148,122,113,103]
+assert s.eevee.taa_render_samples==64 and s.render.use_motion_blur
+assert s.view_settings.view_transform=='AgX' and s.render.image_settings.file_format=='PNG'
+for name in ('Lens','Lens_Dim','S02B1_Lens','S02B1_Housing'):
+    mat=bpy.data.materials[name]
+    assert not mat.node_tree.animation_data
+    for node in mat.node_tree.nodes:
+        if node.type=='BSDF_PRINCIPLED':assert node.inputs['Emission Strength'].default_value==0
+        elif node.type=='EMISSION':assert node.inputs['Strength'].default_value==0
 frames=sorted(set([1,144,145,240,336,337,430,528,529,648,768,769,864,960]))
 for f in frames:
     s.frame_set(f);bpy.context.view_layer.update()
@@ -45,7 +54,7 @@ for f in frames:
     # The conservative vehicle half widths fit inside the 3.5m production lane.
     assert -11.15 < t.x-1.255 and t.x+1.255 < -7.65
     dg=bpy.context.evaluated_depsgraph_get();camera_pos=s.camera.evaluated_get(dg).matrix_world.translation
-    expected=[(o.location.x-camera_pos.x)**2+(o.location.y-camera_pos.y)**2>180**2 for o in trees]
+    expected=[not o['production_shot_visibility'][shot-1] for o in trees]
     culling_errors=sum(bool(o.evaluated_get(dg).hide_render)!=e for o,e in zip(trees,expected))
     assert culling_errors==0,(f,culling_errors)
     rows.append(dict(frame=f,camera=s.camera.name,truck_y=t.y,suv_y=u.y,gap_m=t.y-u.y,wheel_error_rad=max_error,visible_tree_instances=sum(not e for e in expected),culling_mismatches=culling_errors))

@@ -32,7 +32,7 @@
       "suv_y": -420.0,
       "gap_m": 120.0,
       "wheel_error_rad": 0.0,
-      "visible_tree_instances": 85,
+      "visible_tree_instances": 93,
       "culling_mismatches": 0
     },
     {
@@ -42,7 +42,7 @@
       "suv_y": -290.90277099609375,
       "gap_m": 110.06942749023438,
       "wheel_error_rad": 1.647485601097287e-05,
-      "visible_tree_instances": 87,
+      "visible_tree_instances": 93,
       "culling_mismatches": 0
     },
     {
@@ -52,7 +52,7 @@
       "suv_y": -290.0000305175781,
       "gap_m": 110.00003051757812,
       "wheel_error_rad": 5.223303048751404e-06,
-      "visible_tree_instances": 103,
+      "visible_tree_instances": 148,
       "culling_mismatches": 0
     },
     {
@@ -62,7 +62,7 @@
       "suv_y": -204.23609924316406,
       "gap_m": 103.40276336669922,
       "wheel_error_rad": 1.52587890625e-05,
-      "visible_tree_instances": 90,
+      "visible_tree_instances": 148,
       "culling_mismatches": 0
     },
     {
@@ -72,7 +72,7 @@
       "suv_y": -117.5694580078125,
       "gap_m": 96.73612976074219,
       "wheel_error_rad": 3.0517578125e-05,
-      "visible_tree_instances": 89,
+      "visible_tree_instances": 148,
       "culling_mismatches": 0
     },
     {
@@ -82,7 +82,7 @@
       "suv_y": -116.66670227050781,
       "gap_m": 96.66668701171875,
       "wheel_error_rad": 3.0517578125e-05,
-      "visible_tree_instances": 79,
+      "visible_tree_instances": 122,
       "culling_mismatches": 0
     },
     {
@@ -92,7 +92,7 @@
       "suv_y": -32.70832824707031,
       "gap_m": 90.20832824707031,
       "wheel_error_rad": 2.226676861027954e-05,
-      "visible_tree_instances": 92,
+      "visible_tree_instances": 122,
       "culling_mismatches": 0
     },
     {
@@ -102,7 +102,7 @@
       "suv_y": 55.76387023925781,
       "gap_m": 83.40278625488281,
       "wheel_error_rad": 2.127365746673604e-05,
-      "visible_tree_instances": 79,
+      "visible_tree_instances": 122,
       "culling_mismatches": 0
     },
     {
@@ -112,7 +112,7 @@
       "suv_y": 56.66667175292969,
       "gap_m": 83.33332824707031,
       "wheel_error_rad": 7.271779850270832e-05,
-      "visible_tree_instances": 80,
+      "visible_tree_instances": 113,
       "culling_mismatches": 0
     },
     {
@@ -122,7 +122,7 @@
       "suv_y": 164.09722900390625,
       "gap_m": 75.06941223144531,
       "wheel_error_rad": 4.226898045089911e-05,
-      "visible_tree_instances": 74,
+      "visible_tree_instances": 113,
       "culling_mismatches": 0
     },
     {
@@ -132,7 +132,7 @@
       "suv_y": 272.4305725097656,
       "gap_m": 66.736083984375,
       "wheel_error_rad": 6.103515625e-05,
-      "visible_tree_instances": 62,
+      "visible_tree_instances": 113,
       "culling_mismatches": 0
     },
     {
@@ -142,7 +142,7 @@
       "suv_y": 273.33331298828125,
       "gap_m": 66.66665649414062,
       "wheel_error_rad": 6.103515625e-05,
-      "visible_tree_instances": 65,
+      "visible_tree_instances": 103,
       "culling_mismatches": 0
     },
     {
@@ -152,7 +152,7 @@
       "suv_y": 359.09722900390625,
       "gap_m": 60.069427490234375,
       "wheel_error_rad": 0.0001274377236768487,
-      "visible_tree_instances": 61,
+      "visible_tree_instances": 103,
       "culling_mismatches": 0
     },
     {
@@ -162,7 +162,7 @@
       "suv_y": 445.7638854980469,
       "gap_m": 53.40277099609375,
       "wheel_error_rad": 0.00011071458993683336,
-      "visible_tree_instances": 65,
+      "visible_tree_instances": 103,
       "culling_mismatches": 0
     }
   ],
@@ -188,13 +188,17 @@
   "windows_linux_tested": false,
   "visual_fidelity_certified": false,
   "relocation_frame": 430,
-  "relocation_seconds": 20.181,
+  "relocation_seconds": 6.015,
   "relocation_resolution": [
     960,
     540
   ],
   "relocation_samples": 8,
-  "relocation_host": "same macOS development computer; different folder",
+  "relocation_host": "same macOS development computer; separate temporary folder",
+  "verified_scene_sha256": "51409baaaf200e002cb54ed334fc9c893b7acc7647d4eb84da336537ed03b270",
   "main_scene_reopened_after_relocation": true,
-  "blender_mcp_confirmed_functional": true
+  "blender_mcp_confirmed_functional": true,
+  "all_five_relocated_stills_passed": true,
+  "streetlights_off": true,
+  "final_settings_restored": true
 }

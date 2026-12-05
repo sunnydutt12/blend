@@ -39,4 +39,6 @@ After verifying all 960 frames, assemble a viewing copy with a separately instal
 ffmpeg -framerate 24 -start_number 1 -i renders/final/frame_%04d.png -frames:v 960 -c:v libx264 -crf 18 -pix_fmt yuv420p Iskcon_Bridge_40s.mp4
 ```
 
-Preserve the PNG masters. No full animation or fully rendered 40-second preview was produced on the development Mac. Vehicle and vegetation credits are in `documentation/ASSET_LICENCES.md`; include those credits when redistributing the adapted CC BY vehicle assets.
+Preserve the PNG masters. No final animation was rendered on the development Mac. `previews/viewport_playblast_40s.mp4` is a 640×360 solid viewport inspection movie, not an EEVEE animation render or a lighting reference. The five 960×540 cinematic stills remain the lighting references. `previews/topdown_lane_f0864.png` verifies both vehicles in the outermost left slow lane, farthest from the centre divider. Per-frame checks and their limits are in `documentation/final_animation_verification.json` and `documentation/FINAL_HANDOVER.md`.
+
+Vehicle and vegetation credits are in `documentation/ASSET_LICENCES.md`; include those credits when redistributing the adapted CC BY vehicle assets.

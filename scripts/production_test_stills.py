@@ -10,6 +10,7 @@ OUT=ROOT/'production/Iskcon_Bridge_Final_Production/previews'
 OUT.mkdir(parents=True,exist_ok=True)
 STATUS=OUT/'test_render_status.json'
 FRAMES=list(globals().get('TEST_FRAMES',[72,240,430,648,864]))
+SAMPLES=int(globals().get('TEST_SAMPLES',32))
 assert 1<=len(FRAMES)<=5 and all(isinstance(f,int) and 1<=f<=960 for f in FRAMES)
 state={'status':'scheduled','frames':FRAMES,'completed':[]}
 def write():STATUS.write_text(json.dumps(state,indent=2)+'\n')
@@ -22,7 +23,7 @@ def render_next():
         shot=max(i for i,start in enumerate((1,145,337,529,769),1) if f>=start)
         path=OUT/f'shot{shot:02d}_f{f:04d}.png'
         state.update(status='rendering',current_frame=f);write()
-        s.render.resolution_x=960;s.render.resolution_y=540;s.render.resolution_percentage=100;s.eevee.taa_render_samples=32
+        s.render.resolution_x=960;s.render.resolution_y=540;s.render.resolution_percentage=100;s.eevee.taa_render_samples=SAMPLES
         s.render.filepath=str(path);t=time.perf_counter()
         bpy.ops.render.render(write_still=True)
         state['completed'].append({'frame':f,'shot':shot,'file':path.name,'seconds':round(time.perf_counter()-t,3)})
